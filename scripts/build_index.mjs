@@ -4,7 +4,7 @@ const R = new URL('..', import.meta.url), J = p => JSON.parse(readFileSync(new U
 const tw = J('research/tw_listed.json'), all = new Map(), warn = []
 const EN = { Taipei: '台北市', 'New Taipei': '新北市', Taoyuan: '桃園市', Hsinchu: '新竹市', Miaoli: '苗栗縣', Taichung: '台中市', Changhua: '彰化縣', Nantou: '南投縣', Yunlin: '雲林縣', Chiayi: '嘉義市', Tainan: '台南市', Kaohsiung: '高雄市', Pingtung: '屏東縣', Yilan: '宜蘭縣', Hualien: '花蓮縣', Taitung: '台東縣', Keelung: '基隆市', Penghu: '澎湖縣' }
 // 官方清單地址被截斷，改用公司官網完整地址：精剛 https://www.s-tech.com.tw/（台南市柳營區工一路15號，2026-12-27 查證）
-const FIX = { 1584: '台南市', 3023: '苗栗縣', 3708: '南投縣' } // 信邦（苗栗市）、上緯（南投市）的地址沒寫縣
+const FIX = { 1584: '台南市', 3023: '苗栗縣', 3708: '南投縣', 4721: '桃園市' } // 信邦（苗栗市）、上緯（南投市）的地址沒寫縣；美琪瑪的地址是英文寫法
 function county(id) {
   if (FIX[id]) return FIX[id]
   const a = (tw[id]?.[2] ?? '').replace(/臺/g, '台').replace(/巿/g, '市').replace(/^北市/, '台北市'); if (!a) return null
