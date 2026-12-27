@@ -428,5 +428,91 @@
     }
    }
   ]
+ },
+ {
+  "id": "scrap-to-tower",
+  "title": {
+   "zh": "一根鋼梁：從廢鋼堆到搖不倒的高樓",
+   "en": "A steel beam: from the scrap pile to a tower that sways but stands"
+  },
+  "question": {
+   "zh": "拆掉的舊樓，怎麼變成新樓裡抵抗地震的骨架？",
+   "en": "How does a demolished building become the frame that helps a new one resist earthquakes?"
+  },
+  "minutes": 8,
+  "stops": [
+   {
+    "slug": "steel",
+    "view": "campus",
+    "part": "scrap-yard",
+    "text": {
+     "zh": "旅程從一堆舊鋼開始。拆樓的鋼材、舊車和工廠邊料在這裡分類，裝進底部能打開的大料籃。鋼可以一再回收，不會因此失去原有的性質。",
+     "en": "The journey starts with old steel. Demolition steel, old cars and factory offcuts are sorted here and loaded into baskets with opening bottoms. Steel can be recycled again and again without losing its properties."
+    }
+   },
+   {
+    "slug": "steel",
+    "view": "machine",
+    "part": "electrodes",
+    "text": {
+     "zh": "料籃把廢鋼倒進爐子後，三根石墨電極降下來通電。棒端迸出的電弧又亮又熱，把冷硬的廢鋼熔成鋼液。",
+     "en": "Once the basket drops its load, three graphite electrodes come down and the power goes on. The bright, fierce arcs at their tips melt cold scrap into liquid steel."
+    }
+   },
+   {
+    "slug": "steel",
+    "view": "campus",
+    "part": "ladle-furnace",
+    "text": {
+     "zh": "鋼液先別急著定型。在盛鋼桶裡補熱、加合金、吹氣攪拌，把成分調到訂單要的樣子；蓋樓的鋼要夠強，也要能變形而不脆斷。",
+     "en": "The liquid is not cast yet. In the ladle it is reheated, alloyed and stirred with gas until the recipe is right. Steel for buildings must be strong, yet able to bend without snapping."
+    }
+   },
+   {
+    "slug": "steel",
+    "view": "campus",
+    "part": "continuous-caster",
+    "text": {
+     "zh": "鋼液流進水冷鑄模，外殼先凝固，一邊往下拉、一邊噴水，切成一段段鋼胚。這是它第一次有了形狀。",
+     "en": "Liquid steel flows into a water-cooled mold. The skin freezes first, the strand is pulled down under water sprays, and it is cut into lengths. This is its first solid shape."
+    }
+   },
+   {
+    "slug": "steel",
+    "view": "campus",
+    "part": "hot-rolling",
+    "text": {
+     "zh": "鋼胚重新燒紅，被滾輪一道道壓薄拉長。這條線做的是鋼捲；換成別種軋輥和產線，就能做出鋼板、型鋼和鋼筋。",
+     "en": "The piece is heated until it glows and rolled thinner and longer, pass after pass. This line makes coil; other rolls and lines make plate, structural sections and rebar."
+    }
+   },
+   {
+    "slug": "quake-building",
+    "view": "campus",
+    "part": "crane-erection",
+    "text": {
+     "zh": "鋼材在工廠裁切、銲成梁和柱，再運到工地。塔式起重機把它們一支支吊到定位，先用螺栓固定，校正後再鎖緊或銲接。",
+     "en": "The steel is cut and welded into beams and columns in a shop, then trucked to the site. A tower crane lifts each one into place, where it is bolted, aligned, then tightened or welded."
+    }
+   },
+   {
+    "slug": "quake-building",
+    "view": "machine",
+    "part": "moment-joint",
+    "text": {
+     "zh": "樓蓋好了，地震來時，這裡最忙：梁和柱相接的地方要把左右的推力傳下去。設計上讓梁先彎、柱子撐住，樓就不容易整層塌下。",
+     "en": "The tower is finished. When a quake hits, this spot works hardest: the joint passes the sideways push from beam to column. The design lets beams bend first so the columns hold and floors do not collapse."
+    }
+   },
+   {
+    "slug": "quake-building",
+    "view": "machine",
+    "part": "brb",
+    "text": {
+     "zh": "最後看這根斜撐。裡面的鋼芯能反覆拉長、壓短，把地震的能量變成熱，替梁柱擋下傷害。當年的廢鋼，現在守著一棟樓。教學示意，不可作為設計或安全評估依據。",
+     "en": "Last stop: this diagonal brace. Its steel core stretches and shortens over and over, turning quake energy into heat and sparing the beams and columns. Yesterday’s scrap now guards a building. For teaching only, not for design or safety assessment."
+    }
+   }
+  ]
  }
 ]
