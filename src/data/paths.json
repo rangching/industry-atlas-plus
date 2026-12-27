@@ -342,5 +342,91 @@
     }
    }
   ]
+ },
+ {
+  "id": "grid-to-wheels",
+  "title": {
+   "zh": "從變電所到車輪，再存回一點",
+   "en": "From the substation to the wheels, and a little back"
+  },
+  "question": {
+   "zh": "插上充電槍以後，電要過哪些關卡才推得動車？煞車時又怎麼回來？",
+   "en": "After you plug in, what must electricity pass through to move a car, and how does some come back when you brake?"
+  },
+  "minutes": 8,
+  "stops": [
+   {
+    "slug": "grid-power",
+    "view": "campus",
+    "part": "main-transformer",
+    "text": {
+     "zh": "電在長途線路上用很高的電壓送，才不會在路上損失太多。到了變電所，由這台大變壓器先把電壓降下來。",
+     "en": "Electricity travels long distances at very high voltage to limit losses. At the substation, this large transformer brings the voltage down first."
+    }
+   },
+   {
+    "slug": "grid-power",
+    "view": "campus",
+    "part": "distribution",
+    "text": {
+     "zh": "再沿配電線路送到街上，電壓又降一次，變成家裡和停車場能用的交流電。充電樁接的就是這裡的電。",
+     "en": "Distribution lines carry it into the streets, and the voltage drops once more to a level homes and parking lots can use. This is the alternating current a charger connects to."
+    }
+   },
+   {
+    "slug": "electric-vehicle",
+    "view": "campus",
+    "part": "charging-track",
+    "text": {
+     "zh": "插上充電槍。慢充樁把交流電直接交給車子；快充樁先在樁裡轉成直流電，所以能繞過車上的充電器。",
+     "en": "Plug in. A slow charger hands alternating current straight to the car. A fast charger converts it to direct current first, so it can bypass the charger on board."
+    }
+   },
+   {
+    "slug": "electric-vehicle",
+    "view": "machine",
+    "part": "obc-dcdc",
+    "text": {
+     "zh": "慢充時，換車上這個盒子上工。電池只收直流電，它負責把交流電轉過來。",
+     "en": "For slow charging, this box in the car takes over. The battery accepts only direct current, so the box converts the alternating current."
+    }
+   },
+   {
+    "slug": "electric-vehicle",
+    "view": "machine",
+    "part": "battery-pack",
+    "text": {
+     "zh": "電存進地板下的電池。管理電路一直量電壓和溫度，充得太滿或太熱時就會限制電流。",
+     "en": "The energy is stored in the battery under the floor. Its management circuit keeps measuring voltage and temperature, and limits the current when cells get too full or too hot."
+    }
+   },
+   {
+    "slug": "electric-vehicle",
+    "view": "machine",
+    "part": "inverter",
+    "text": {
+     "zh": "要開車了，電又得變回交流電，馬達才會轉。逆變器靠快速開關做這件事，也決定馬達轉多快、出多少力。",
+     "en": "Time to drive, and the electricity must become alternating current again to turn the motor. The inverter does this by rapid switching, and it sets how fast and how hard the motor turns."
+    }
+   },
+   {
+    "slug": "electric-vehicle",
+    "view": "machine",
+    "part": "reduction-gear",
+    "text": {
+     "zh": "馬達轉得快、力氣小，車輪要的剛好相反。兩組齒輪讓車輪慢下來，換到大約九倍的扭力。",
+     "en": "The motor turns fast with modest force, and the wheels need the opposite. Two gear pairs slow things down and give roughly nine times the torque."
+    }
+   },
+   {
+    "slug": "electric-vehicle",
+    "view": "machine",
+    "part": "brake-wheel",
+    "text": {
+     "zh": "放開踏板減速時，路走反了：車輪帶著馬達發電，把一部分能量存回電池。剩下的靠碟煞，變成熱散掉。",
+     "en": "Lift off the pedal and the route reverses: the wheels turn the motor as a generator and store part of the energy back in the battery. The disc brakes turn the rest into heat."
+    }
+   }
+  ]
  }
 ]
