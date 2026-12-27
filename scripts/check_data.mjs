@@ -41,7 +41,7 @@ for (const s of slugs) {
   }
   for (const [k, v] of Object.entries(d.sources)) { if (!used.has(k)) e(`來源 ${k} 未使用`); if (!/^https:\/\/|^http:\/\//.test(v.url) || !v.title || !v.publisher || !v.checked) e(`來源 ${k} 欄位不全`); if (/learninvest\.co/.test(v.url)) e(`來源 ${k} 不可用參考站`); urls.set(v.url, s) }
   const vis = new URL(`src/three/pavilions/${s}/`, R)
-  try { const code = ['Machine', 'Campus'].map(f => readFileSync(new URL(f + '.tsx', vis), 'utf8')); d.parts.forEach(p => { if (!new RegExp(`id="${p.id}"|id='${p.id}'`).test(code[p.view === 'machine' ? 0 : 1])) e(`3D 缺零件 ${p.id}（${p.view}）`) }); code.forEach(c => { for (const m of c.matchAll(/<Part id="([\w-]+)"/g)) if (!pid.has(m[1])) e(`3D 零件 ${m[1]} 沒有解說`) }) } catch { note.push(`${s}：3D 尚未完成`) }
+  try { const read = fs => fs.map(f => readFileSync(new URL(f, vis), 'utf8')).join('\n'), code = [read(readdirSync(vis).filter(f => f.endsWith('.tsx') && !['Campus.tsx', 'Lab.tsx'].includes(f))), read(['Campus.tsx'])]; /* 主機可拆成多檔 */ d.parts.forEach(p => { if (!new RegExp(`id="${p.id}"|id='${p.id}'`).test(code[p.view === 'machine' ? 0 : 1])) e(`3D 缺零件 ${p.id}（${p.view}）`) }); code.forEach(c => { for (const m of c.matchAll(/<Part id="([\w-]+)"/g)) if (!pid.has(m[1])) e(`3D 零件 ${m[1]} 沒有解說`) }) } catch { note.push(`${s}：3D 尚未完成`) }
   const tws = [...cs.values()].filter(c => ['TWSE', 'TPEX', 'ESB'].includes(c.market)).length
   console.log(`${s}：${d.layers.length} 層、${segs.size} 段、${placed.size} 家（台股 ${tws}）、${d.parts.length} 零件、${Object.keys(d.sources).length} 來源`)
 }
