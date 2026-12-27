@@ -1,0 +1,382 @@
+{
+ "slug": "food-beverage",
+ "life": {
+  "zh": "你從架上拿起的無糖茶，沒加防腐劑也能常溫放好幾個月。眼前這條線，負責把它乾淨地裝進瓶子。",
+  "en": "The unsweetened tea you pick off a shelf can last months at room temperature without preservatives. This line is what gets it into the bottle cleanly."
+ },
+ "goals": [
+  {
+   "zh": "說出茶、瓶子、瓶蓋、空氣各自怎麼處理、在哪裡會合",
+   "en": "Say how tea, bottle, cap and air are each treated and where they meet"
+  },
+  {
+   "zh": "用實驗比較溫度、時間和初始菌數對殺菌結果的影響",
+   "en": "Compare how temperature, time and starting count affect the result"
+  },
+  {
+   "zh": "指出一瓶茶從茶葉倉到出貨依序經過哪些區域",
+   "en": "Trace a bottle of tea from the leaf store to the shipping dock"
+  }
+ ],
+ "recap": [
+  {
+   "zh": "茶、瓶子、瓶蓋、空氣分別處理，最後在無菌艙裡會合。",
+   "en": "Tea, bottle, cap and air are treated separately and meet in the isolator."
+  },
+  {
+   "zh": "殺菌看溫度也看停留時間，停完趕快降溫，少傷風味。",
+   "en": "Sterilizing depends on temperature and time; quick cooling spares flavor."
+  },
+  {
+   "zh": "裝好密封後仍要抽驗，儲運時也要避開日曬和高溫。",
+   "en": "Sealed bottles are still sampled, then kept out of sun and heat."
+  }
+ ],
+ "plain": {
+  "preform-feed": {
+   "zh": "這裡像排隊入口：把一堆瓶胚理整齊，一支接一支送進爐子。瓶胚就是還沒吹大的瓶子。",
+   "en": "This is the queue entrance: it sorts a pile of preforms and sends them into the oven one by one. A preform is a bottle not yet blown up."
+  },
+  "heating-oven": {
+   "zh": "像烤箱裡的旋轉架，瓶胚一邊轉一邊用紅外線烤軟，每一面受熱差不多，才好吹。",
+   "en": "Like a rotisserie: preforms spin while infrared heat softens them evenly on all sides."
+  },
+  "blow-mold": {
+   "zh": "像吹氣球，但有模子框住。先用桿子把軟瓶胚拉長，再灌高壓空氣，吹成瓶子的形狀。",
+   "en": "Like blowing a balloon inside a shaped shell: a rod stretches the soft preform, then high-pressure air swells it into a bottle."
+  },
+  "bottle-sterilizer": {
+   "zh": "像做菜前先消毒雙手。瓶子裡裡外外噴上過氧化氫的氣霧，把附著的微生物殺掉。",
+   "en": "Like sanitizing your hands before cooking: hydrogen peroxide vapor covers the bottle inside and out to kill microbes on it."
+  },
+  "sterile-rinser": {
+   "zh": "像洗完清潔劑要沖乾淨。用不含活菌的水把藥劑沖出瓶子，再讓水全部流掉才裝茶。",
+   "en": "Like rinsing off soap: water with no living microbes flushes the chemical out of the bottle and drains away."
+  },
+  "uht-exchanger": {
+   "zh": "像隔水加熱：茶在細管裡流，熱水在管外，熱傳得快又不混在一起。熱交換器指的就是這種設備。",
+   "en": "Like a water bath: tea runs in thin tubes with hot water outside, so heat crosses quickly without mixing. This is a heat exchanger."
+  },
+  "holding-tube": {
+   "zh": "像讓熱湯再滾一會兒。彎彎曲曲的長管讓熱茶在高溫裡停夠時間，之後馬上降溫。",
+   "en": "Like letting soup simmer a moment: the long winding pipe keeps the tea hot long enough, then it is cooled right away."
+  },
+  "filling-carousel": {
+   "zh": "像旋轉木馬一邊轉一邊裝飲料。每個瓶子頭上有自己的出水口，轉一段就裝好。",
+   "en": "Like a merry-go-round that pours drinks: each bottle has its own spout and is full after part of a turn."
+  },
+  "capper": {
+   "zh": "蓋子先消毒，再像用手轉瓶蓋那樣旋緊。把這道門關好，外面的東西就進不去。",
+   "en": "Caps are sanitized, then twisted on much as you would by hand. Once that door shuts, nothing outside gets in."
+  },
+  "aseptic-isolator": {
+   "zh": "像把工作台罩在乾淨的玻璃屋裡，屋頂一直吹下濾過的空氣，髒東西不容易進來。這就是無菌艙。",
+   "en": "Like a clean glass house around the workbench, with filtered air blowing down from the roof to keep dirt out. It is called an isolator."
+  },
+  "raw-warehouse": {
+   "zh": "像家裡放乾貨的櫃子：茶葉怕潮、怕熱、怕沾怪味，要包好放在乾爽陰涼的地方。",
+   "en": "Like a kitchen pantry: tea dislikes damp, heat and odors, so it is well wrapped and kept dry."
+  },
+  "extraction-room": {
+   "zh": "就是超大型的泡茶間。熱水泡出茶味，濾掉茶葉渣，再調成每一批都一樣的味道。",
+   "en": "A giant tea brewing room: hot water draws out the flavor, the leaves are filtered off and the taste is adjusted to match."
+  },
+  "uht-room": {
+   "zh": "這是茶湯的消毒站。茶全程走在密閉的管子裡，加熱、停留、降溫後才送去裝瓶。",
+   "en": "The sanitizing station for tea: in closed pipes it is heated, held, cooled and sent on to bottling."
+  },
+  "blowing-room": {
+   "zh": "瓶子在工廠裡現吹現用。小小的瓶胚運進來很省空間，像把氣球帶到現場才吹。",
+   "en": "Bottles are blown as needed. Small preforms save space in transit, like bringing balloons flat and inflating them on site."
+  },
+  "aseptic-fill": {
+   "zh": "茶、瓶子、蓋子在這裡會合，這叫無菌充填。人站在艙外看著，手不會直接碰到。",
+   "en": "Tea, bottles and caps meet here in aseptic filling: people watch from outside and never touch directly."
+  },
+  "packing-line": {
+   "zh": "像寄包裹前的打包區：瓶子貼上標籤、印好日期、裝進箱子，再整整齊齊疊上棧板。",
+   "en": "Like a parcel packing bench: label, date stamp, box up and stack neatly on pallets."
+  },
+  "qc-lab": {
+   "zh": "像老師抽查作業。從成品裡抽出幾瓶放在溫暖處，過一陣子看有沒有微生物長出來。",
+   "en": "Like spot-checking homework: a few bottles are kept warm and later checked for any growth."
+  },
+  "distribution-dock": {
+   "zh": "成品在這裡排隊上車。沒開封的瓶裝茶可以常溫運送，但路上仍要避開日曬和高溫。",
+   "en": "Finished goods queue for the trucks. Unopened tea travels at room temperature but should stay out of sun and heat."
+  }
+ },
+ "words": [
+  "無菌充填",
+  "超高溫瞬時殺菌",
+  "商業無菌",
+  "無菌艙",
+  "瓶胚"
+ ],
+ "after": {
+  "zh": "走完後到園區點開「原料倉與茶葉庫」「殺菌區」和「瓶胚與吹瓶」，把一瓶茶的路線補完整。",
+  "en": "Then open “Raw material and tea store”, “Sterilizing area” and “Preforms and blowing” on the campus to complete the route."
+ },
+ "basic": [
+  0,
+  1,
+  2
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "溫度固定 130 °C，保溫時間從 4 秒拉長到 8 秒，活菌「減掉的對數值」會怎麼變？",
+    "en": "At 130 °C, you lengthen the hold from 4 to 8 seconds. What happens to the log reduction?"
+   },
+   "options": [
+    {
+     "zh": "大約只多一成",
+     "en": "About 10% more"
+    },
+    {
+     "zh": "大約變成兩倍",
+     "en": "About twice as much"
+    },
+    {
+     "zh": "大約變成四倍",
+     "en": "About four times as much"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "temp": 130,
+    "time": 4,
+    "n0": 3,
+    "d": 0.2,
+    "z": 10
+   },
+   "to": {
+    "temp": 130,
+    "time": 8,
+    "n0": 3,
+    "d": 0.2,
+    "z": 10
+   },
+   "change": {
+    "zh": "保溫時間 4 → 8 秒",
+    "en": "Holding time 4 → 8 s"
+   },
+   "watch": 0,
+   "expect": [
+    1.9,
+    2.1
+   ],
+   "why": {
+    "zh": "溫度不變時，每一段相同的時間減掉相同的對數值，時間兩倍就減兩倍。常選錯的「四倍」是把對數值當成會自己加速；活菌的比例是連乘，取對數後就是相加。",
+    "en": "At a fixed temperature, equal time steps remove equal logs, so doubling the time doubles the reduction. Four times assumes it speeds up on its own; surviving fractions multiply, so logs simply add."
+   },
+   "seen": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "q": {
+    "zh": "保溫時間固定 4 秒，溫度從 130 °C 調到 135 °C，減掉的對數值會怎麼變？",
+    "en": "Keeping the hold at 4 seconds, you raise 130 °C to 135 °C. What happens to the log reduction?"
+   },
+   "options": [
+    {
+     "zh": "只多大約百分之四",
+     "en": "Only about 4% more"
+    },
+    {
+     "zh": "增加大約五成左右",
+     "en": "About half again as much"
+    },
+    {
+     "zh": "變成大約三倍多",
+     "en": "A bit over three times"
+    }
+   ],
+   "answer": 2,
+   "from": {
+    "temp": 130,
+    "time": 4,
+    "n0": 3,
+    "d": 0.2,
+    "z": 10
+   },
+   "to": {
+    "temp": 135,
+    "time": 4,
+    "n0": 3,
+    "d": 0.2,
+    "z": 10
+   },
+   "change": {
+    "zh": "殺菌溫度 130 → 135 °C",
+    "en": "Temperature 130 → 135 °C"
+   },
+   "watch": 0,
+   "expect": [
+    3.0,
+    3.3
+   ],
+   "why": {
+    "zh": "本實驗 z＝10 °C：每升 10 °C，D 值剩十分之一；升 5 °C，D 值約剩三分之一，同樣 4 秒就減掉約 3.16 倍的對數值。「百分之四」是照溫度數字的比例算，但熱殺菌對溫度是指數關係。",
+    "en": "With z = 10 °C here, every 10 °C cuts D to a tenth, so 5 °C cuts it to about a third and the same 4 seconds removes about 3.16 times as many logs. Four percent scales with the temperature number, but heat killing is exponential."
+   },
+   "seen": {
+    "zh": "",
+    "en": ""
+   }
+  },
+  {
+   "q": {
+    "zh": "同樣 135 °C、4 秒，但原料的初始菌數多了 100 倍，減掉的對數值會怎麼變？",
+    "en": "Same 135 °C for 4 seconds, but the raw liquid starts with 100 times more microbes. What happens to the log reduction?"
+   },
+   "options": [
+    {
+     "zh": "和原本一樣多",
+     "en": "It stays the same"
+    },
+    {
+     "zh": "多出兩個對數",
+     "en": "Two logs more"
+    },
+    {
+     "zh": "少掉兩個對數",
+     "en": "Two logs fewer"
+    }
+   ],
+   "answer": 0,
+   "from": {
+    "temp": 135,
+    "time": 4,
+    "n0": 3,
+    "d": 0.2,
+    "z": 10
+   },
+   "to": {
+    "temp": 135,
+    "time": 4,
+    "n0": 5,
+    "d": 0.2,
+    "z": 10
+   },
+   "change": {
+    "zh": "初始菌數 1,000 → 100,000",
+    "en": "Starting count 1,000 → 100,000"
+   },
+   "watch": 0,
+   "expect": [
+    0.99,
+    1.01
+   ],
+   "why": {
+    "zh": "對數減菌只看時間和 D 值，和起點無關。但起點多 100 倍，剩下的期望菌數也多 100 倍，所以原料一開始就要乾淨。常選錯的「少兩個對數」是把剩下的菌變多，誤當成殺得比較少。",
+    "en": "Log reduction depends only on time and D, not on the starting count. Yet 100 times more at the start means 100 times more expected survivors, so clean raw material matters. Fewer logs mixes up more survivors with weaker killing."
+   },
+   "seen": {
+    "zh": "",
+    "en": ""
+   }
+  }
+ ],
+ "review": [
+  "aseptic-isolator",
+  "uht-exchanger",
+  "holding-tube",
+  "heating-oven",
+  "blow-mold",
+  "sterile-rinser",
+  "capper",
+  "aseptic-isolator",
+  "filling-carousel",
+  "qc-lab"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "瓶裝茶能放那麼久，一定是加了很多防腐劑。",
+    "en": "Bottled tea lasts so long, so it must be full of preservatives."
+   },
+   "fact": {
+    "zh": "保存期限長主要靠殺菌、無菌裝瓶和密封。成分表上的維生素 C 這類抗氧化劑，是用來減緩氧化變色，不是防腐劑。",
+    "en": "The long shelf life comes mainly from sterilizing, aseptic filling and sealing. Antioxidants on the label, such as vitamin C, slow oxidation and browning; they are not preservatives."
+   },
+   "src": [
+    "b21",
+    "b20"
+   ]
+  },
+  {
+   "say": {
+    "zh": "寶特瓶裝的飲料，都是趁熱裝進去的。",
+    "en": "All drinks in PET bottles are filled while hot."
+   },
+   "fact": {
+    "zh": "有熱充填，也有無菌冷充填。後者先把飲料殺菌並降到常溫，再裝進處理過的瓶子，酸性低的茶飲也能用。",
+    "en": "There is hot filling and also aseptic cold filling, where the drink is sterilized, cooled to room temperature and filled into treated bottles. It also suits low-acid tea drinks."
+   },
+   "src": [
+    "b22"
+   ]
+  },
+  {
+   "say": {
+    "zh": "「商業無菌」就是瓶子裡一個活的微生物都沒有。",
+    "en": "Commercial sterility means not a single living microbe in the bottle."
+   },
+   "fact": {
+    "zh": "它指的是在一般儲運條件下，沒有會在食品裡繁殖的微生物。熱殺菌是按比例減少活菌，算式上到不了零。",
+    "en": "It means no microbes able to grow in the food under normal storage and distribution. Heat removes a proportion at each step, so the math never reaches zero."
+   },
+   "src": [
+    "b7",
+    "b2"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "殺菌溫度高一點、時間短一點，和低溫煮久一點，你會怎麼選？",
+    "en": "Hotter and shorter, or cooler and longer: which would you choose?"
+   },
+   "hint": {
+    "zh": "先用實驗找出兩組減菌對數相近的條件，再比較受熱對風味的影響：熱殺菌和風味變化對溫度的敏感度不同（常用的風味指標取 z＝33 °C，比殺菌的 10 °C 大得多）。",
+    "en": "In the experiment, find two settings with similar log reductions, then compare effects on flavor. Killing and quality change respond differently to temperature (a common quality z is 33 °C, far larger than 10 °C for killing)."
+   },
+   "src": [
+    "b5",
+    "b2"
+   ]
+  },
+  {
+   "q": {
+    "zh": "瓶子已經密封無菌，為什麼同一批茶放久了味道還是會變？可以怎麼改善？",
+    "en": "The bottle is sealed and sterile, so why does taste still drift over time, and what could help?"
+   },
+   "hint": {
+    "zh": "想想氧氣、光和熱。看「倉儲與配送碼頭」的說明，也想想少氧的萃取用水、瓶內空隙和瓶材各能幫什麼忙。",
+    "en": "Think about oxygen, light and heat. Read the shipping dock notes, then consider deoxygenated water, headspace and bottle material."
+   },
+   "src": [
+    "b25",
+    "b24"
+   ]
+  },
+  {
+   "q": {
+    "zh": "一條線把吹瓶、殺菌、充填、旋蓋接在一起，和分成幾台機器比，有什麼好處和麻煩？",
+    "en": "What are the gains and headaches of linking blowing, sterilizing, filling and capping in one block?"
+   },
+   "hint": {
+    "zh": "好處可以看瓶子少走哪些路、少碰哪些東西；麻煩可以想任何一段停下來時，其他段和清洗時間會怎樣。",
+    "en": "For gains, look at the travel and contact bottles avoid. For headaches, ask what happens to the rest, and to cleaning time, when one section stops."
+   },
+   "src": [
+    "b11",
+    "b12"
+   ]
+  }
+ ]
+}

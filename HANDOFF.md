@@ -16,6 +16,11 @@
 - **還沒做的教育功能**（審查者提出、這輪未排入）：沿路徑的流程動畫、設計挑戰、故障情境、大事時間線、來源性質標籤、中英並列術語表。
 - 會過期、要定期看的內容見下方「更新清單」。
 
+## 第 7 批：食品飲料、電動車（2026-12-27）
+- **食品飲料**：已上線。66 家公司（台股 42）、18 個零件、100 個來源。瓶子、星輪、充填轉盤、旋蓋頭全部由 `src/three/pavilions/food-beverage/line.ts` 的單一相位推導，改輪子位置或瓶位數只改該檔的 `SPEC`，測試會檢查外切、反向、不重疊與瓶子落在凹槽。
+- 實驗第 5 個讀數「風味受的熱」用 C100（100 °C、z＝33 °C），來源是食品研究的一般品質指標，不是茶的實測。
+- 要回頭更新：三商家購分割後更名（基準日暫定 2027-01-01）、超秦預定 2027-01-08 上市（目前標興櫃）、Tate & Lyle 併購預計 2027 年下半年完成；其餘存疑見 `research/food-beverage/verify.md`。
+
 ## 內容放在哪裡
 - 館內容：`src/data/pavilions/<slug>.json`（唯一定稿）。`research/<slug>/` 裡的 `layers.json`、`learn.json`、`a.json`、`b.json`、`c.json` 都是研究原稿，**不可再合併回去**；生技館的 `merge.py` 也不要再跑。
 - 公司名稱、市場別、網址：`research/<slug>/companies.json`，改完跑 `node scripts/build_index.mjs`，會重新產生 `companies.json`、`index.json`（公司索引）、`publishers.json`（來源單位英文名）、`parts.json`（零件搜尋）。這四個檔不要手改。縣市由公開資料推得，抓不到的寫在腳本的 `FIX`。

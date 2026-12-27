@@ -1,0 +1,1580 @@
+{
+ "title": {
+  "zh": "食品飲料館",
+  "en": "Food and Beverage"
+ },
+ "tagline": {
+  "zh": "一瓶不加防腐劑的茶，從茶葉走到超商冰櫃",
+  "en": "How a bottle of preservative-free tea travels from leaf to store cooler"
+ },
+ "intro": {
+  "zh": "不加防腐劑的瓶裝茶能在架上放一段時間，靠的是把茶湯、瓶子、瓶蓋與充填環境分別處理乾淨，再立刻密封。背後有原料、配料、食品與飲料廠、包材、機械、冷鏈和通路一整串分工。本館分成七層介紹各層在做什麼、有哪些公司，內容僅供認識產業，不構成任何投資建議。",
+  "en": "Bottled tea without preservatives can sit on a shelf because the drink, bottle, cap and filling space are each made clean and the bottle is sealed right away. Behind it is a chain of farm inputs, ingredients, food and drink plants, packaging, machinery, cold chain and retail. This pavilion explains seven layers and the companies in them. It is educational and not investment advice."
+ },
+ "layers": [
+  {
+   "id": "agri-oil",
+   "name": {
+    "zh": "農畜原料與油脂",
+    "en": "Farm Inputs and Oils"
+   },
+   "summary": {
+    "zh": "茶葉、黃豆、小麥、芝麻與禽畜是許多食品的起點，先經過製茶、榨油、磨粉或屠宰分切，才進到下一層。",
+    "en": "Tea leaves, soybeans, wheat, sesame and livestock start many foods. They are processed, pressed, milled or cut before moving to the next layer."
+   },
+   "segments": [
+    {
+     "id": "farm-tea",
+     "name": {
+      "zh": "茶園與製茶",
+      "en": "Tea growing and processing"
+     },
+     "note": {
+      "zh": "瓶裝茶的風味從茶葉開始。",
+      "en": "The flavor of bottled tea begins with the leaf."
+     },
+     "companies": [
+      {
+       "id": "2913",
+       "role": {
+        "zh": "經營自有茶園並製作台灣茶葉",
+        "en": "Grows tea on its own estates and processes Taiwan tea"
+       },
+       "src": [
+        "a11"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "feed-meat",
+     "name": {
+      "zh": "飼料與肉品",
+      "en": "Feed and meat"
+     },
+     "note": {
+      "zh": "穀物做成飼料，禽畜再經屠宰、分切與加工。",
+      "en": "Grain becomes feed; animals are then slaughtered, cut and processed."
+     },
+     "companies": [
+      {
+       "id": "1210",
+       "role": {
+        "zh": "串起飼料、契約養雞到電宰加工的體系",
+        "en": "Links feed mills, contract chicken farming and poultry processing"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "1215",
+       "role": {
+        "zh": "生產飼料、生鮮冷藏雞豬肉與肉製品",
+        "en": "Makes animal feed, chilled chicken and pork, and meat products"
+       },
+       "src": [
+        "a2"
+       ]
+      },
+      {
+       "id": "8345",
+       "role": {
+        "zh": "與契約農場合作，屠宰分切並加工雞肉",
+        "en": "Works with contract farms to slaughter, cut and process chicken"
+       },
+       "src": [
+        "a3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "oil-flour",
+     "name": {
+      "zh": "油脂與麵粉",
+      "en": "Oils and flour"
+     },
+     "note": {
+      "zh": "油籽榨出食用油，豆粉可做飼料；小麥磨成各種用途的麵粉。",
+      "en": "Oilseeds yield cooking oil and meal for feed; wheat is milled into flours for different uses."
+     },
+     "companies": [
+      {
+       "id": "1232",
+       "role": {
+        "zh": "以大豆提油，產出大豆油與大豆粉",
+        "en": "Crushes soybeans into soybean oil and soybean meal"
+       },
+       "src": [
+        "a6"
+       ]
+      },
+      {
+       "id": "1260",
+       "role": {
+        "zh": "以芝麻製作麻油、香油與芝麻醬等",
+        "en": "Turns sesame into sesame oils, pastes and related products"
+       },
+       "src": [
+        "a7"
+       ]
+      },
+      {
+       "id": "1219",
+       "role": {
+        "zh": "生產食用油、穀物食品與禽畜水產飼料",
+        "en": "Produces cooking oils, grain foods and livestock and fish feed"
+       },
+       "src": [
+        "a8"
+       ]
+      },
+      {
+       "id": "1225",
+       "role": {
+        "zh": "生產黃豆油、芥花油、棕櫚油與飼料",
+        "en": "Produces soybean, canola and palm oils as well as animal feed"
+       },
+       "src": [
+        "a9"
+       ]
+      },
+      {
+       "id": "1229",
+       "role": {
+        "zh": "透過子公司聯華製粉生產專用麵粉",
+        "en": "Mills specialty flours through its Lien Hwa milling subsidiary"
+       },
+       "src": [
+        "a10"
+       ]
+      },
+      {
+       "id": "ADM",
+       "role": {
+        "zh": "加工農作物，供應食用油、麵粉與穀物",
+        "en": "Processes crops into edible oils, flours and grain ingredients"
+       },
+       "src": [
+        "a4"
+       ]
+      },
+      {
+       "id": "BG",
+       "role": {
+        "zh": "供應食品廠油脂、卵磷脂與穀物碾製品",
+        "en": "Supplies food makers with oils, lecithins and milled products"
+       },
+       "src": [
+        "a5"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ingredient",
+   "name": {
+    "zh": "配料與半成品",
+    "en": "Ingredients and Semi-finished Goods"
+   },
+   "summary": {
+    "zh": "糖漿、鹽、調味料、果汁原漿與烘焙油脂，是食品廠與飲料廠調配產品時用的材料。",
+    "en": "Syrups, salt, seasonings, juice bases and bakery fats are the materials food and drink plants blend into products."
+   },
+   "segments": [
+    {
+     "id": "sweetener-additive",
+     "name": {
+      "zh": "甜味劑、調味與添加配料",
+      "en": "Sweeteners, seasonings and additives"
+     },
+     "note": {
+      "zh": "澱粉可以轉成糖漿；調味料與發酵原料決定味道與質地。",
+      "en": "Starch can be converted into syrup; seasonings and fermented ingredients shape taste and texture."
+     },
+     "companies": [
+      {
+       "id": "1220",
+       "role": {
+        "zh": "以玉米澱粉製成高果糖糖漿等糖品",
+        "en": "Converts corn starch into high-fructose syrup and other sweeteners"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "4207",
+       "role": {
+        "zh": "生產果糖、麥芽糖漿、寡糖與麥芽糊精",
+        "en": "Makes fructose and maltose syrups, oligosaccharides and maltodextrin"
+       },
+       "src": [
+        "a13"
+       ]
+      },
+      {
+       "id": "1737",
+       "role": {
+        "zh": "供應鹽品與調味品，也生產包裝飲用水",
+        "en": "Supplies salt and seasonings and also bottles drinking water"
+       },
+       "src": [
+        "a14"
+       ]
+      },
+      {
+       "id": "1295",
+       "role": {
+        "zh": "開發乳酸菌等菌粉與發酵食品原料",
+        "en": "Develops lactic acid bacteria powders and fermented ingredients"
+       },
+       "src": [
+        "a15"
+       ]
+      },
+      {
+       "id": "2802.T",
+       "role": {
+        "zh": "生產味精等鮮味調味料與胺基酸產品",
+        "en": "Makes umami seasonings such as MSG, and amino acid products"
+       },
+       "src": [
+        "a16"
+       ]
+      },
+      {
+       "id": "KRZ.IR",
+       "role": {
+        "zh": "為食品與飲料廠開發風味與營養配料",
+        "en": "Develops taste and nutrition ingredients for food and drink makers"
+       },
+       "src": [
+        "a17"
+       ]
+      },
+      {
+       "id": "GIVN.SW",
+       "role": {
+        "zh": "為食品與飲料廠調製香料與風味配方",
+        "en": "Creates flavors and taste solutions for food and drink makers"
+       },
+       "src": [
+        "a18"
+       ]
+      },
+      {
+       "id": "TATE.L",
+       "role": {
+        "zh": "供應甜味劑、纖維與改善口感的配料",
+        "en": "Supplies sweeteners, fibers and texture ingredients"
+       },
+       "src": [
+        "a19"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "baking-concentrate",
+     "name": {
+      "zh": "烘焙原料與果汁濃縮",
+      "en": "Bakery supplies and juice bases"
+     },
+     "note": {
+      "zh": "半成品讓麵包店與手搖飲店不必從原料做起。",
+      "en": "Semi-finished goods save bakeries and drink shops from starting with raw materials."
+     },
+     "companies": [
+      {
+       "id": "1264",
+       "role": {
+        "zh": "供應烘焙業乳品、水果濃縮醬與巧克力等材料",
+        "en": "Supplies bakers with dairy, fruit concentrates, chocolate and more"
+       },
+       "src": [
+        "a20"
+       ]
+      },
+      {
+       "id": "1256",
+       "role": {
+        "zh": "生產果汁原漿、果醬與糖漿等飲品原料",
+        "en": "Makes juice bases, fruit jams and syrups for drink preparation"
+       },
+       "src": [
+        "a21"
+       ]
+      },
+      {
+       "id": "1702",
+       "role": {
+        "zh": "生產烘焙用油脂等烘焙原料",
+        "en": "Produces bakery fats and other baking ingredients"
+       },
+       "src": [
+        "a22"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food-maker",
+   "name": {
+    "zh": "食品加工",
+    "en": "Food Processing"
+   },
+   "summary": {
+    "zh": "工廠把原料做成可以直接吃或簡單加熱就能吃的食品，再靠包裝、冷藏或冷凍延長保存。",
+    "en": "Plants turn ingredients into ready-to-eat or heat-and-eat foods, then rely on packaging, chilling or freezing to keep them."
+   },
+   "segments": [
+    {
+     "id": "staple-sauce",
+     "name": {
+      "zh": "主食與調味品",
+      "en": "Staples and sauces"
+     },
+     "note": {
+      "zh": "麵、豆腐、穀物食品與醬油是餐桌上的常客。",
+      "en": "Noodles, tofu, grain foods and soy sauce are everyday staples."
+     },
+     "companies": [
+      {
+       "id": "1227",
+       "role": {
+        "zh": "生產穀物食品、乳品與食用油等產品",
+        "en": "Produces cereal foods, dairy products and cooking oils"
+       },
+       "src": [
+        "a27"
+       ]
+      },
+      {
+       "id": "1203",
+       "role": {
+        "zh": "生產味精、醬油與速食麵等食品",
+        "en": "Makes monosodium glutamate, soy sauce and instant noodles"
+       },
+       "src": [
+        "a23"
+       ]
+      },
+      {
+       "id": "4205",
+       "role": {
+        "zh": "生產豆腐、豆花等黃豆加工食品",
+        "en": "Makes tofu, tofu pudding and other soybean foods"
+       },
+       "src": [
+        "a24"
+       ]
+      },
+      {
+       "id": "2801.T",
+       "role": {
+        "zh": "以釀造方式生產醬油與相關調味料",
+        "en": "Brews soy sauce and related seasonings"
+       },
+       "src": [
+        "a25"
+       ]
+      },
+      {
+       "id": "2897.T",
+       "role": {
+        "zh": "生產與銷售泡麵等即食麵食品",
+        "en": "Produces instant noodles"
+       },
+       "src": [
+        "a26"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "snack-frozen",
+     "name": {
+      "zh": "零食與冷凍食品",
+      "en": "Snacks and frozen foods"
+     },
+     "note": {
+      "zh": "烘烤、油炸或急速冷凍，讓食品方便攜帶與保存。",
+      "en": "Baking, frying or quick freezing makes food portable and easier to keep."
+     },
+     "companies": [
+      {
+       "id": "1231",
+       "role": {
+        "zh": "生產堅果、海苔等零食，也代工鮮食",
+        "en": "Makes nut and seaweed snacks and produces fresh meals on contract"
+       },
+       "src": [
+        "a28"
+       ]
+      },
+      {
+       "id": "1236",
+       "role": {
+        "zh": "生產巧克力，旗下有 77 與禮坊品牌",
+        "en": "Makes chocolate and runs two confectionery brands, including 77"
+       },
+       "src": [
+        "a29"
+       ]
+      },
+      {
+       "id": "7791",
+       "role": {
+        "zh": "生產杜老爺冰品與急凍熟麵",
+        "en": "Makes Duroyal ice cream and quick-frozen cooked noodles"
+       },
+       "src": [
+        "a30"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beverage",
+   "name": {
+    "zh": "飲料製造",
+    "en": "Beverage Making"
+   },
+   "summary": {
+    "zh": "萃取茶湯或調配果汁與乳品，經過加熱殺菌後裝進瓶、罐、紙盒。",
+    "en": "Brew tea or blend juice and dairy, heat-treat it, then fill bottles, cans and cartons."
+   },
+   "segments": [
+    {
+     "id": "tea-drink",
+     "name": {
+      "zh": "茶與包裝飲料",
+      "en": "Tea and packaged drinks"
+     },
+     "note": {
+      "zh": "這是本館主機生產的那一類飲料。",
+      "en": "This is the kind of drink the main line in this pavilion fills."
+     },
+     "companies": [
+      {
+       "id": "1216",
+       "role": {
+        "zh": "推出茶裏王、麥香等包裝茶飲品牌",
+        "en": "Sells its own well-known brands of packaged tea and drinks"
+       },
+       "src": [
+        "a31"
+       ]
+      },
+      {
+       "id": "1234",
+       "role": {
+        "zh": "生產汽水、沙士、茶飲與果汁等飲料",
+        "en": "Produces sodas including sarsaparilla, plus tea and juice drinks"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "1217",
+       "role": {
+        "zh": "生產並銷售麥仔茶等瓶裝飲料",
+        "en": "Sells bottled barley tea and other drinks"
+       },
+       "src": [
+        "a34"
+       ]
+      },
+      {
+       "id": "1218",
+       "role": {
+        "zh": "生產包裝水、氣泡水與仙草蜜等飲品",
+        "en": "Makes bottled water, sparkling water and grass jelly drinks"
+       },
+       "src": [
+        "a33"
+       ]
+      },
+      {
+       "id": "2593.T",
+       "role": {
+        "zh": "製造綠茶與抹茶產品，代表品牌お～いお茶",
+        "en": "Makes green tea and matcha products, led by the Oi Ocha brand"
+       },
+       "src": [
+        "a35"
+       ]
+      },
+      {
+       "id": "KO",
+       "role": {
+        "zh": "經營汽水、果汁、咖啡與水等飲料品牌",
+        "en": "Owns sparkling drink, juice, coffee and water brands"
+       },
+       "src": [
+        "a36"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dairy-juice",
+     "name": {
+      "zh": "乳品與果汁",
+      "en": "Dairy and juice"
+     },
+     "note": {
+      "zh": "乳品與果汁對加熱殺菌與低溫保存的要求較高。",
+      "en": "Milk and juice call for careful heat treatment and cold storage."
+     },
+     "companies": [
+      {
+       "id": "1201",
+       "role": {
+        "zh": "生產牛奶、優酪乳與果汁飲料",
+        "en": "Produces milk, drinking yogurt and juice drinks"
+       },
+       "src": [
+        "a37"
+       ]
+      },
+      {
+       "id": "1216",
+       "role": {
+        "zh": "以瑞穗品牌銷售鮮乳與調味乳",
+        "en": "Sells fresh and flavored milk under its own dairy brand"
+       },
+       "src": [
+        "a31"
+       ]
+      },
+      {
+       "id": "7743",
+       "role": {
+        "zh": "以超高壓技術製作冷壓蔬果汁",
+        "en": "Uses high-pressure processing to make cold-pressed juices"
+       },
+       "src": [
+        "a38"
+       ]
+      },
+      {
+       "id": "BN.PA",
+       "role": {
+        "zh": "經營乳品、植物基飲品與瓶裝水品牌",
+        "en": "Owns dairy, plant-based drink and bottled water brands"
+       },
+       "src": [
+        "a39"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "packaging",
+   "name": {
+    "zh": "包裝容器與代工充填",
+    "en": "Packaging and Contract Filling"
+   },
+   "summary": {
+    "zh": "瓶胚、瓶蓋、金屬罐、紙盒與標籤決定飲料怎麼裝；也有業者替品牌代工充填。",
+    "en": "Preforms, caps, cans, cartons and labels determine how drinks are packed; some firms also fill for brand owners."
+   },
+   "segments": [
+    {
+     "id": "bottle-cap",
+     "name": {
+      "zh": "瓶胚、瓶蓋與寶特瓶",
+      "en": "Preforms, caps and PET bottles"
+     },
+     "note": {
+      "zh": "聚酯粒先射出成瓶胚，加熱後再吹成瓶子。",
+      "en": "Polyester pellets are molded into preforms, then heated and blown into bottles."
+     },
+     "companies": [
+      {
+       "id": "9939",
+       "role": {
+        "zh": "生產飲料瓶蓋、瓶胚與寶特瓶",
+        "en": "Makes caps, preforms and PET bottles"
+       },
+       "src": [
+        "a40"
+       ]
+      },
+      {
+       "id": "9907",
+       "role": {
+        "zh": "在中國大陸生產瓶蓋、瓶胚與寶特瓶",
+        "en": "Makes caps, preforms and PET bottles in mainland China"
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "1402",
+       "role": {
+        "zh": "生產固聚酯粒與各式聚酯瓶",
+        "en": "Produces solid-state polyester chips and PET bottles"
+       },
+       "src": [
+        "a42"
+       ]
+      },
+      {
+       "id": "5901.T",
+       "role": {
+        "zh": "製造飲料用寶特瓶與瓶蓋容器",
+        "en": "Manufactures PET bottles and caps for drinks"
+       },
+       "src": [
+        "a43"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "can-carton",
+     "name": {
+      "zh": "金屬罐與紙盒",
+      "en": "Cans and cartons"
+     },
+     "note": {
+      "zh": "金屬罐能擋光與氧氣；多層紙盒可做常溫保存的無菌包裝。",
+      "en": "Cans block light and oxygen; multilayer cartons can pack shelf-stable drinks aseptically."
+     },
+     "companies": [
+      {
+       "id": "9907",
+       "role": {
+        "zh": "以自產馬口鐵印鐵製作食品飲料空罐",
+        "en": "Prints its own tinplate and makes empty food and drink cans"
+       },
+       "src": [
+        "a44"
+       ]
+      },
+      {
+       "id": "8411",
+       "role": {
+        "zh": "生產馬口鐵三片罐與鋁製兩片罐",
+        "en": "Makes three-piece tinplate cans and two-piece aluminum cans"
+       },
+       "src": [
+        "a45"
+       ]
+      },
+      {
+       "id": "5901.T",
+       "role": {
+        "zh": "製造咖啡、汽水與啤酒用的空罐",
+        "en": "Manufactures empty cans for coffee, soft drinks and beer"
+       },
+       "src": [
+        "a43"
+       ]
+      },
+      {
+       "id": "CCK",
+       "role": {
+        "zh": "生產啤酒與汽水等飲料用金屬罐",
+        "en": "Makes metal beverage cans for beer and soft drinks"
+       },
+       "src": [
+        "a46"
+       ]
+      },
+      {
+       "id": "tetra-pak",
+       "role": {
+        "zh": "供應牛奶、果汁等使用的紙盒包裝",
+        "en": "Supplies carton packages for milk, juice and other drinks"
+       },
+       "src": [
+        "a47"
+       ]
+      },
+      {
+       "id": "SIGN.SW",
+       "role": {
+        "zh": "供應無菌紙盒與袋裝的包裝系統",
+        "en": "Supplies aseptic carton and pouch packaging systems"
+       },
+       "src": [
+        "a48"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "label",
+     "name": {
+      "zh": "瓶身收縮標籤",
+      "en": "Shrink sleeve labels"
+     },
+     "note": {
+      "zh": "收縮膜套上瓶身後受熱貼合。",
+      "en": "Sleeves are placed over bottles and shrunk to fit with heat."
+     },
+     "companies": [
+      {
+       "id": "8421",
+       "role": {
+        "zh": "生產收縮膜標籤與套標設備",
+        "en": "Produces shrink sleeve labels and sleeving machines"
+       },
+       "src": [
+        "a49"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "contract-filling",
+     "name": {
+      "zh": "代工充填",
+      "en": "Contract filling"
+     },
+     "note": {
+      "zh": "品牌提供配方，代工廠負責調配、殺菌與裝瓶。",
+      "en": "Brands supply recipes; contract fillers blend, sterilize and fill."
+     },
+     "companies": [
+      {
+       "id": "9939",
+       "role": {
+        "zh": "替飲料品牌做無菌充填與熱充填代工",
+        "en": "Provides aseptic and hot-fill contract filling for drink brands"
+       },
+       "src": [
+        "a40"
+       ]
+      },
+      {
+       "id": "9907",
+       "role": {
+        "zh": "在中國大陸設廠做飲料無菌充填代工",
+        "en": "Runs aseptic contract filling plants for drinks in mainland China"
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "1217",
+       "role": {
+        "zh": "透過轉投資公司做無菌冷充填代工",
+        "en": "Offers aseptic cold filling through an invested company"
+       },
+       "src": [
+        "a34"
+       ]
+      },
+      {
+       "id": "1294",
+       "role": {
+        "zh": "代工軟袋包裝飲品，從研發到生產",
+        "en": "Develops and produces pouch drinks for other brands"
+       },
+       "src": [
+        "a50"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "machinery",
+   "name": {
+    "zh": "吹瓶、充填與食品機械",
+    "en": "Blowing, Filling and Food Machinery"
+   },
+   "summary": {
+    "zh": "吹瓶機、充填機、熱交換器與烘焙設備，是食品與飲料工廠的生產工具。",
+    "en": "Blow molders, fillers, heat exchangers and bakery equipment are the tools of food and drink plants."
+   },
+   "segments": [
+    {
+     "id": "blow-fill",
+     "name": {
+      "zh": "吹瓶與充填設備",
+      "en": "Bottle blowing and filling"
+     },
+     "note": {
+      "zh": "主機上的吹瓶輪、充填轉盤與旋蓋輪屬於這一類。",
+      "en": "The blow wheel, filling carousel and capper on the main line belong here."
+     },
+     "companies": [
+      {
+       "id": "4575",
+       "role": {
+        "zh": "製造寶特瓶拉伸吹瓶機並規劃整廠",
+        "en": "Builds PET stretch blow molding machines and plans plants"
+       },
+       "src": [
+        "a51"
+       ]
+      },
+      {
+       "id": "KRN.DE",
+       "role": {
+        "zh": "供應吹瓶、充填、貼標與包裝整線",
+        "en": "Supplies lines for blowing, filling, labeling and packing"
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "khs",
+       "role": {
+        "zh": "供應果汁與茶飲的充填與包裝產線",
+        "en": "Supplies filling and packing lines for juice and iced tea"
+       },
+       "src": [
+        "a53"
+       ]
+      },
+      {
+       "id": "sidel",
+       "role": {
+        "zh": "提供吹瓶、充填與無菌飲料產線",
+        "en": "Offers blowing, filling and aseptic beverage lines"
+       },
+       "src": [
+        "a54"
+       ]
+      },
+      {
+       "id": "6340.T",
+       "role": {
+        "zh": "製造飲料無菌充填與瓶裝系統",
+        "en": "Builds aseptic filling and bottling systems for drinks"
+       },
+       "src": [
+        "a55",
+        "a40"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "process-equipment",
+     "name": {
+      "zh": "熱交換與分離設備",
+      "en": "Heat exchange and separation"
+     },
+     "note": {
+      "zh": "茶湯要過濾分離、加熱殺菌、再冷卻。",
+      "en": "Tea is clarified, heat-treated and then cooled."
+     },
+     "companies": [
+      {
+       "id": "tetra-pak",
+       "role": {
+        "zh": "供應超高溫殺菌等液態食品加工設備",
+        "en": "Supplies UHT and other liquid food processing equipment"
+       },
+       "src": [
+        "a56"
+       ]
+      },
+      {
+       "id": "ALFA.ST",
+       "role": {
+        "zh": "供應飲料製程用的衛生型熱交換器",
+        "en": "Supplies hygienic heat exchangers for beverage processing"
+       },
+       "src": [
+        "a57"
+       ]
+      },
+      {
+       "id": "G1A.DE",
+       "role": {
+        "zh": "供應食品飲料廠的離心分離與製程設備",
+        "en": "Supplies centrifuges and process equipment to food and drink plants"
+       },
+       "src": [
+        "a58"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "food-machine",
+     "name": {
+      "zh": "食品機械與器具",
+      "en": "Food machinery and tools"
+     },
+     "note": {
+      "zh": "攪拌、整形、烘烤用的機器與模具。",
+      "en": "Machines and pans for mixing, shaping and baking."
+     },
+     "companies": [
+      {
+       "id": "1580",
+       "role": {
+        "zh": "製造烘焙用攪拌機、整形機與烤爐",
+        "en": "Builds bakery mixers, molders and ovens"
+       },
+       "src": [
+        "a59"
+       ]
+      },
+      {
+       "id": "6671",
+       "role": {
+        "zh": "製造吐司盒、烤盤與蛋糕模等烘焙器具",
+        "en": "Makes bread pans, baking trays and cake molds"
+       },
+       "src": [
+        "a60"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cold-chain-retail",
+   "name": {
+    "zh": "冷鏈與零售通路",
+    "en": "Cold Chain and Retail"
+   },
+   "summary": {
+    "zh": "需要冷藏或冷凍的食品靠低溫倉儲與車隊運送，最後在超商與超市的架上和你見面。",
+    "en": "Chilled and frozen foods travel through cold storage and temperature-controlled trucks before reaching store shelves."
+   },
+   "segments": [
+    {
+     "id": "cold-storage",
+     "name": {
+      "zh": "冷藏冷凍倉儲與配送",
+      "en": "Cold storage and delivery"
+     },
+     "note": {
+      "zh": "溫度要從倉庫、貨車一路守到門市。",
+      "en": "Temperature has to hold from warehouse to truck to store."
+     },
+     "companies": [
+      {
+       "id": "8905",
+       "role": {
+        "zh": "經營冷凍冷藏倉儲並提供冷鏈物流",
+        "en": "Runs frozen and chilled warehouses with cold chain logistics"
+       },
+       "src": [
+        "a61"
+       ]
+      },
+      {
+       "id": "2608",
+       "role": {
+        "zh": "以低溫物流承做統倉與通路配送",
+        "en": "Handles consolidated warehousing and store delivery under refrigeration"
+       },
+       "src": [
+        "a62"
+       ]
+      },
+      {
+       "id": "LINE",
+       "role": {
+        "zh": "經營溫控倉儲與低溫運輸服務",
+        "en": "Operates temperature-controlled warehouses and transport"
+       },
+       "src": [
+        "a63"
+       ]
+      },
+      {
+       "id": "2871.T",
+       "role": {
+        "zh": "提供食品低溫保管與運送服務",
+        "en": "Provides temperature-controlled food storage and transport"
+       },
+       "src": [
+        "a64"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "convenience-retail",
+     "name": {
+      "zh": "便利商店與社區超市",
+      "en": "Convenience and neighborhood stores"
+     },
+     "note": {
+      "zh": "瓶裝茶最常被拿起的地方。",
+      "en": "Where bottled tea is most often picked up."
+     },
+     "companies": [
+      {
+       "id": "2912",
+       "role": {
+        "zh": "經營 7-ELEVEN 門市，販售飲料與鮮食",
+        "en": "Operates 7-ELEVEN stores selling drinks and fresh food"
+       },
+       "src": [
+        "a65"
+       ]
+      },
+      {
+       "id": "5903",
+       "role": {
+        "zh": "經營全家便利商店，販售飲料與鮮食",
+        "en": "Operates FamilyMart stores selling drinks and fresh food"
+       },
+       "src": [
+        "a66"
+       ]
+      },
+      {
+       "id": "2945",
+       "role": {
+        "zh": "經營美廉社等社區型民生消費通路",
+        "en": "Runs Simple Mart and other neighborhood grocery formats"
+       },
+       "src": [
+        "a67"
+       ]
+      },
+      {
+       "id": "3382.T",
+       "role": {
+        "zh": "以便利商店為主業的零售控股公司",
+        "en": "Retail holding company focused on convenience stores"
+       },
+       "src": [
+        "a68"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "茶飲料是非酒精飲料的最大宗",
+    "en": "Tea drinks lead non-alcoholic beverages"
+   },
+   "text": {
+    "zh": "經濟部統計處資料（2025 年 7 月發布）：2024 年台灣非酒精飲料產值約 610 億元，其中茶類飲料 216 億元，占 35.5%。可以到超商冰櫃數一數茶飲占了幾排。",
+    "en": "Ministry of Economic Affairs data released in July 2025 put Taiwan’s 2024 non-alcoholic beverage output at about NT$61 billion, with tea drinks at NT$21.6 billion, or 35.5%. Count how many rows of a store cooler hold tea."
+   },
+   "src": [
+    "a69"
+   ]
+  },
+  {
+   "title": {
+    "zh": "便利商店有多密",
+    "en": "How dense are convenience stores?"
+   },
+   "text": {
+    "zh": "經濟部統計處引用流通快訊資料：2025 年 8 月全台便利商店 14,236 家；2025 年 7 月平均每 1,659 人有一家。走一趟住家附近，看看步行十分鐘內有幾家。",
+    "en": "The Ministry of Economic Affairs, citing retail industry data, counted 14,236 convenience stores in Taiwan in August 2025, about one per 1,659 residents in July 2025. See how many are within a ten-minute walk of home."
+   },
+   "src": [
+    "a70"
+   ]
+  },
+  {
+   "title": {
+    "zh": "從瓶身形狀找充填方式的線索",
+    "en": "Bottle shape hints at the filling method"
+   },
+   "text": {
+    "zh": "熱充填的寶特瓶在茶湯冷卻時會形成部分真空，瓶身常設有平面的「真空面板」；無菌充填在常溫裝瓶，瓶子通常較輕、造型較自由。這只是線索，不能單憑瓶型下判斷（資料查閱：2026 年 12 月）。",
+    "en": "A hot-filled PET bottle develops a partial vacuum as the drink cools, so it often has flat vacuum panels. Aseptic filling happens at room temperature, so those bottles are usually lighter and freer in shape. Treat this as a clue, not proof. Accessed December 2026."
+   },
+   "src": [
+    "a71"
+   ]
+  },
+  {
+   "title": {
+    "zh": "翻到背面看是誰做的",
+    "en": "Read the back of the label"
+   },
+   "text": {
+    "zh": "食品安全衛生管理法第 22 條要求包裝食品標示有效日期，以及製造廠商或國內負責廠商的名稱、電話與地址。飲料品牌可以委託代工廠充填，比對兩瓶不同品牌的茶，看看標示寫了哪些公司（法規查閱：2026 年 12 月）。",
+    "en": "Article 22 of Taiwan’s food safety law requires packaged food to show an expiry date and the name, phone number and address of the maker or the responsible domestic firm. Brands can outsource filling, so compare the labels on two teas and see which companies appear. Accessed December 2026."
+   },
+   "src": [
+    "a72",
+    "a40"
+   ]
+  },
+  {
+   "title": {
+    "zh": "喝完的寶特瓶去哪裡",
+    "en": "Where empty bottles go"
+   },
+   "text": {
+    "zh": "2025 年 6 月環境部長表示，台灣寶特瓶回收率已達 95%；同一場活動中，民間專案小組提出 2030 年飲料商寶特瓶再生塑膠含量達 30% 的目標。可以留意瓶身是否標示使用再生料。",
+    "en": "In June 2025 Taiwan’s environment minister said PET bottle recovery had reached 95%. At the same event a civil-society task force set a goal of 30% recycled content in drink makers’ PET bottles by 2030. Look for recycled-content claims on bottles."
+   },
+   "src": [
+    "a73"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "業務範疇",
+   "publisher": "大成長城企業",
+   "url": "https://www.dachan.com/concept",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "台灣卜蜂簡介",
+   "publisher": "台灣卜蜂企業",
+   "url": "https://www.cptwn.com.tw/category.asp?category_id=8",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "企業概況",
+   "publisher": "超秦企業",
+   "url": "https://www.qinchicken.com/index.php?code=list&ids=918",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "What Does ADM Do?",
+   "publisher": "ADM",
+   "url": "https://www.adm.com/en-us/about-adm/",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "Markets we Serve",
+   "publisher": "Bunge",
+   "url": "https://www.bunge.com/our-businesses",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "公司簡介",
+   "publisher": "大統益",
+   "url": "https://www.ttet.com.tw/index.php?option=module&lang=cht&task=pageinfo&id=306&index=1",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "公司官網",
+   "publisher": "富味鄉",
+   "url": "https://www.flavor.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "公司官網",
+   "publisher": "福壽實業",
+   "url": "https://www.fwusow.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "公司官網",
+   "publisher": "福懋油脂",
+   "url": "https://www.fopco.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "事業範疇",
+   "publisher": "聯華實業控股",
+   "url": "https://www.lhicholdings.com/about/about02/",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "公司官網",
+   "publisher": "台灣農林",
+   "url": "https://www.ttch.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "公司官網",
+   "publisher": "台榮產業",
+   "url": "http://www.tairoun.com.tw/index.php",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "公司官網",
+   "publisher": "環泰企業",
+   "url": "https://www.fructose.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "公司官網",
+   "publisher": "臺鹽實業",
+   "url": "https://www.tybio.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "公司官網",
+   "publisher": "生合生物科技",
+   "url": "https://www.synbiotech.com/",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "The Ajinomoto Group Global Website",
+   "publisher": "Ajinomoto",
+   "url": "https://www.ajinomoto.com/",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "Kerry Group: Taste & Nutrition",
+   "publisher": "Kerry Group",
+   "url": "https://www.kerry.com/",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "Taste & Wellbeing",
+   "publisher": "Givaudan",
+   "url": "https://www.givaudan.com/taste-wellbeing",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "About us",
+   "publisher": "Tate & Lyle",
+   "url": "https://www.tateandlyle.com/about-us",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "公司官網",
+   "publisher": "德麥食品",
+   "url": "https://www.tehmag.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "公司官網（簡體中文）",
+   "publisher": "鮮活控股",
+   "url": "https://www.sunjuice.com/",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "關於南僑",
+   "publisher": "南僑集團",
+   "url": "https://www.namchow.com.tw/about",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "公司官網",
+   "publisher": "味王",
+   "url": "https://www.vewong.com/",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "公司經營理念",
+   "publisher": "中華食品",
+   "url": "https://www.herngyih.com.tw/about/85.htm",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "Kikkoman Global Website",
+   "publisher": "Kikkoman",
+   "url": "https://www.kikkoman.com/en/",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "About NISSIN",
+   "publisher": "NISSIN FOODS Group",
+   "url": "https://www.nissin.com/en_jp/about/",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "企業由來",
+   "publisher": "佳格食品",
+   "url": "https://www.sfworldwide.com/companystory",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "零嘴龍頭十年鮮食大計（轉載自商業周刊，2022-05-30）",
+   "publisher": "科技新報",
+   "url": "https://technews.tw/?p=910026",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "關於宏亞",
+   "publisher": "宏亞食品",
+   "url": "https://www.hunya.com.tw/about",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "公司官網",
+   "publisher": "皇家可口",
+   "url": "https://luckyroyal.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "品牌一覽",
+   "publisher": "統一企業集團 PECOS",
+   "url": "https://www.pecos.com.tw/brands.html",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "公司官網",
+   "publisher": "黑松",
+   "url": "https://www.heysong.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "關於泰山",
+   "publisher": "泰山企業",
+   "url": "https://www.taisun.com.tw/our-company/about-taisun/",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "無菌冷充填",
+   "publisher": "愛之味",
+   "url": "https://www.agv.com.tw/%e7%84%a1%e8%8f%8c%e5%86%b7%e5%85%85%e5%a1%ab/",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "ITO EN Global Website",
+   "publisher": "ITO EN",
+   "url": "https://www.itoen-global.com/",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "The Coca-Cola Company Brands",
+   "publisher": "The Coca-Cola Company",
+   "url": "https://www.coca-colacompany.com/brands",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "公司沿革",
+   "publisher": "味全",
+   "url": "https://www.weichuan.com.tw/tw/about/history",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "公司官網",
+   "publisher": "金利食安科技",
+   "url": "https://www.kfs-foodtech.com/",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "Brands",
+   "publisher": "Danone",
+   "url": "https://www.danone.com/brands.html",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "Beverage OEM Capabilities",
+   "publisher": "宏全國際",
+   "url": "https://www.honchuan.com/en/beverage-oem/capability",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "寶特瓶相關產品",
+   "publisher": "統一實業",
+   "url": "https://www.tonyi.com.tw/show_products.php?id=8",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "遠東新世紀股份有限公司",
+   "publisher": "遠東集團",
+   "url": "https://www.feg.com.tw/tw/business/company.aspx?id=103",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "Packaging Business",
+   "publisher": "Toyo Seikan Group Holdings",
+   "url": "https://www.tskg-hd.com/en/group/service/package/",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "馬口鐵罐產品",
+   "publisher": "統一實業",
+   "url": "https://www.tonyi.com.tw/show_products.php?id=7",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "台廠三片式馬口鐵罐、兩片式鋁罐市占率寶座換人坐（2026-04-14）",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260414701750-430503",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "Beverage Packaging",
+   "publisher": "Crown Holdings",
+   "url": "https://www.crowncork.com/beverage-packaging",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "Carton packages for food and beverages",
+   "publisher": "Tetra Pak",
+   "url": "https://www.tetrapak.com/solutions/packaging/packages",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "SIG: aseptic carton, bag-in-box and spouted pouch",
+   "publisher": "SIG",
+   "url": "https://www.sig.biz/en",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "公司官網",
+   "publisher": "旭源包裝科技",
+   "url": "https://www.xuyuanpack.com/",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "公司官網",
+   "publisher": "漢田生技",
+   "url": "https://www.htbios.com/",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "PET Bottle Blow Molding Machine",
+   "publisher": "銓寶工業",
+   "url": "https://www.chumpower.com/en/index.html",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "Products",
+   "publisher": "Krones",
+   "url": "https://www.krones.com/en/products/",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "Juice & iced tea",
+   "publisher": "KHS Group",
+   "url": "https://www.khs.com/en/products/machines-equipment/juice-iced-tea",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "Complete lines and components for food & beverage",
+   "publisher": "Sidel",
+   "url": "https://www.sidel.com/en",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "Shibuya Corporation",
+   "publisher": "Shibuya Corporation",
+   "url": "https://www.shibuya.co.jp/en/",
+   "checked": "2026-12-27"
+  },
+  "a56": {
+   "title": "Processing equipment",
+   "publisher": "Tetra Pak",
+   "url": "https://www.tetrapak.com/solutions/processing",
+   "checked": "2026-12-27"
+  },
+  "a57": {
+   "title": "Beverage processing",
+   "publisher": "Alfa Laval",
+   "url": "https://www.alfalaval.com/industries/food-dairy-and-beverage/beverage-processing/",
+   "checked": "2026-12-27"
+  },
+  "a58": {
+   "title": "Centrifuges & Separation Equipment",
+   "publisher": "GEA",
+   "url": "https://www.gea.com/en/products/centrifuges-separation/",
+   "checked": "2026-12-27"
+  },
+  "a59": {
+   "title": "公司官網",
+   "publisher": "新麥企業",
+   "url": "https://www.sinmag.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a60": {
+   "title": "公司官網",
+   "publisher": "三能集團控股",
+   "url": "https://www.sanneng.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a61": {
+   "title": "倉儲事業",
+   "publisher": "裕國冷凍冷藏",
+   "url": "https://www.eaglegroup.com.tw/warehouse.php",
+   "checked": "2026-12-27"
+  },
+  "a62": {
+   "title": "嘉里大榮聚焦低溫物流與科學城發展（2025-09-03）",
+   "publisher": "ETtoday 財經雲",
+   "url": "https://finance.ettoday.net/news/3027137",
+   "checked": "2026-12-27"
+  },
+  "a63": {
+   "title": "Lineage: cold storage and transportation",
+   "publisher": "Lineage",
+   "url": "https://www.onelineage.com/",
+   "checked": "2026-12-27"
+  },
+  "a64": {
+   "title": "Nichirei Logistics Group",
+   "publisher": "Nichirei Logistics Group",
+   "url": "https://www.nichirei-logi.co.jp/english/",
+   "checked": "2026-12-27"
+  },
+  "a65": {
+   "title": "2025 永續報告書第三章",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/images/report/2025_CH3_CH.pdf",
+   "checked": "2026-12-27"
+  },
+  "a66": {
+   "title": "公司官網",
+   "publisher": "全家便利商店",
+   "url": "https://www.family.com.tw/Marketing/zh",
+   "checked": "2026-12-27"
+  },
+  "a67": {
+   "title": "三商家購通路品牌「美廉社」",
+   "publisher": "三商家購",
+   "url": "https://www.simplemartretail.com/",
+   "checked": "2026-12-27"
+  },
+  "a68": {
+   "title": "Seven & i Holdings",
+   "publisher": "Seven & i Holdings",
+   "url": "https://www.7andi.com/en/",
+   "checked": "2026-12-27"
+  },
+  "a69": {
+   "title": "Taiwan's non-alcoholic drink output tops NT$60 billion in 2024: MOEA（2025-07-08）",
+   "publisher": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2025/07/08/2003839905",
+   "checked": "2026-12-27"
+  },
+  "a70": {
+   "title": "我國便利商店營業額穩定成長，2025年可望續創新高（2025-10-16）",
+   "publisher": "經濟部統計處",
+   "url": "https://www.moea.gov.tw/MNS/Populace/news/News.aspx?kind=1&menu_id=40&news_id=120778",
+   "checked": "2026-12-27"
+  },
+  "a71": {
+   "title": "Packaging and storage of orange juice",
+   "publisher": "Tetra Pak Orange Book",
+   "url": "https://orangebook.tetrapak.com/chapter/packaging-and-storage-orange-juice",
+   "checked": "2026-12-27"
+  },
+  "a72": {
+   "title": "食品安全衛生管理法第 22 條",
+   "publisher": "全國法規資料庫",
+   "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0040001&flno=22",
+   "checked": "2026-12-27"
+  },
+  "a73": {
+   "title": "世界環境日前夕「瓶到瓶」民間專案小組正式成軍（2025-06-04）",
+   "publisher": "蕃新聞",
+   "url": "https://n.yam.com/Article/20250604696454",
+   "checked": "2026-12-27"
+  }
+ }
+}

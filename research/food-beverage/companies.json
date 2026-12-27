@@ -1,0 +1,728 @@
+[
+ {
+  "id": "2913",
+  "name": {
+   "zh": "農林",
+   "en": "Taiwan Tea Corporation"
+  },
+  "market": "TWSE",
+  "ticker": "2913",
+  "country": "TW",
+  "url": "https://www.ttch.com.tw"
+ },
+ {
+  "id": "1210",
+  "name": {
+   "zh": "大成",
+   "en": "DaChan Great Wall"
+  },
+  "market": "TWSE",
+  "ticker": "1210",
+  "country": "TW",
+  "url": "https://www.dachan.com"
+ },
+ {
+  "id": "1215",
+  "name": {
+   "zh": "卜蜂",
+   "en": "Charoen Pokphand Enterprise Taiwan"
+  },
+  "market": "TWSE",
+  "ticker": "1215",
+  "country": "TW",
+  "url": "https://www.cptwn.com.tw"
+ },
+ {
+  "id": "8345",
+  "name": {
+   "zh": "超秦",
+   "en": "Super Qin Enterprise"
+  },
+  "market": "ESB",
+  "ticker": "8345",
+  "country": "TW",
+  "url": "https://www.qinchicken.com"
+ },
+ {
+  "id": "1232",
+  "name": {
+   "zh": "大統益",
+   "en": "TTET Union"
+  },
+  "market": "TWSE",
+  "ticker": "1232",
+  "country": "TW",
+  "url": "https://www.ttet.com.tw"
+ },
+ {
+  "id": "1260",
+  "name": {
+   "zh": "富味鄉",
+   "en": "Flavor Full Foods"
+  },
+  "market": "ESB",
+  "ticker": "1260",
+  "country": "TW",
+  "url": "https://www.flavor.com.tw"
+ },
+ {
+  "id": "1219",
+  "name": {
+   "zh": "福壽",
+   "en": "Fwusow Industry"
+  },
+  "market": "TWSE",
+  "ticker": "1219",
+  "country": "TW",
+  "url": "https://www.fwusow.com.tw"
+ },
+ {
+  "id": "1225",
+  "name": {
+   "zh": "福懋油",
+   "en": "Formosa Oilseed Processing"
+  },
+  "market": "TWSE",
+  "ticker": "1225",
+  "country": "TW",
+  "url": "https://www.fopco.com.tw"
+ },
+ {
+  "id": "1229",
+  "name": {
+   "zh": "聯華",
+   "en": "Lien Hwa Industrial Holdings"
+  },
+  "market": "TWSE",
+  "ticker": "1229",
+  "country": "TW",
+  "url": "https://www.lhicholdings.com"
+ },
+ {
+  "id": "ADM",
+  "name": {
+   "zh": "ADM",
+   "en": "ADM"
+  },
+  "market": "US",
+  "ticker": "ADM",
+  "country": "US",
+  "url": "https://www.adm.com"
+ },
+ {
+  "id": "BG",
+  "name": {
+   "zh": "邦吉",
+   "en": "Bunge"
+  },
+  "market": "US",
+  "ticker": "BG",
+  "country": "US",
+  "url": "https://www.bunge.com"
+ },
+ {
+  "id": "1220",
+  "name": {
+   "zh": "台榮",
+   "en": "Tairoun Products"
+  },
+  "market": "TWSE",
+  "ticker": "1220",
+  "country": "TW",
+  "url": "http://www.tairoun.com.tw"
+ },
+ {
+  "id": "4207",
+  "name": {
+   "zh": "環泰",
+   "en": "Taiwan Fructose"
+  },
+  "market": "TPEX",
+  "ticker": "4207",
+  "country": "TW",
+  "url": "https://www.fructose.com.tw"
+ },
+ {
+  "id": "1737",
+  "name": {
+   "zh": "臺鹽",
+   "en": "Taiyen Biotech"
+  },
+  "market": "TWSE",
+  "ticker": "1737",
+  "country": "TW",
+  "url": "https://www.tybio.com.tw"
+ },
+ {
+  "id": "1295",
+  "name": {
+   "zh": "生合",
+   "en": "Synbio Tech"
+  },
+  "market": "TPEX",
+  "ticker": "1295",
+  "country": "TW",
+  "url": "https://www.synbiotech.com"
+ },
+ {
+  "id": "2802.T",
+  "name": {
+   "zh": "味之素",
+   "en": "Ajinomoto"
+  },
+  "market": "JP",
+  "ticker": "2802.T",
+  "country": "JP",
+  "url": "https://www.ajinomoto.com"
+ },
+ {
+  "id": "KRZ.IR",
+  "name": {
+   "zh": "Kerry",
+   "en": "Kerry Group"
+  },
+  "market": "EU",
+  "ticker": "KRZ.IR",
+  "country": "IE",
+  "url": "https://www.kerry.com"
+ },
+ {
+  "id": "GIVN.SW",
+  "name": {
+   "zh": "奇華頓",
+   "en": "Givaudan"
+  },
+  "market": "EU",
+  "ticker": "GIVN.SW",
+  "country": "CH",
+  "url": "https://www.givaudan.com"
+ },
+ {
+  "id": "TATE.L",
+  "name": {
+   "zh": "泰萊",
+   "en": "Tate & Lyle"
+  },
+  "market": "OTHER",
+  "ticker": "TATE.L",
+  "country": "GB",
+  "url": "https://www.tateandlyle.com"
+ },
+ {
+  "id": "1264",
+  "name": {
+   "zh": "德麥",
+   "en": "Tehmag Foods"
+  },
+  "market": "TPEX",
+  "ticker": "1264",
+  "country": "TW",
+  "url": "https://www.tehmag.com.tw"
+ },
+ {
+  "id": "1256",
+  "name": {
+   "zh": "鮮活果汁-KY",
+   "en": "Sunjuice Holdings"
+  },
+  "market": "TWSE",
+  "ticker": "1256",
+  "country": "TW",
+  "url": "https://www.sunjuice.com"
+ },
+ {
+  "id": "1702",
+  "name": {
+   "zh": "南僑",
+   "en": "Namchow"
+  },
+  "market": "TWSE",
+  "ticker": "1702",
+  "country": "TW",
+  "url": "https://www.namchow.com.tw"
+ },
+ {
+  "id": "1227",
+  "name": {
+   "zh": "佳格",
+   "en": "Standard Foods"
+  },
+  "market": "TWSE",
+  "ticker": "1227",
+  "country": "TW",
+  "url": "https://www.sfworldwide.com"
+ },
+ {
+  "id": "1203",
+  "name": {
+   "zh": "味王",
+   "en": "Ve Wong"
+  },
+  "market": "TWSE",
+  "ticker": "1203",
+  "country": "TW",
+  "url": "https://www.vewong.com"
+ },
+ {
+  "id": "4205",
+  "name": {
+   "zh": "中華食",
+   "en": "Chung Hwa Foods"
+  },
+  "market": "TPEX",
+  "ticker": "4205",
+  "country": "TW",
+  "url": "https://www.herngyih.com.tw"
+ },
+ {
+  "id": "2801.T",
+  "name": {
+   "zh": "龜甲萬",
+   "en": "Kikkoman"
+  },
+  "market": "JP",
+  "ticker": "2801.T",
+  "country": "JP",
+  "url": "https://www.kikkoman.com"
+ },
+ {
+  "id": "2897.T",
+  "name": {
+   "zh": "日清食品",
+   "en": "Nissin Foods"
+  },
+  "market": "JP",
+  "ticker": "2897.T",
+  "country": "JP",
+  "url": "https://www.nissin.com"
+ },
+ {
+  "id": "1231",
+  "name": {
+   "zh": "聯華食",
+   "en": "Lian Hwa Foods"
+  },
+  "market": "TWSE",
+  "ticker": "1231",
+  "country": "TW",
+  "url": "https://www.lianhwa.com.tw"
+ },
+ {
+  "id": "1236",
+  "name": {
+   "zh": "宏亞",
+   "en": "Hunya Foods"
+  },
+  "market": "TWSE",
+  "ticker": "1236",
+  "country": "TW",
+  "url": "https://www.hunya.com.tw"
+ },
+ {
+  "id": "7791",
+  "name": {
+   "zh": "皇家可口",
+   "en": "Lucky Royal"
+  },
+  "market": "TWSE",
+  "ticker": "7791",
+  "country": "TW",
+  "url": "https://luckyroyal.com.tw"
+ },
+ {
+  "id": "1216",
+  "name": {
+   "zh": "統一",
+   "en": "Uni-President Enterprises"
+  },
+  "market": "TWSE",
+  "ticker": "1216",
+  "country": "TW",
+  "url": "https://www.uni-president.com.tw"
+ },
+ {
+  "id": "1234",
+  "name": {
+   "zh": "黑松",
+   "en": "Hey Song"
+  },
+  "market": "TWSE",
+  "ticker": "1234",
+  "country": "TW",
+  "url": "https://www.heysong.com.tw"
+ },
+ {
+  "id": "1217",
+  "name": {
+   "zh": "愛之味",
+   "en": "AGV Products"
+  },
+  "market": "TWSE",
+  "ticker": "1217",
+  "country": "TW",
+  "url": "https://www.agv.com.tw"
+ },
+ {
+  "id": "1218",
+  "name": {
+   "zh": "泰山",
+   "en": "Taisun Enterprise"
+  },
+  "market": "TWSE",
+  "ticker": "1218",
+  "country": "TW",
+  "url": "https://www.taisun.com.tw"
+ },
+ {
+  "id": "2593.T",
+  "name": {
+   "zh": "伊藤園",
+   "en": "ITO EN"
+  },
+  "market": "JP",
+  "ticker": "2593.T",
+  "country": "JP",
+  "url": "https://www.itoen-global.com"
+ },
+ {
+  "id": "KO",
+  "name": {
+   "zh": "可口可樂",
+   "en": "The Coca-Cola Company"
+  },
+  "market": "US",
+  "ticker": "KO",
+  "country": "US",
+  "url": "https://www.coca-colacompany.com"
+ },
+ {
+  "id": "1201",
+  "name": {
+   "zh": "味全",
+   "en": "Wei Chuan Foods"
+  },
+  "market": "TWSE",
+  "ticker": "1201",
+  "country": "TW",
+  "url": "https://www.weichuan.com.tw"
+ },
+ {
+  "id": "7743",
+  "name": {
+   "zh": "金利食安",
+   "en": "KFS Foodtech"
+  },
+  "market": "TPEX",
+  "ticker": "7743",
+  "country": "TW",
+  "url": "https://www.kfs-foodtech.com"
+ },
+ {
+  "id": "BN.PA",
+  "name": {
+   "zh": "達能",
+   "en": "Danone"
+  },
+  "market": "EU",
+  "ticker": "BN.PA",
+  "country": "FR",
+  "url": "https://www.danone.com"
+ },
+ {
+  "id": "9939",
+  "name": {
+   "zh": "宏全",
+   "en": "Hon Chuan Enterprise"
+  },
+  "market": "TWSE",
+  "ticker": "9939",
+  "country": "TW",
+  "url": "https://www.honchuan.com"
+ },
+ {
+  "id": "9907",
+  "name": {
+   "zh": "統一實",
+   "en": "Ton Yi Industrial"
+  },
+  "market": "TWSE",
+  "ticker": "9907",
+  "country": "TW",
+  "url": "https://www.tonyi.com.tw"
+ },
+ {
+  "id": "1402",
+  "name": {
+   "zh": "遠東新",
+   "en": "Far Eastern New Century"
+  },
+  "market": "TWSE",
+  "ticker": "1402",
+  "country": "TW",
+  "url": "https://www.fenc.com"
+ },
+ {
+  "id": "5901.T",
+  "name": {
+   "zh": "東洋製罐",
+   "en": "Toyo Seikan"
+  },
+  "market": "JP",
+  "ticker": "5901.T",
+  "country": "JP",
+  "url": "https://www.tskg-hd.com"
+ },
+ {
+  "id": "8411",
+  "name": {
+   "zh": "福貞-KY",
+   "en": "Kingcan Holdings"
+  },
+  "market": "TWSE",
+  "ticker": "8411",
+  "country": "TW",
+  "url": "http://www.kingcanholdings.com"
+ },
+ {
+  "id": "CCK",
+  "name": {
+   "zh": "Crown",
+   "en": "Crown Holdings"
+  },
+  "market": "US",
+  "ticker": "CCK",
+  "country": "US",
+  "url": "https://www.crowncork.com"
+ },
+ {
+  "id": "tetra-pak",
+  "name": {
+   "zh": "利樂",
+   "en": "Tetra Pak"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "CH",
+  "url": "https://www.tetrapak.com"
+ },
+ {
+  "id": "SIGN.SW",
+  "name": {
+   "zh": "SIG",
+   "en": "SIG"
+  },
+  "market": "EU",
+  "ticker": "SIGN.SW",
+  "country": "CH",
+  "url": "https://www.sig.biz"
+ },
+ {
+  "id": "8421",
+  "name": {
+   "zh": "旭源",
+   "en": "Xu Yuan Packaging Technology"
+  },
+  "market": "TPEX",
+  "ticker": "8421",
+  "country": "TW",
+  "url": "https://www.xuyuanpack.com"
+ },
+ {
+  "id": "1294",
+  "name": {
+   "zh": "漢田生技",
+   "en": "Hantech Bio-Tech"
+  },
+  "market": "TPEX",
+  "ticker": "1294",
+  "country": "TW",
+  "url": "https://www.htbios.com"
+ },
+ {
+  "id": "4575",
+  "name": {
+   "zh": "銓寶",
+   "en": "Chumpower Machinery"
+  },
+  "market": "ESB",
+  "ticker": "4575",
+  "country": "TW",
+  "url": "https://www.chumpower.com"
+ },
+ {
+  "id": "KRN.DE",
+  "name": {
+   "zh": "Krones",
+   "en": "Krones"
+  },
+  "market": "EU",
+  "ticker": "KRN",
+  "country": "DE",
+  "url": "https://www.krones.com"
+ },
+ {
+  "id": "khs",
+  "name": {
+   "zh": "KHS",
+   "en": "KHS"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "DE",
+  "url": "https://www.khs.com"
+ },
+ {
+  "id": "sidel",
+  "name": {
+   "zh": "Sidel",
+   "en": "Sidel"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "FR",
+  "url": "https://www.sidel.com"
+ },
+ {
+  "id": "6340.T",
+  "name": {
+   "zh": "澀谷工業",
+   "en": "Shibuya Corporation"
+  },
+  "market": "JP",
+  "ticker": "6340.T",
+  "country": "JP",
+  "url": "https://www.shibuya.co.jp"
+ },
+ {
+  "id": "ALFA.ST",
+  "name": {
+   "zh": "阿法拉伐",
+   "en": "Alfa Laval"
+  },
+  "market": "EU",
+  "ticker": "ALFA.ST",
+  "country": "SE",
+  "url": "https://www.alfalaval.com"
+ },
+ {
+  "id": "G1A.DE",
+  "name": {
+   "zh": "GEA",
+   "en": "GEA Group"
+  },
+  "market": "EU",
+  "ticker": "G1A",
+  "country": "DE",
+  "url": "https://www.gea.com"
+ },
+ {
+  "id": "1580",
+  "name": {
+   "zh": "新麥",
+   "en": "Sinmag Equipment"
+  },
+  "market": "TPEX",
+  "ticker": "1580",
+  "country": "TW",
+  "url": "https://www.sinmag.com.tw"
+ },
+ {
+  "id": "6671",
+  "name": {
+   "zh": "三能-KY",
+   "en": "San Neng Group"
+  },
+  "market": "TWSE",
+  "ticker": "6671",
+  "country": "TW",
+  "url": "https://www.sanneng.com.tw"
+ },
+ {
+  "id": "8905",
+  "name": {
+   "zh": "裕國",
+   "en": "Eagle Cold Storage Enterprise"
+  },
+  "market": "TPEX",
+  "ticker": "8905",
+  "country": "TW",
+  "url": "https://www.eaglegroup.com.tw"
+ },
+ {
+  "id": "2608",
+  "name": {
+   "zh": "嘉里大榮",
+   "en": "Kerry TJ Logistics"
+  },
+  "market": "TWSE",
+  "ticker": "2608",
+  "country": "TW",
+  "url": "https://www.kerrytj.com"
+ },
+ {
+  "id": "LINE",
+  "name": {
+   "zh": "Lineage",
+   "en": "Lineage"
+  },
+  "market": "US",
+  "ticker": "LINE",
+  "country": "US",
+  "url": "https://www.onelineage.com"
+ },
+ {
+  "id": "2871.T",
+  "name": {
+   "zh": "日冷",
+   "en": "Nichirei"
+  },
+  "market": "JP",
+  "ticker": "2871.T",
+  "country": "JP",
+  "url": "https://www.nichirei.co.jp"
+ },
+ {
+  "id": "2912",
+  "name": {
+   "zh": "統一超",
+   "en": "President Chain Store"
+  },
+  "market": "TWSE",
+  "ticker": "2912",
+  "country": "TW",
+  "url": "https://www.7-11.com.tw"
+ },
+ {
+  "id": "5903",
+  "name": {
+   "zh": "全家",
+   "en": "Taiwan FamilyMart"
+  },
+  "market": "TPEX",
+  "ticker": "5903",
+  "country": "TW",
+  "url": "https://www.family.com.tw"
+ },
+ {
+  "id": "2945",
+  "name": {
+   "zh": "三商家購",
+   "en": "Simple Mart Retail"
+  },
+  "market": "TWSE",
+  "ticker": "2945",
+  "country": "TW",
+  "url": "https://www.simplemartretail.com"
+ },
+ {
+  "id": "3382.T",
+  "name": {
+   "zh": "Seven & i",
+   "en": "Seven & i Holdings"
+  },
+  "market": "JP",
+  "ticker": "3382.T",
+  "country": "JP",
+  "url": "https://www.7andi.com"
+ }
+]

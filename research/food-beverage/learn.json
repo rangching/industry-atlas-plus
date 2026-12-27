@@ -1,0 +1,1785 @@
+{
+ "parts": [
+  {
+   "id": "preform-feed",
+   "view": "machine",
+   "name": {
+    "zh": "瓶胚供料",
+    "en": "Preform feed"
+   },
+   "what": {
+    "zh": "料斗把瓶胚倒進斜軌，排成瓶口朝上的一列，依序送進加熱爐。瓶胚是厚厚的小管子，瓶口螺紋已經成形，之後才吹成瓶身。整座展示台把一條線縮在一起，實機各段常是分開的大機器。",
+    "en": "A hopper tips preforms onto a sloped rail, which lines them up neck-up and feeds the oven. A preform is a short thick tube with the threaded neck already formed; the body is blown later. This display squeezes one line onto a single stand; real sections are often separate, much larger machines."
+   },
+   "why": {
+    "zh": "瓶胚比空瓶小得多，運送省空間，到了工廠現場再吹成瓶子。供料要整齊連續，後面每一個輪子才接得上。",
+    "en": "Preforms take far less room than empty bottles, so they travel compactly and are blown into bottles at the plant. A steady, orderly feed keeps every wheel downstream in step."
+   },
+   "layer": "packaging",
+   "segments": [
+    "bottle-cap"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "加熱模組可處理的瓶胚（Krones Contiform 規格）",
+      "en": "Preforms the heating module accepts (Krones Contiform specification)"
+     },
+     "value": {
+      "zh": "長度最長 160 mm",
+      "en": "Up to 160 mm long"
+     },
+     "src": [
+      "b13"
+     ]
+    },
+    {
+     "label": {
+      "zh": "無菌機型的供料段（Krones AseptBloc）",
+      "en": "Feed section on an aseptic machine (Krones AseptBloc)"
+     },
+     "value": {
+      "zh": "整段封閉，通入經高效濾網過濾的空氣",
+      "en": "Fully enclosed and supplied with HEPA-filtered air"
+     },
+     "src": [
+      "b11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heating-oven",
+   "view": "machine",
+   "name": {
+    "zh": "紅外線加熱爐",
+    "en": "Infrared heating oven"
+   },
+   "what": {
+    "zh": "直線隧道爐兩側排著紅外線燈管和反射板。瓶胚一邊前進一邊自轉，整圈均勻受熱變軟。實機的爐子長得多、燈管更多，走得也快得多。",
+    "en": "A straight tunnel lined with infrared lamps and reflectors. Preforms spin as they travel so every side heats evenly and softens. A real oven is much longer, has many more lamps and runs far faster."
+   },
+   "why": {
+    "zh": "瓶胚要先變軟才拉得開。哪一段受熱多，吹出來的瓶壁分布就跟著改變，所以加熱要均勻又可控制。",
+    "en": "A preform must soften before it can be stretched. Where it gets more heat changes how the wall spreads out, so heating has to be even and controllable."
+   },
+   "layer": "machinery",
+   "segments": [
+    "blow-fill"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "加熱方式（KHS InnoPET Blomax V）",
+      "en": "Heating method (KHS InnoPET Blomax V)"
+     },
+     "value": {
+      "zh": "近紅外線加熱器，搭配反射板",
+      "en": "Near-infrared heaters with reflectors"
+     },
+     "src": [
+      "b9"
+     ]
+    },
+    {
+     "label": {
+      "zh": "另一種殺菌安排（Sidel 乾式瓶胚殺菌）",
+      "en": "Another sterilizing layout (Sidel dry preform decontamination)"
+     },
+     "value": {
+      "zh": "進爐前注入過氧化氫，靠爐內的熱活化",
+      "en": "Hydrogen peroxide is injected before the oven and activated by its heat"
+     },
+     "src": [
+      "b14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blow-mold",
+   "view": "machine",
+   "name": {
+    "zh": "拉伸桿與吹瓶模",
+    "en": "Stretch rod and blow molds"
+   },
+   "what": {
+    "zh": "吹瓶輪上有 12 組對開模。軟化的瓶胚被模具夾住，拉伸桿往下頂長，高壓空氣再把它吹脹貼住模壁。前方幾組模具打開，方便看到瓶子由細變胖。實機轉得快得多。",
+    "en": "The blow wheel carries 12 two-part molds. A mold closes on a softened preform, a rod stretches it downward and high-pressure air swells it against the walls. The front molds stay open so you can watch it widen. A real wheel spins much faster."
+   },
+   "why": {
+    "zh": "先拉長、再吹脹，讓塑膠往上下和四周展開，做出又薄又有支撐力的瓶身。模穴的形狀決定瓶子的形狀。",
+    "en": "Stretching and then blowing draws the plastic both lengthwise and around, giving a thin yet sturdy wall. The mold cavity sets the bottle shape."
+   },
+   "layer": "machinery",
+   "segments": [
+    "blow-fill"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "每個吹瓶站的產能（KHS Blomax V，依瓶型）",
+      "en": "Output per blow station (KHS Blomax V, depends on bottle)"
+     },
+     "value": {
+      "zh": "最高每小時 2,500 瓶",
+      "en": "Up to 2,500 bottles per hour"
+     },
+     "src": [
+      "b9"
+     ],
+     "like": {
+      "zh": "平均每個模約 1.4 秒交出一瓶",
+      "en": "about one bottle every 1.4 seconds per mold"
+     }
+    },
+    {
+     "label": {
+      "zh": "一台的吹瓶站數（同系列）",
+      "en": "Blow stations per machine (same series)"
+     },
+     "value": {
+      "zh": "6 到 36 個；本模型畫 12 個",
+      "en": "6 to 36; this model shows 12"
+     },
+     "src": [
+      "b9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bottle-sterilizer",
+   "view": "machine",
+   "name": {
+    "zh": "過氧化氫殺菌站",
+    "en": "Hydrogen peroxide sterilizing station"
+   },
+   "what": {
+    "zh": "殺菌輪上方有蒸發器和一圈噴嘴，把過氧化氫氣霧送到瓶子內外與瓶口。瓶子沿用同一個相位前進，不跳格。有些實機改在瓶胚階段就殺菌，不等吹成瓶子。",
+    "en": "A vaporizer and a ring of nozzles above the wheel deliver hydrogen peroxide vapor to the inside, outside and neck of each bottle. Some real machines decontaminate the preform instead, before the bottle is blown."
+   },
+   "why": {
+    "zh": "剛吹好的瓶子不能直接裝茶。瓶壁上可能帶著微生物，茶湯殺得再乾淨，裝進沒處理的瓶子又會染上。",
+    "en": "A freshly blown bottle cannot take tea right away. Its walls may carry microbes, and even well-sterilized tea would be recontaminated in an untreated bottle."
+   },
+   "layer": "machinery",
+   "segments": [
+    "blow-fill"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "瓶內藥劑殘留（KHS 無菌機型，廠商公布，24 小時後）",
+      "en": "Residue in the bottle (KHS aseptic block, maker’s figure, after 24 hours)"
+     },
+     "value": {
+      "zh": "低於 0.5 ppm",
+      "en": "Below 0.5 ppm"
+     },
+     "src": [
+      "b8"
+     ],
+     "like": {
+      "zh": "約像 200 公升的水裡只有兩滴",
+      "en": "about two drops in 200 liters of water"
+     }
+    },
+    {
+     "label": {
+      "zh": "Krones AseptBloc 的做法",
+      "en": "Krones AseptBloc approach"
+     },
+     "value": {
+      "zh": "只用氣態過氧化氫一種殺菌劑，瓶胚內外與瓶口一起處理",
+      "en": "Gaseous hydrogen peroxide is the only sterilant, treating preform inside, outside and neck"
+     },
+     "src": [
+      "b11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sterile-rinser",
+   "view": "machine",
+   "name": {
+    "zh": "無菌水沖洗輪",
+    "en": "Sterile water rinsing wheel"
+   },
+   "what": {
+    "zh": "噴嘴由上方伸進瓶內，用無菌水沖掉殺菌劑，再把水排掉。模型裡瓶子不翻轉。實機依藥劑而不同：有些用熱的無菌空氣把過氧化氫趕走，不用水。",
+    "en": "Nozzles reach down into each bottle, flush out the sterilant with sterile water, then drain it. Bottles stay upright in this model. Real machines differ: some drive hydrogen peroxide off with hot sterile air and use no water."
+   },
+   "why": {
+    "zh": "藥劑的任務是殺菌，殺完就不該留在瓶裡跟茶混在一起。沖洗用的水本身也要無菌，否則等於把瓶子又弄髒。",
+    "en": "The sterilant is there to kill microbes, not to end up in the tea. The rinse water must itself be sterile, or rinsing would contaminate the bottle again."
+   },
+   "layer": "machinery",
+   "segments": [
+    "blow-fill"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "濕式機型的沖洗（GEA ECOSpin2，用過醋酸殺菌）",
+      "en": "Rinsing on a wet machine (GEA ECOSpin2, peracetic acid)"
+     },
+     "value": {
+      "zh": "常溫無菌水短暫沖洗，使藥劑殘留低於 0.5 ppm",
+      "en": "A brief ambient sterile water rinse keeps residue below 0.5 ppm"
+     },
+     "src": [
+      "b16"
+     ]
+    },
+    {
+     "label": {
+      "zh": "同類配置（GEA Modulbloc）",
+      "en": "A matching layout (GEA Modulbloc)"
+     },
+     "value": {
+      "zh": "殺菌、沖洗、充填、旋蓋四個轉盤同在隔離艙內",
+      "en": "Sterilizer, rinser, filler and capper carousels share one isolator"
+     },
+     "src": [
+      "b15"
+     ]
+    },
+    {
+     "label": {
+      "zh": "用過氧化氫的乾式做法（KHS）",
+      "en": "Dry approach with hydrogen peroxide (KHS)"
+     },
+     "value": {
+      "zh": "用無菌空氣活化並吹乾",
+      "en": "Activated and dried with sterile air"
+     },
+     "src": [
+      "b8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uht-exchanger",
+   "view": "machine",
+   "name": {
+    "zh": "超高溫瞬時殺菌熱交換器",
+    "en": "UHT heat exchanger"
+   },
+   "what": {
+    "zh": "立式框架上的殼管式熱交換器，剖開看得到一束細管。茶在管內流，熱水在管外傳熱，兩邊不混合。管內顏色由琥珀偏綠轉為偏橘紅，表示溫度升高。",
+    "en": "A shell-and-tube exchanger on an upright frame; the cutaway shows a tube bundle. Tea flows inside the tubes and hot water heats it from outside without mixing. The liquid shifts from greenish amber to orange-red as it warms."
+   },
+   "why": {
+    "zh": "茶裝瓶前要先單獨殺菌。連續流動的薄薄一股液體升溫、降溫都快；剛殺完菌的熱茶還能預熱後面的冷茶，自己也先降溫，省下能源。",
+    "en": "Tea is sterilized on its own before bottling. A thin moving stream heats and cools quickly, and the hot sterilized tea can preheat the cold tea behind it and cool down itself, saving energy."
+   },
+   "layer": "machinery",
+   "segments": [
+    "food-machine"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "熱回收（Tetra Pak 乳品間接式 UHT 機組，廠商公布）",
+      "en": "Heat recovery (Tetra Pak indirect UHT unit for dairy, maker’s figure)"
+     },
+     "value": {
+      "zh": "可達 92%",
+      "en": "Up to 92%"
+     },
+     "src": [
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "zh": "防污染的壓力安排（Tetra Pak 管式熱交換器）",
+      "en": "Pressure safeguard (Tetra Pak tubular exchanger)"
+     },
+     "value": {
+      "zh": "管內已殺菌的產品壓力高於管外未處理的液體",
+      "en": "Sterile product in the inner tubes runs at higher pressure than untreated product outside"
+     },
+     "src": [
+      "b4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holding-tube",
+   "view": "machine",
+   "name": {
+    "zh": "保溫管與冷卻段",
+    "en": "Holding tube and cooling section"
+   },
+   "what": {
+    "zh": "蛇形長管讓熱茶在高溫下走完一段固定的時間，後面接冷卻段把溫度降下來，管內顏色回到琥珀色。實機的管子更長，外面常包著護罩。",
+    "en": "A serpentine tube keeps the hot tea at temperature for a set time, then a cooling section brings it down and the color returns to amber. Real tubes are longer and often shrouded."
+   },
+   "why": {
+    "zh": "殺菌需要時間。停留越久，活菌剩下的比例越小；每多停同樣長的時間，就再乘上同一個比例。停完趕快降溫，少傷風味。",
+    "en": "Killing takes time. The longer the hold, the smaller the surviving fraction; each equal stretch of time multiplies it by the same factor. Quick cooling afterward spares flavor."
+   },
+   "layer": "machinery",
+   "segments": [
+    "food-machine"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "停留時間和流量",
+      "en": "Holding time and flow rate"
+     },
+     "value": {
+      "zh": "流量加倍，停留時間就減半",
+      "en": "Double the flow and the holding time halves"
+     },
+     "src": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "手冊算例：每小時 1 萬公升、停 15 秒、管內徑 48.5 mm 的巴氏殺菌器",
+      "en": "Handbook example: a pasteurizer at 10,000 L/h, 15 s hold, 48.5 mm tube"
+     },
+     "value": {
+      "zh": "管長約 26.5 m",
+      "en": "The tube is about 26.5 m long"
+     },
+     "src": [
+      "b3"
+     ],
+     "like": {
+      "zh": "拉直約有 8 層樓高",
+      "en": "stood upright, about as tall as an 8-story building"
+     }
+    },
+    {
+     "label": {
+      "zh": "停留時間以誰為準",
+      "en": "Whose time counts"
+     },
+     "value": {
+      "zh": "要考慮流得最快的那部分液體",
+      "en": "The fastest-moving part of the liquid must be accounted for"
+     },
+     "src": [
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "filling-carousel",
+   "view": "machine",
+   "name": {
+    "zh": "充填閥轉盤",
+    "en": "Filling valve carousel"
+   },
+   "what": {
+    "zh": "轉盤上有 22 支充填閥，瓶子跟著轉一段路，茶從上方的儲液環經閥流進瓶裡，裝完由星輪接走。實機的閥多到上百支，轉得也快得多。",
+    "en": "A carousel with 22 filling valves. Each bottle rides part of a turn while tea runs from the ring tank above through its valve, then a starwheel takes it away. Real carousels can have over a hundred valves and run much faster."
+   },
+   "why": {
+    "zh": "這裡是茶和瓶子會合的地方，兩者都要先殺過菌。邊轉邊裝，每瓶有足夠的裝填時間，整條線又不必停。",
+    "en": "This is where tea and bottle meet, both already sterilized. Filling while turning gives each bottle enough time without stopping the line."
+   },
+   "layer": "machinery",
+   "segments": [
+    "blow-fill"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "無菌吹充旋組的產能（KHS ACF-R，1 公升瓶，廠商公布）",
+      "en": "Output of an aseptic blow-fill-cap block (KHS ACF-R, 1 L bottles, maker’s figure)"
+     },
+     "value": {
+      "zh": "最高每小時 36,000 瓶",
+      "en": "Up to 36,000 bottles per hour"
+     },
+     "src": [
+      "b8"
+     ],
+     "like": {
+      "zh": "平均每秒裝好 10 瓶",
+      "en": "about 10 bottles filled every second"
+     }
+    },
+    {
+     "label": {
+      "zh": "一般吹充旋一體機的充填站（KHS，靜止飲料）",
+      "en": "Filling stations on a standard blow-fill-cap monoblock (KHS, still drinks)"
+     },
+     "value": {
+      "zh": "40 到 144 個",
+      "en": "40 to 144"
+     },
+     "src": [
+      "b10"
+     ]
+    },
+    {
+     "label": {
+      "zh": "怎麼量裝多少（Krones Modulfill Asept VFJ）",
+      "en": "How the fill is measured (Krones Modulfill Asept VFJ)"
+     },
+     "value": {
+      "zh": "用感應式流量計量液體，充填系統以蒸氣殺菌",
+      "en": "An inductive flow meter measures the liquid; sterilization uses steam"
+     },
+     "src": [
+      "b27"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capper",
+   "view": "machine",
+   "name": {
+    "zh": "瓶蓋殺菌與旋蓋",
+    "en": "Cap sterilizing and capping"
+   },
+   "what": {
+    "zh": "白色瓶蓋先經過殺菌，再送進旋蓋輪。輪上 9 個旋蓋頭把蓋子鎖到瓶口，鎖緊的瓶子沿出口輸送帶離開無菌艙。實機的旋蓋頭更多、速度更快。",
+    "en": "White caps are sterilized before entering the capping wheel, where 9 heads screw them on. Sealed bottles leave the isolator on the outfeed conveyor. Real cappers have more heads and run faster."
+   },
+   "why": {
+    "zh": "瓶蓋內側貼著瓶口、碰得到茶，所以要單獨殺菌。蓋緊以後，外面的微生物進不去，前面的殺菌才保得住。",
+    "en": "The inside of a cap seals against the neck and can touch the tea, so caps need their own sterilizing. Once tight, the seal keeps outside microbes from undoing the earlier work."
+   },
+   "layer": "packaging",
+   "segments": [
+    "bottle-cap"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "瓶蓋殺菌（KHS ACF-R）",
+      "en": "Cap sterilizing (KHS ACF-R)"
+     },
+     "value": {
+      "zh": "氣態過氧化氫從內外各面處理，再活化、吹乾",
+      "en": "Vaporized hydrogen peroxide treats all sides, inside and out, then is activated and dried"
+     },
+     "src": [
+      "b8"
+     ]
+    },
+    {
+     "label": {
+      "zh": "瓶蓋前處理（Krones AseptBloc）",
+      "en": "Cap preparation (Krones AseptBloc)"
+     },
+     "value": {
+      "zh": "先用離子化空氣吹淨，再以過氧化氫乾式殺菌",
+      "en": "Blown out with ionized air, then dry-sterilized with hydrogen peroxide"
+     },
+     "src": [
+      "b11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aseptic-isolator",
+   "view": "machine",
+   "name": {
+    "zh": "無菌艙與高效濾網",
+    "en": "Aseptic isolator and HEPA filters"
+   },
+   "what": {
+    "zh": "透明艙從殺菌輪一路罩到旋蓋輪，有框柱、玻璃門窗和手套口，頂部是風機與高效濾網。剖開時移除正面。實機的艙型和氣流安排各家不同。",
+    "en": "A clear enclosure covers everything from the sterilizing wheel to the capper, with posts, windows and glove ports, and fans with HEPA filters on top. The front is removed in cutaway. Real isolators and airflows vary by maker."
+   },
+   "why": {
+    "zh": "茶、瓶子、瓶蓋各自殺菌後在這裡會合密封，不靠防腐劑也放得住。第四樣要管的是空氣：艙內氣壓高於外面，有縫時往外吹，髒東西不易飄進來。",
+    "en": "Tea, bottle and cap are sterilized separately, then meet and are sealed here, so no preservative is needed. Air is the fourth thing: higher pressure inside blows outward through gaps and keeps dirt out."
+   },
+   "layer": "machinery",
+   "segments": [
+    "blow-fill"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "HEPA 濾網的理論捕集能力",
+      "en": "Theoretical capture of a HEPA filter"
+     },
+     "value": {
+      "zh": "至少 99.97% 的 0.3 µm 微粒",
+      "en": "At least 99.97% of 0.3 µm particles"
+     },
+     "src": [
+      "b17"
+     ],
+     "like": {
+      "zh": "一萬顆這種微粒，最多漏過 3 顆",
+      "en": "of 10,000 such particles, at most 3 slip through"
+     }
+    },
+    {
+     "label": {
+      "zh": "艙內氣壓（KHS ACF-R）",
+      "en": "Pressure inside (KHS ACF-R)"
+     },
+     "value": {
+      "zh": "用機台自己製備的無菌空氣維持正壓",
+      "en": "Positive pressure from sterile air generated by the block"
+     },
+     "src": [
+      "b8"
+     ]
+    },
+    {
+     "label": {
+      "zh": "連續無菌生產（Krones AseptBloc，廠商公布）",
+      "en": "Uninterrupted sterile running (Krones AseptBloc, maker’s figure)"
+     },
+     "value": {
+      "zh": "最長約一週",
+      "en": "Up to about one week"
+     },
+     "src": [
+      "b11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raw-warehouse",
+   "view": "campus",
+   "name": {
+    "zh": "原料倉與茶葉庫",
+    "en": "Raw material and tea store"
+   },
+   "what": {
+    "zh": "存放茶葉、糖等原料的倉庫，控制濕度和溫度，袋裝原料放在棧板上，並按進廠順序，先到的先拿去用。",
+    "en": "A warehouse for tea leaves, sugar and other ingredients, with humidity and temperature kept under control. Bagged goods sit on pallets and older stock is used first."
+   },
+   "why": {
+    "zh": "茶葉容易吸濕、吸味、氧化。原料在進廠前後保存不好，後面的製程很難把失去的香氣補回來。",
+    "en": "Tea readily absorbs moisture and odors and oxidizes. If it is stored poorly, later processing can hardly restore the lost aroma."
+   },
+   "layer": "ingredient",
+   "segments": [
+    "sweetener-additive",
+    "baking-concentrate"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "影響綠茶變質最大的因素（貯藏研究）",
+      "en": "Biggest drivers of green tea deterioration (storage study)"
+     },
+     "value": {
+      "zh": "水分與溫度變化",
+      "en": "Moisture and temperature changes"
+     },
+     "src": [
+      "b18"
+     ]
+    },
+    {
+     "label": {
+      "zh": "包裝防潮的目標（同一研究）",
+      "en": "Moisture target for packaging (same study)"
+     },
+     "value": {
+      "zh": "讓茶葉含水率保持在 5.5% 以下",
+      "en": "Keep tea moisture below 5.5%"
+     },
+     "src": [
+      "b18"
+     ],
+     "like": {
+      "zh": "100 公克茶葉裡的水不到 5.5 公克",
+      "en": "under 5.5 g of water in 100 g of tea"
+     }
+    }
+   ]
+  },
+  {
+   "id": "extraction-room",
+   "view": "campus",
+   "name": {
+    "zh": "萃取與調配",
+    "en": "Extraction and blending"
+   },
+   "what": {
+    "zh": "大型萃取槽用熱水泡出茶湯，經過過濾、冷卻、離心澄清，再按配方調配。就像放大很多倍、而且量得很準的泡茶。",
+    "en": "Large vessels steep tea leaves in hot water. The extract is filtered, cooled, clarified in a centrifuge and blended to recipe: tea brewing scaled way up and measured closely."
+   },
+   "why": {
+    "zh": "水溫、時間、茶水比決定味道。過濾和澄清把茶渣與容易沉澱的物質拿掉，瓶子放久了才不容易混濁。",
+    "en": "Water temperature, time and the leaf-to-water ratio set the taste. Filtering and clarifying remove leaf bits and sediment-prone matter so the bottle is less likely to turn cloudy."
+   },
+   "layer": "beverage",
+   "segments": [
+    "tea-drink"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "瓶裝茶常見的萃取方式",
+      "en": "Common extraction methods for bottled tea"
+     },
+     "value": {
+      "zh": "提籃式、攪拌式、循環式",
+      "en": "Basket, stirred and circulating extraction"
+     },
+     "src": [
+      "b20"
+     ]
+    },
+    {
+     "label": {
+      "zh": "澄清步驟（Tetra Pak 即飲茶流程）",
+      "en": "Clarification (Tetra Pak ready-to-drink tea process)"
+     },
+     "value": {
+      "zh": "離心機去除細小固形物與茶乳",
+      "en": "A centrifuge removes fine solids and tea cream"
+     },
+     "src": [
+      "b19"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uht-room",
+   "view": "campus",
+   "name": {
+    "zh": "殺菌區",
+    "en": "Sterilizing area"
+   },
+   "what": {
+    "zh": "熱交換器、保溫管、泵和暫存槽集中在這一區，茶湯全程在密閉管路裡走，殺菌後送往充填室。",
+    "en": "Heat exchangers, holding tubes, pumps and tanks sit here. The tea stays inside closed piping and moves on to the filling room after sterilizing."
+   },
+   "why": {
+    "zh": "茶湯殺菌後不能再接觸外面的空氣。管路、閥和暫存槽也要先清洗並殺菌，乾淨的茶才不會在半路又染菌。",
+    "en": "Sterilized tea must not meet outside air again. Pipes, valves and tanks are cleaned and sterilized beforehand so the tea is not recontaminated on the way."
+   },
+   "layer": "machinery",
+   "segments": [
+    "food-machine"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "超高溫的意思（乳品加工手冊）",
+      "en": "What ultra-high temperature means (dairy handbook)"
+     },
+     "value": {
+      "zh": "流動中加熱到 135 °C 以上、只停很短時間，再接無菌包裝",
+      "en": "Flowing product heated to at least 135 °C for a very short time, then packed aseptically"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "無菌暫存槽的作用",
+      "en": "Role of an aseptic tank"
+     },
+     "value": {
+      "zh": "暫存殺菌後的液體，讓殺菌機與充填機能各自調度",
+      "en": "Buffers sterilized liquid so the sterilizer and fillers can run independently"
+     },
+     "src": [
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blowing-room",
+   "view": "campus",
+   "name": {
+    "zh": "瓶胚與吹瓶",
+    "en": "Preforms and blowing"
+   },
+   "what": {
+    "zh": "瓶胚一箱箱進廠，倒進料斗後排隊加熱，在吹瓶機裡變成瓶子，直接送往充填，廠內不必堆放大量空瓶。",
+    "en": "Preforms arrive in bins, go into a hopper, queue for heating, become bottles in the blow molder and head straight to filling, so no stock of empties builds up."
+   },
+   "why": {
+    "zh": "空瓶裡面大多是空氣，運送和堆放都占地方。現吹現用省下這些空間，也減少空瓶在路上沾到髒東西的機會。",
+    "en": "Empty bottles are mostly air and take up room. Blowing on site saves the transport and storage space of empty bottles and gives them less chance to pick up dirt on the way."
+   },
+   "layer": "packaging",
+   "segments": [
+    "bottle-cap"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "單台吹瓶機產能（Krones Contiform）",
+      "en": "Output of one blow molder (Krones Contiform)"
+     },
+     "value": {
+      "zh": "每小時 4,000 到 70,000 瓶，依站數與瓶型",
+      "en": "4,000 to 70,000 bottles per hour, by station count and bottle"
+     },
+     "src": [
+      "b13"
+     ]
+    },
+    {
+     "label": {
+      "zh": "回收吹瓶空氣（Krones 無菌吹瓶機）",
+      "en": "Reusing blowing air (Krones aseptic blow molder)"
+     },
+     "value": {
+      "zh": "壓縮空氣用量最多省 35%",
+      "en": "Compressed air use cut by up to 35%"
+     },
+     "src": [
+      "b11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aseptic-fill",
+   "view": "campus",
+   "name": {
+    "zh": "無菌充填室",
+    "en": "Aseptic filling room"
+   },
+   "what": {
+    "zh": "吹瓶、瓶子殺菌、充填、旋蓋的設備連在一起，殺菌過的部分罩在隔離艙裡。人主要在艙外監看，需要時透過手套口操作。",
+    "en": "Blowing, bottle sterilizing, filling and capping are linked, with the sterile stages inside an isolator. Staff mostly watch from outside and reach in through glove ports when needed."
+   },
+   "why": {
+    "zh": "茶、瓶子、瓶蓋在這裡合在一起。人是微生物的來源之一，把人和產品隔開，比要求人保持乾淨更可靠。",
+    "en": "Tea, bottle and cap come together here. People carry microbes, so separating them from the product is more dependable than relying on people staying clean."
+   },
+   "layer": "beverage",
+   "segments": [
+    "tea-drink",
+    "dairy-juice"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "連續生產時間（GEA Modulbloc，廠商公布）",
+      "en": "Continuous production (GEA Modulbloc, maker’s figure)"
+     },
+     "value": {
+      "zh": "最長 165 小時",
+      "en": "Up to 165 hours"
+     },
+     "src": [
+      "b15"
+     ],
+     "like": {
+      "zh": "大約 7 天不停",
+      "en": "roughly 7 days without a stop"
+     }
+    },
+    {
+     "label": {
+      "zh": "整套清洗與殺菌（Krones PET-Asept D，廠商公布）",
+      "en": "Full cleaning cycle (Krones PET-Asept D, maker’s figure)"
+     },
+     "value": {
+      "zh": "從上一批末瓶到下一批首瓶，150 分鐘內",
+      "en": "Within 150 minutes from last bottle to first"
+     },
+     "src": [
+      "b12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "packing-line",
+   "view": "campus",
+   "name": {
+    "zh": "貼標裝箱棧板",
+    "en": "Labeling, packing and palletizing"
+   },
+   "what": {
+    "zh": "蓋緊的瓶子離開無菌區，沿輸送帶去貼標、印上日期、分組裝箱，再由機器一層層疊到棧板上。",
+    "en": "Sealed bottles ride conveyors out of the sterile area, get labels and date codes, are grouped and packed, and are stacked layer by layer onto pallets."
+   },
+   "why": {
+    "zh": "瓶子已經密封，這段不需要無菌環境。標籤和日期讓每一批查得到是什麼時候、哪條線做的。",
+    "en": "The bottles are sealed, so this stage needs no sterile zone. Labels and date codes let each batch be traced to when and where it was made."
+   },
+   "layer": "packaging",
+   "segments": [
+    "contract-filling",
+    "can-carton"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "實例：一家瓶裝水廠的 PET 生產線（Krones 報導）",
+      "en": "Example: a PET line at a bottled water plant (Krones report)"
+     },
+     "value": {
+      "zh": "0.75 到 1.5 公升瓶，設計每小時 4 萬瓶",
+      "en": "0.75 to 1.5 L bottles, rated at 40,000 per hour"
+     },
+     "src": [
+      "b23"
+     ],
+     "like": {
+      "zh": "平均每秒約 11 瓶",
+      "en": "about 11 bottles every second"
+     }
+    },
+    {
+     "label": {
+      "zh": "這條線的後段設備",
+      "en": "Back-end machines on that line"
+     },
+     "value": {
+      "zh": "貼標機、包裝機、堆棧機",
+      "en": "Labeler, packer and palletizer"
+     },
+     "src": [
+      "b23"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qc-lab",
+   "view": "campus",
+   "name": {
+    "zh": "品管微生物實驗室",
+    "en": "Quality control microbiology lab"
+   },
+   "what": {
+    "zh": "檢驗人員抽樣成品，放在培養箱裡一段時間，再檢查有沒有微生物長出來；也檢查原料、用水和環境。",
+    "en": "Technicians sample finished bottles, incubate them for a while and check for microbial growth. Ingredients, water and the surroundings are checked too."
+   },
+   "why": {
+    "zh": "少數活下來的微生物當下看不出來，要給它時間長多了才測得到。抽驗也是確認整條線的殺菌有沒有照預期運作。",
+    "en": "A few survivors cannot be seen at first; they need time to multiply before tests can find them. Sampling also checks that the line’s sterilizing is working as intended."
+   },
+   "layer": "beverage",
+   "segments": [
+    "tea-drink",
+    "dairy-juice"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "確認商業無菌的方法（UHT 乳品手冊）",
+      "en": "Checking commercial sterility (UHT dairy handbook)"
+     },
+     "value": {
+      "zh": "成品放到保存期限末，或在溫暖處培養一段時間後檢查",
+      "en": "Store to the end of shelf life, or incubate warm for a period, then examine"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "殺菌效果的表示法",
+      "en": "How sterilizing effect is expressed"
+     },
+     "value": {
+      "zh": "用活菌減少幾個十倍表示，算式上到不了零",
+      "en": "As the number of tenfold reductions; the math never reaches zero"
+     },
+     "src": [
+      "b2",
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "distribution-dock",
+   "view": "campus",
+   "name": {
+    "zh": "倉儲與配送碼頭",
+    "en": "Warehouse and shipping dock"
+   },
+   "what": {
+    "zh": "棧板進成品倉，再裝上貨車送到各通路。無菌充填的瓶裝茶未開封時可以常溫運送；需要冷藏的飲料則走低溫配送。",
+    "en": "Pallets go to the finished goods store, then onto trucks to retailers. Unopened aseptically filled tea can travel at room temperature; chilled drinks go by refrigerated delivery."
+   },
+   "why": {
+    "zh": "密封擋住了微生物，但氧氣、光和熱仍會讓茶慢慢變色、走味，所以倉庫要避免日曬和高溫，並讓先做的先出。",
+    "en": "The seal keeps microbes out, yet oxygen, light and heat still slowly change color and taste, so stock is kept out of sun and heat and shipped oldest first."
+   },
+   "layer": "cold-chain-retail",
+   "segments": [
+    "cold-storage",
+    "convenience-retail"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "瓶裝茶常見保存期限（未開封、存放良好）",
+      "en": "Typical shelf life of bottled tea (unopened, well stored)"
+     },
+     "value": {
+      "zh": "約 6 個月到 1 年，也有更久的",
+      "en": "About 6 months to 1 year, sometimes longer"
+     },
+     "src": [
+      "b21"
+     ]
+    },
+    {
+     "label": {
+      "zh": "塑膠瓶和氧氣",
+      "en": "Plastic bottles and oxygen"
+     },
+     "value": {
+      "zh": "氧氣能穿過塑膠瓶壁與瓶蓋，影響保存期限",
+      "en": "Oxygen can permeate plastic walls and closures, affecting shelf life"
+     },
+     "src": [
+      "b25"
+     ]
+    }
+   ]
+  }
+ ],
+ "tour": [
+  {
+   "part": "preform-feed",
+   "text": {
+    "zh": "架上那瓶沒加防腐劑的茶，為什麼放常溫好幾個月也不壞？答案在這條線上。先看這些厚厚的小管子，等一下它們會被烤軟、吹成瓶子。",
+    "en": "Why does a bottle of tea with no preservatives keep for months on a shelf? This line holds the answer. Start with these thick little tubes: they will soon be softened and blown into bottles."
+   }
+  },
+  {
+   "part": "uht-exchanger",
+   "text": {
+    "zh": "第一樣是茶。茶湯在管子裡一邊流一邊被加熱到很燙，停一下就趕快降溫。全程關在管子裡，碰不到外面的空氣。",
+    "en": "First, the tea. It is heated very hot while flowing through tubes, held briefly, then cooled fast. It stays inside the piping, away from outside air."
+   }
+  },
+  {
+   "part": "bottle-sterilizer",
+   "text": {
+    "zh": "第二樣是瓶子。剛吹好的瓶子還不算乾淨，要用殺菌的藥劑氣霧裡外處理，下一站再把藥劑趕走。",
+    "en": "Second, the bottle. A freshly blown bottle is not yet clean enough, so a sterilizing vapor treats it inside and out, and the next wheel removes the chemical."
+   }
+  },
+  {
+   "part": "capper",
+   "text": {
+    "zh": "第三樣是瓶蓋。蓋子內側會碰到瓶口和茶，所以也要自己先殺菌，再旋緊在裝好的瓶子上。",
+    "en": "Third, the cap. Its inner side meets the neck and the tea, so it is sterilized on its own before being screwed onto the filled bottle."
+   }
+  },
+  {
+   "part": "aseptic-isolator",
+   "text": {
+    "zh": "第四樣是空氣。這座透明艙不斷送進濾過的乾淨空氣，讓裡面的氣往外吹，外面的髒東西不容易飄進來。",
+    "en": "Fourth, the air. This clear cabinet keeps pushing in filtered clean air, so air flows outward and dirt has a hard time drifting in."
+   }
+  },
+  {
+   "part": "filling-carousel",
+   "text": {
+    "zh": "四樣到齊。乾淨的茶在乾淨的艙裡流進乾淨的瓶子，接著蓋上乾淨的蓋子。不靠防腐劑，靠的是不讓微生物有機會進去。",
+    "en": "All four come together. Clean tea flows into a clean bottle inside a clean cabinet, then gets a clean cap. Instead of preservatives, microbes are simply given no way in."
+   }
+  },
+  {
+   "part": "extraction-room",
+   "text": {
+    "zh": "退到整座飲料廠。茶葉先在大槽裡泡出茶湯，濾掉茶渣、調好味道，才送去剛才看到的殺菌管。",
+    "en": "Zoom out to the whole drink plant. Leaves are steeped in big vessels, then the extract is filtered and blended before going to the sterilizing tubes you saw."
+   }
+  },
+  {
+   "part": "qc-lab",
+   "text": {
+    "zh": "裝好不代表可以放心。品管人員抽出成品放在溫暖的地方養一陣子，看有沒有東西長出來。",
+    "en": "Filled is not the end. Staff pull sample bottles, keep them warm for a while and watch for anything growing."
+   }
+  },
+  {
+   "part": "distribution-dock",
+   "text": {
+    "zh": "最後裝上貨車。瓶子密封好，常溫就能運送；但光和熱仍會讓味道慢慢改變，所以倉庫要遮陽、避熱。",
+    "en": "Finally the trucks. Sealed bottles can travel at room temperature, but light and heat still slowly change the taste, so storage stays shaded and cool."
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "zh": "不加防腐劑的瓶裝茶能在常溫放很久，主要靠什麼做法？",
+    "en": "What mainly lets bottled tea without preservatives keep at room temperature?"
+   },
+   "options": [
+    {
+     "zh": "茶裡的成分會自己把細菌殺光",
+     "en": "Tea compounds kill off all germs"
+    },
+    {
+     "zh": "裝瓶時灌很多氣把細菌擠出去",
+     "en": "Gas pushed in drives germs out"
+    },
+    {
+     "zh": "分別殺菌後在無菌處裝瓶密封",
+     "en": "Sterilize separately, then seal clean"
+    },
+    {
+     "zh": "裝瓶後整批送進冷藏庫裡保存",
+     "en": "The batches are kept refrigerated"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "茶、瓶子、瓶蓋和空氣分開處理，在無菌艙裡會合後密封，微生物沒有機會進去。最容易選錯的是靠茶本身抑菌：如果茶能自己殺菌，就不必這麼費工地處理瓶子和空氣。",
+    "en": "Tea, bottle, cap and air are handled separately and meet inside an isolator before sealing, leaving microbes no way in. The tempting wrong answer is that tea protects itself; if it did, bottle and air would not need such care."
+   }
+  },
+  {
+   "q": {
+    "zh": "剛殺完菌的熱茶，先拿去預熱後面的冷茶，主要好處是什麼？",
+    "en": "Why use the freshly sterilized hot tea to preheat the cold tea behind it?"
+   },
+   "options": [
+    {
+     "zh": "省下加熱能源，熱茶也先降溫",
+     "en": "It saves energy and cools hot tea"
+    },
+    {
+     "zh": "兩股茶混在一起，味道更均勻",
+     "en": "The two streams mix and blend flavor"
+    },
+    {
+     "zh": "冷茶中的微生物在這步就殺光",
+     "en": "It kills all germs in the cold tea"
+    },
+    {
+     "zh": "熱茶可以再多煮一次比較保險",
+     "en": "The hot tea gets boiled a second time"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "熱量從熱茶傳給冷茶，加熱和冷卻都省力。最容易選錯的是兩股混合：兩邊隔著管壁只傳熱，混在一起反而會讓殺好菌的茶重新染菌。",
+    "en": "Heat passes from hot to cold, saving work on both ends. The tempting wrong answer is mixing: a wall separates the streams so only heat crosses, and mixing would recontaminate the sterile tea."
+   }
+  },
+  {
+   "q": {
+    "zh": "在保溫管的固定高溫下，每多停一樣長的時間，活菌會怎麼減少？",
+    "en": "At a fixed temperature in the holding tube, how do survivors fall over equal time steps?"
+   },
+   "options": [
+    {
+     "zh": "每次減掉一樣多的固定菌數",
+     "en": "The same number dies each time"
+    },
+    {
+     "zh": "前面幾乎不減，最後一起死光",
+     "en": "Few die until all die at the end"
+    },
+    {
+     "zh": "第一段時間過後就不會再減少",
+     "en": "They stop falling after one step"
+    },
+    {
+     "zh": "每次都剩下同樣比例的活菌",
+     "en": "The same fraction survives each time"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "例如一段時間剩十分之一，再一段就剩百分之一。最容易選錯的是每次減一樣多：若是那樣，菌很快會變成負數；實際上是按比例一層層減少。",
+    "en": "If one step leaves a tenth, the next leaves a hundredth. The tempting wrong answer is a fixed number each time, which would soon go negative; the drop is by proportion."
+   }
+  },
+  {
+   "q": {
+    "zh": "瓶胚送進吹瓶模之前，為什麼要先用紅外線加熱？",
+    "en": "Why is a preform heated with infrared before it enters the blow mold?"
+   },
+   "options": [
+    {
+     "zh": "先把瓶胚上的微生物全部烤掉",
+     "en": "To bake every microbe off the preform"
+    },
+    {
+     "zh": "讓塑膠變軟，才拉得開吹得大",
+     "en": "To soften the plastic so it stretches"
+    },
+    {
+     "zh": "讓瓶口螺紋在爐子裡長出來",
+     "en": "To let the neck threads form inside"
+    },
+    {
+     "zh": "讓塑膠熔成液體再倒進模具",
+     "en": "To melt it and pour it into the mold"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "瓶胚要軟到能被拉伸和吹脹，但仍保持管狀。最容易選錯的是熔成液體：熔化後就撐不住形狀，拉伸桿和高壓空氣也無從施力；瓶口螺紋在瓶胚階段就做好了。",
+    "en": "The preform must be soft enough to stretch and inflate while keeping its tube shape. The tempting wrong answer is melting: a liquid could not hold a shape for the rod and air to work on, and the threads already exist."
+   }
+  },
+  {
+   "q": {
+    "zh": "吹瓶時，拉伸桿伸進瓶胚的主要作用是什麼？",
+    "en": "What is the main job of the stretch rod during blow molding?"
+   },
+   "options": [
+    {
+     "zh": "把瓶胚往下頂長，讓瓶壁拉開",
+     "en": "It pushes the preform longer"
+    },
+    {
+     "zh": "把瓶胚攪一攪，讓溫度變均勻",
+     "en": "It stirs to even out the heat"
+    },
+    {
+     "zh": "在瓶底戳出小孔，讓空氣排掉",
+     "en": "It pokes a vent hole in the base"
+    },
+    {
+     "zh": "把瓶蓋從裡面鎖到瓶口的上面",
+     "en": "It screws the cap on from inside"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "拉伸桿先管長度方向，高壓空氣再往四周吹脹。最容易選錯的是戳孔排氣：瓶底若有洞就裝不了茶，模具裡的空氣另有出路。",
+    "en": "The rod handles length, then high-pressure air expands the sides. The tempting wrong answer is venting: a hole in the base would leak, and air in the mold escapes by other routes."
+   }
+  },
+  {
+   "q": {
+    "zh": "瓶子用藥劑殺菌以後，為什麼還要沖洗或吹乾趕走藥劑？",
+    "en": "After chemical sterilizing, why rinse or blow the sterilant out of the bottle?"
+   },
+   "options": [
+    {
+     "zh": "讓瓶子降溫變硬，方便裝箱",
+     "en": "To cool and harden for packing"
+    },
+    {
+     "zh": "把藥劑補得更滿，加強殺菌",
+     "en": "To top up the sterilant further"
+    },
+    {
+     "zh": "避免藥劑留在瓶裡混進茶中",
+     "en": "To keep it from ending up in tea"
+    },
+    {
+     "zh": "讓瓶壁變厚一些，比較耐壓",
+     "en": "To thicken the walls for strength"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "藥劑殺完菌就要移除，沖洗用的水或空氣本身也要無菌。最容易選錯的是留著加強殺菌：瓶裡接下來要裝喝的茶，殘留要壓到很低。",
+    "en": "Once it has done its job the sterilant is removed, using water or air that is itself sterile. The tempting wrong answer is leaving it in for extra killing, but the bottle is about to hold a drink."
+   }
+  },
+  {
+   "q": {
+    "zh": "茶和瓶子都殺過菌了，瓶蓋為什麼還要另外殺菌？",
+    "en": "Tea and bottle are already sterile. Why sterilize the cap separately?"
+   },
+   "options": [
+    {
+     "zh": "蓋子太硬，加熱後才旋得緊",
+     "en": "Caps are too stiff to screw on"
+    },
+    {
+     "zh": "蓋子內側會碰到瓶口和茶",
+     "en": "Its inner side meets neck and tea"
+    },
+    {
+     "zh": "蓋子顏色白，容易看起來髒",
+     "en": "White caps tend to look dirty"
+    },
+    {
+     "zh": "蓋子要先泡軟才能密合瓶口",
+     "en": "Caps must soften to fit the neck"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "蓋子是最後碰到瓶口和茶的零件，沒殺菌就會把微生物關進瓶裡。最容易選錯的是為了旋得緊：密封靠蓋子與瓶口的形狀和鎖緊力量，不是靠殺菌。",
+    "en": "The cap is the last thing to touch neck and tea, so a dirty one would seal microbes in. The tempting wrong answer is tightness, which comes from shape and torque, not sterilizing."
+   }
+  },
+  {
+   "q": {
+    "zh": "無菌艙裡的氣壓要比外面高，目的是什麼？",
+    "en": "Why is the pressure inside the isolator kept higher than outside?"
+   },
+   "options": [
+    {
+     "zh": "把茶壓進瓶子，裝得比較快",
+     "en": "To push tea into bottles faster"
+    },
+    {
+     "zh": "讓艙內變熱，順便繼續殺菌",
+     "en": "To heat the inside and sterilize"
+    },
+    {
+     "zh": "把瓶子撐住，避免變形倒下",
+     "en": "To hold bottles up and in shape"
+    },
+    {
+     "zh": "有縫隙時讓乾淨空氣往外吹",
+     "en": "So clean air blows out of gaps"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "氣往高壓流向低壓，外面帶著微生物的空氣就不容易鑽進來。最容易選錯的是把茶壓進瓶：充填靠充填閥和儲液環，艙壓只是用來擋住外面的空氣。",
+    "en": "Air flows from high pressure to low, so outside air carrying microbes has trouble getting in. The tempting wrong answer is filling: valves and the ring tank do that, while cabinet pressure only guards against outside air."
+   }
+  },
+  {
+   "q": {
+    "zh": "充填閥做成一大圈轉盤，讓瓶子邊轉邊裝，主要是為了什麼？",
+    "en": "Why are the filling valves arranged on a turning carousel?"
+   },
+   "options": [
+    {
+     "zh": "不必停線，每瓶也有時間裝滿",
+     "en": "Fill without stopping the line"
+    },
+    {
+     "zh": "靠旋轉把茶裡的細菌甩出去",
+     "en": "Spin the germs out of the tea"
+    },
+    {
+     "zh": "讓茶在瓶裡轉出更多的香氣",
+     "en": "Swirl more aroma out of the tea"
+    },
+    {
+     "zh": "讓同一支閥替所有瓶子裝填",
+     "en": "Let one valve fill every bottle"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "很多支閥同時各裝一瓶，瓶子連續前進，每瓶仍有足夠時間。最容易選錯的是靠離心甩菌：細菌要靠前面的殺菌處理，轉盤只負責裝填。",
+    "en": "Many valves fill many bottles at once while the line keeps moving. The tempting wrong answer is spinning germs out; germs are dealt with earlier, and the carousel only fills."
+   }
+  },
+  {
+   "q": {
+    "zh": "品管人員把成品放在溫暖處一段時間才檢查，原因是什麼？",
+    "en": "Why are sample bottles kept warm for a while before being examined?"
+   },
+   "options": [
+    {
+     "zh": "讓茶的味道熟成，喝起來更順",
+     "en": "So the tea matures and tastes better"
+    },
+    {
+     "zh": "讓少數活菌長多，才測得出來",
+     "en": "So a few survivors grow detectable"
+    },
+    {
+     "zh": "讓瓶子慢慢冷卻，避免裂開來",
+     "en": "So bottles cool slowly and not crack"
+    },
+    {
+     "zh": "讓防腐劑有時間在瓶裡起作用",
+     "en": "So a preservative has time to act"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "漏網的微生物數量可能很少，要有時間繁殖才看得出變化。最容易選錯的是等防腐劑作用：這類茶不靠防腐劑，培養是為了找出有沒有活的微生物。",
+    "en": "Survivors may be very few and need time to multiply before showing. The tempting wrong answer is waiting for a preservative; this tea relies on none, and incubation looks for living microbes."
+   }
+  }
+ ],
+ "glossary": [
+  {
+   "term": {
+    "zh": "無菌充填",
+    "en": "aseptic filling"
+   },
+   "def": {
+    "zh": "把殺過菌的飲料，在沒有微生物的環境裡裝進殺過菌的容器並密封。",
+    "en": "Filling a sterilized product into sterilized containers and sealing them in a microbe-free environment."
+   },
+   "alias": [
+    "無菌冷充填",
+    "aseptically"
+   ]
+  },
+  {
+   "term": {
+    "zh": "商業無菌",
+    "en": "commercial sterility"
+   },
+   "def": {
+    "zh": "成品在一般儲運條件下，沒有會在裡面繁殖的微生物。和「一個活菌都不剩」不是同一回事。",
+    "en": "No microbes able to grow in the product under normal storage and distribution. It is not a claim that nothing at all survives."
+   },
+   "alias": [
+    "commercially sterile"
+   ]
+  },
+  {
+   "term": {
+    "zh": "超高溫瞬時殺菌",
+    "en": "UHT (ultra-high temperature) treatment"
+   },
+   "def": {
+    "zh": "讓液體連續流動，加熱到一百多度、只停很短時間就冷卻的殺菌方法。",
+    "en": "Heating a flowing liquid well above 100 °C for a very short time, then cooling it."
+   },
+   "alias": [
+    "超高溫殺菌",
+    "UHT"
+   ]
+  },
+  {
+   "term": {
+    "zh": "D 值",
+    "en": "D-value (decimal reduction time)"
+   },
+   "def": {
+    "zh": "在某個固定溫度下，把某種微生物的活菌數減到十分之一所需的時間。",
+    "en": "The time at a given temperature needed to cut a microbe population to one tenth."
+   },
+   "alias": [
+    "D值",
+    "D121",
+    "D-value"
+   ]
+  },
+  {
+   "term": {
+    "zh": "z 值",
+    "en": "z-value (temperature sensitivity)"
+   },
+   "def": {
+    "zh": "要讓 D 值變成十分之一，溫度需要提高幾度。",
+    "en": "The temperature rise needed to make the D-value ten times shorter."
+   },
+   "alias": [
+    "z值",
+    "z-value"
+   ]
+  },
+  {
+   "term": {
+    "zh": "F0 值",
+    "en": "F0 value (equivalent sterilizing time at 121.1 °C)"
+   },
+   "def": {
+    "zh": "把一段加熱換算成在 121.1 °C 加熱幾分鐘，換算時 z 固定取 10 °C。",
+    "en": "A heat treatment expressed as minutes at 121.1 °C, calculated with z fixed at 10 °C."
+   },
+   "alias": [
+    "F0",
+    "F0 value"
+   ]
+  },
+  {
+   "term": {
+    "zh": "對數減菌",
+    "en": "log reduction"
+   },
+   "def": {
+    "zh": "用「減少幾個十倍」表示殺菌效果。減 3 個對數是剩下千分之一。",
+    "en": "Sterilizing effect counted in tenfold steps. A 3-log reduction leaves one thousandth."
+   },
+   "alias": [
+    "減菌值",
+    "個對數",
+    "log reductions"
+   ]
+  },
+  {
+   "term": {
+    "zh": "風味受熱指標",
+    "en": "cook value (C value)"
+   },
+   "def": {
+    "zh": "把一段加熱換算成在 100 °C 煮多久，用來比較風味、顏色等受熱程度；常取 z＝33 °C。",
+    "en": "A heat treatment expressed as time at 100 °C, used to compare effects on quality such as flavor and color, often with z = 33 °C."
+   },
+   "alias": [
+    "C100",
+    "cook value"
+   ]
+  },
+  {
+   "term": {
+    "zh": "熱交換器",
+    "en": "heat exchanger"
+   },
+   "def": {
+    "zh": "讓熱的和冷的液體隔著金屬壁傳熱、彼此不混合的設備。",
+    "en": "A device that passes heat through a metal wall between two fluids that do not mix."
+   },
+   "alias": [
+    "heat exchangers"
+   ]
+  },
+  {
+   "term": {
+    "zh": "保溫管",
+    "en": "holding tube"
+   },
+   "def": {
+    "zh": "接在加熱後面的一段管子，讓液體在高溫下停留預定的時間。",
+    "en": "A length of pipe after the heater that keeps the liquid hot for a set time."
+   },
+   "alias": [
+    "holding tubes"
+   ]
+  },
+  {
+   "term": {
+    "zh": "瓶胚",
+    "en": "preform"
+   },
+   "def": {
+    "zh": "射出成形的厚壁小管，瓶口螺紋已經做好，加熱後吹成寶特瓶。",
+    "en": "A thick-walled molded tube with a finished threaded neck, later heated and blown into a PET bottle."
+   },
+   "alias": [
+    "preforms"
+   ]
+  },
+  {
+   "term": {
+    "zh": "拉伸吹瓶",
+    "en": "stretch blow molding"
+   },
+   "def": {
+    "zh": "把軟化的瓶胚放進模具，用桿子拉長、再用高壓空氣吹脹成瓶子。",
+    "en": "Stretching a softened preform with a rod and inflating it with high-pressure air inside a mold."
+   },
+   "alias": [
+    "吹瓶",
+    "blow molding"
+   ]
+  },
+  {
+   "term": {
+    "zh": "PET",
+    "en": "PET (polyethylene terephthalate)"
+   },
+   "def": {
+    "zh": "一種聚酯塑膠，寶特瓶的主要材料，輕而透明。",
+    "en": "A light, clear polyester plastic used for most drink bottles."
+   },
+   "alias": [
+    "寶特瓶",
+    "聚酯"
+   ]
+  },
+  {
+   "term": {
+    "zh": "過氧化氫",
+    "en": "hydrogen peroxide (H2O2)"
+   },
+   "def": {
+    "zh": "能殺菌的化學藥劑，雙氧水就是它的水溶液。工廠常把它霧化或汽化來處理包材。",
+    "en": "A sterilizing chemical, often sprayed or vaporized onto packaging in factories."
+   },
+   "alias": [
+    "H₂O₂",
+    "H2O2",
+    "雙氧水"
+   ]
+  },
+  {
+   "term": {
+    "zh": "無菌水",
+    "en": "sterile water"
+   },
+   "def": {
+    "zh": "經過加熱或過濾等處理，去除活菌的水。",
+    "en": "Water treated by heat or filtration to remove living microbes."
+   }
+  },
+  {
+   "term": {
+    "zh": "無菌艙",
+    "en": "isolator"
+   },
+   "def": {
+    "zh": "把殺菌後的作業區圍起來、和外面隔開的艙體，人透過手套口操作。",
+    "en": "An enclosure that separates the sterile working zone from the room, with glove ports for access."
+   },
+   "alias": [
+    "隔離艙",
+    "isolators"
+   ]
+  },
+  {
+   "term": {
+    "zh": "高效濾網",
+    "en": "HEPA (high efficiency particulate air) filter"
+   },
+   "def": {
+    "zh": "能攔下絕大部分微小粒子的空氣濾網。",
+    "en": "An air filter that traps nearly all very small particles."
+   },
+   "alias": [
+    "HEPA"
+   ]
+  },
+  {
+   "term": {
+    "zh": "正壓",
+    "en": "positive pressure"
+   },
+   "def": {
+    "zh": "某個空間的氣壓比周圍高，空氣只往外流。",
+    "en": "Higher air pressure in a space than around it, so air flows outward."
+   },
+   "alias": [
+    "overpressure"
+   ]
+  },
+  {
+   "term": {
+    "zh": "低酸性食品",
+    "en": "low-acid food"
+   },
+   "def": {
+    "zh": "酸度低、微生物容易生長的食品；美國法規指酸鹼值高於 4.6 且水活性高於 0.85（酒類除外）。",
+    "en": "Food with little acid where microbes grow readily; U.S. rules define it as pH above 4.6 and water activity above 0.85, excluding alcoholic drinks."
+   },
+   "alias": [
+    "低酸性",
+    "low-acid"
+   ]
+  },
+  {
+   "term": {
+    "zh": "熱充填",
+    "en": "hot filling"
+   },
+   "def": {
+    "zh": "趁飲料還熱就裝瓶蓋緊，利用餘熱處理瓶子內部，常用於酸性飲料。",
+    "en": "Bottling a drink while still hot so its heat treats the container, common for acidic drinks."
+   },
+   "alias": [
+    "hot-fill"
+   ]
+  },
+  {
+   "term": {
+    "zh": "芽孢",
+    "en": "bacterial spore"
+   },
+   "def": {
+    "zh": "某些細菌在惡劣環境下形成的休眠構造，比一般菌體耐熱得多。",
+    "en": "A dormant form some bacteria make, far more heat resistant than the growing cells."
+   },
+   "alias": [
+    "spores"
+   ]
+  },
+  {
+   "term": {
+    "zh": "茶乳",
+    "en": "tea cream"
+   },
+   "def": {
+    "zh": "茶湯變涼時，茶裡成分結合形成的乳白混濁或沉澱。",
+    "en": "The cloudiness or sediment formed when tea compounds bind as the brew cools."
+   }
+  },
+  {
+   "term": {
+    "zh": "抗氧化劑",
+    "en": "antioxidant"
+   },
+   "def": {
+    "zh": "減緩氧化變色、走味的添加物，例如維生素 C；作用和防腐劑不同。",
+    "en": "An additive such as vitamin C that slows browning and off-flavors; its job differs from a preservative’s."
+   },
+   "alias": [
+    "維生素 C",
+    "antioxidants"
+   ]
+  }
+ ],
+ "sources": {
+  "b1": {
+   "title": "ITG Subject: Sterilizing Symbols (D, z, F)",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/sterilizing-symbols-d-z-f",
+   "checked": "2026-12-27"
+  },
+  "b2": {
+   "title": "Dairy Processing Handbook: Long-life milk",
+   "publisher": "Tetra Pak",
+   "url": "https://dairyprocessinghandbook.tetrapak.com/chapter/long-life-milk",
+   "checked": "2026-12-27"
+  },
+  "b3": {
+   "title": "Dairy Processing Handbook: Heat exchangers",
+   "publisher": "Tetra Pak",
+   "url": "https://dairyprocessinghandbook.tetrapak.com/chapter/heat-exchangers",
+   "checked": "2026-12-27"
+  },
+  "b4": {
+   "title": "Tetra Pak Indirect UHT unit DE",
+   "publisher": "Tetra Pak",
+   "url": "https://www.tetrapak.com/solutions/integrated-solutions-equipment/processing-equipment/uht-treatment/tetra-pak-indirect-uht-unit-de",
+   "checked": "2026-12-27"
+  },
+  "b5": {
+   "title": "Sterilization of Foodstuffs Using Radio Frequency Heating (Wang et al., J. Food Sci. 68(2), 2003)",
+   "publisher": "Washington State University / Institute of Food Technologists",
+   "url": "https://wpcdn.web.wsu.edu/wp-labs/uploads/sites/1254/2016/05/tang71.pdf",
+   "checked": "2026-12-27"
+  },
+  "b7": {
+   "title": "21 CFR 113.3 Definitions",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "url": "https://www.law.cornell.edu/cfr/text/21/113.3",
+   "checked": "2026-12-27"
+  },
+  "b8": {
+   "title": "High capacity, greater safety (InnoPET BloFill ACF-R)",
+   "publisher": "KHS",
+   "url": "https://competence.khs.com/en/technology/high-capacity-greater-safety",
+   "checked": "2026-12-27"
+  },
+  "b9": {
+   "title": "Even better in every respect (InnoPET Blomax Series V)",
+   "publisher": "KHS",
+   "url": "https://competence.khs.com/en/technology/even-better-in-every-respect",
+   "checked": "2026-12-27"
+  },
+  "b10": {
+   "title": "InnoPET BloFill Stretch Blow Molder/Filler/Capper Monoblock (data sheet)",
+   "publisher": "KHS",
+   "url": "https://www.khs.com/fileadmin/user_upload/Datenblaetter-Produkte/Einzelmaschinen/Downloads__PDFs_/InnoPET_BloFill_Stretch_Blow_Molder.pdf",
+   "checked": "2026-12-27"
+  },
+  "b11": {
+   "title": "Flexible system for sensitive beverages",
+   "publisher": "Krones",
+   "url": "https://www.krones.com/en/company/press/krones-magazine/innovation/flexible-system-for-sensitive-beverages/",
+   "checked": "2026-12-27"
+  },
+  "b12": {
+   "title": "Krones PET-Asept D: Aseptic system with H₂O₂ bottle sterilisation",
+   "publisher": "Krones",
+   "url": "https://www.krones.com/en/products/filling-and-packing-technology/single-machines/filling-technology/krones-pet-asept-d-aseptic-system-with-ho-bottle-sterilisation/",
+   "checked": "2026-12-27"
+  },
+  "b13": {
+   "title": "High-performance blow moulder Contiform",
+   "publisher": "Krones",
+   "url": "https://www.krones.com/en/products/filling-and-packing-technology/single-machines/stretch-blow-moulders/high-performance-blow-moulder-contiform/",
+   "checked": "2026-12-27"
+  },
+  "b14": {
+   "title": "Aseptic Combi Predis: Dry Preform Decontamination",
+   "publisher": "Sidel",
+   "url": "https://www.sidel.com/en/machines-repository/sidel-aseptic-combi-predis/",
+   "checked": "2026-12-27"
+  },
+  "b15": {
+   "title": "FDA validated Aseptic Filling Bloc Modulbloc",
+   "publisher": "GEA",
+   "url": "https://www.gea.com/en/products/filling-packaging/aseptic-fillers/modulbloc-peracetic-acid-based-sterilization-technology/",
+   "checked": "2026-12-27"
+  },
+  "b16": {
+   "title": "Aseptic Filling Bloc ECOSpin2 Zero",
+   "publisher": "GEA",
+   "url": "https://www.gea.com/en/products/filling-packaging/aseptic-fillers/ecospin2-zero-septic-filling-acid-beverages/",
+   "checked": "2026-12-27"
+  },
+  "b17": {
+   "title": "What is a HEPA filter?",
+   "publisher": "U.S. Environmental Protection Agency",
+   "url": "https://www.epa.gov/indoor-air-quality-iaq/what-hepa-filter",
+   "checked": "2026-12-27"
+  },
+  "b18": {
+   "title": "Storage of Green Tea by the Use of Various Packaging (Fukatsu, JARQ 12(1), 1978)",
+   "publisher": "Japan International Research Center for Agricultural Sciences",
+   "url": "https://www.jircas.go.jp/sites/default/files/publication/jarq/12-1-033-038_0.pdf",
+   "checked": "2026-12-27"
+  },
+  "b19": {
+   "title": "Ready-to-drink tea",
+   "publisher": "Tetra Pak",
+   "url": "https://www.tetrapak.com/solutions/categories/other-beverages/tea",
+   "checked": "2026-12-27"
+  },
+  "b20": {
+   "title": "茶湯躍出傳統茶壺 「瓶裝茶」製程乎你知！",
+   "publisher": "食力 foodNEXT",
+   "url": "https://www.foodnext.net/science/machining/paper/4357979190",
+   "checked": "2026-12-27"
+  },
+  "b21": {
+   "title": "別再亂傳！瓶裝茶保存期限長並不是添加防腐劑",
+   "publisher": "食力 foodNEXT",
+   "url": "https://www.foodnext.net/issue/paper/4975379138",
+   "checked": "2026-12-27"
+  },
+  "b22": {
+   "title": "冷充填V.S熱充填 飲料裝罐的加工、滅菌大不同！",
+   "publisher": "食力 foodNEXT",
+   "url": "https://www.foodnext.net/science/packing/paper/5616113863",
+   "checked": "2026-12-27"
+  },
+  "b23": {
+   "title": "Multifunctional PET line",
+   "publisher": "Krones",
+   "url": "https://www.krones.com/en/company/press/krones-magazine/reference/multifunctional-pet-line/",
+   "checked": "2026-12-27"
+  },
+  "b24": {
+   "title": "The Effect of Sterilization Processing Methods on the Quality of Canned Green Tea",
+   "publisher": "日本食品科学工学会誌 (J-STAGE)",
+   "url": "https://www.jstage.jst.go.jp/article/nskkk1995/47/11/47_11_828/_article/-char/en",
+   "checked": "2026-12-27"
+  },
+  "b25": {
+   "title": "Oxygen Permeability of Plastic Bottles for Oxygen Sensitive Beverages (BrewingScience 60, 2007)",
+   "publisher": "BRAUWELT International",
+   "url": "https://brauwelt.com/en/topics/packaging/622424-oxygen-permeability-of-plastic-bottles-for-oxygen-sensitive-beverages",
+   "checked": "2026-12-27"
+  },
+  "b27": {
+   "title": "Modulfill Asept VFJ",
+   "publisher": "Krones",
+   "url": "https://www.krones.com/en/products/filling-and-packing-technology/single-machines/filling-technology/modulfill-asept-vfj/",
+   "checked": "2026-12-27"
+  }
+ },
+ "lab": {
+  "cook": {
+   "tref": 100,
+   "z": 33,
+   "src": "b5"
+  }
+ }
+}
