@@ -16,4 +16,5 @@ export const VISUALS: Record<string, PavilionVisual> = {
   'food-beverage': { machine: () => import('./food-beverage/Machine'), campus: () => import('./food-beverage/Campus'), lab: () => import('./food-beverage/Lab') },
   'electric-vehicle': { machine: () => import('./electric-vehicle/Machine'), campus: () => import('./electric-vehicle/Campus'), lab: () => import('./electric-vehicle/Lab') },
   'petrochemical': { machine: () => import('./petrochemical/Machine'), campus: () => import('./petrochemical/Campus'), lab: () => import('./petrochemical/Lab') },
+  'steel': { machine: () => import('./steel/Machine'), campus: () => import('./steel/Campus'), lab: () => import('./steel/Lab') },
 }

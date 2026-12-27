@@ -1,0 +1,3232 @@
+{
+ "slug": "steel",
+ "title": {
+  "zh": "鋼鐵館",
+  "en": "Steel"
+ },
+ "tagline": {
+  "zh": "跟著鐵走一趟：從廢鋼與鐵礦石，到鋼筋、鋼板、螺絲與大樓骨架",
+  "en": "Follow the iron: from scrap and ore to rebar, sheet, screws and building frames"
+ },
+ "intro": {
+  "zh": "鋼是鐵加上少量的碳與其他元素。煉出鋼液、澆成鋼胚，再軋延、鍍面、裁剪與加工，才變成生活裡的鋼筋、罐頭、螺絲和鋼梁。本館依原料到應用分成七層，說明各層在做什麼、有哪些公司。內容僅供認識產業，不構成任何投資建議。",
+  "en": "Steel is iron with a little carbon and other elements. It is melted, cast, rolled, coated, cut and processed before it becomes rebar, cans, screws and beams. Seven layers from raw materials to use show what each step does and who does it. Educational only, not investment advice."
+ },
+ "layers": [
+  {
+   "id": "raw-material",
+   "name": {
+    "zh": "原料、爐用耗材與副產資源",
+    "en": "Raw materials, furnace consumables and by-products"
+   },
+   "summary": {
+    "zh": "煉鋼要先有鐵的來源：鐵礦石配焦炭，或回收的廢鋼。爐子另需石墨電極與耐火材料。煉完留下的爐石、集塵灰與焦爐副產物，還能再做成別的產品。",
+    "en": "Steel starts from a source of iron: ore with coke, or recycled scrap. Furnaces also need graphite electrodes and refractories. Slag, dust and coking by-products left over can become other products."
+   },
+   "segments": [
+    {
+     "id": "ore-coal",
+     "name": {
+      "zh": "鐵礦與煉鐵原料",
+      "en": "Iron ore and ironmaking feed"
+     },
+     "note": {
+      "zh": "高爐吃鐵礦石、焦炭與助熔劑。焦炭由煉焦煤隔絕空氣加熱製成，助熔劑幫雜質形成爐渣。",
+      "en": "Blast furnaces take iron ore, coke and flux. Coke is coking coal heated without air; flux helps impurities form slag."
+     },
+     "companies": [
+      {
+       "id": "VALE",
+       "role": {
+        "zh": "巴西礦業公司，開採並供應煉鐵用的鐵礦石",
+        "en": "Brazilian miner producing iron ore for ironmaking"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "RIO.L",
+       "role": {
+        "zh": "在西澳皮爾巴拉開採鐵礦砂",
+        "en": "Mines iron ore in the Pilbara region of Western Australia"
+       },
+       "src": [
+        "a2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "electrode-refractory",
+     "name": {
+      "zh": "石墨電極與耐火材料",
+      "en": "Graphite electrodes and refractories"
+     },
+     "note": {
+      "zh": "電極把大電流送進爐內產生電弧；耐火材料是襯在爐子與盛鋼桶內、耐高溫的磚與料。",
+      "en": "Electrodes carry heavy current that forms the arc. Refractories are heat-resistant bricks and mixes lining furnaces and ladles."
+     },
+     "companies": [
+      {
+       "id": "EAF",
+       "role": {
+        "zh": "美國石墨電極廠，產品供電弧爐煉鋼使用",
+        "en": "US maker of graphite electrodes for electric arc furnaces"
+       },
+       "src": [
+        "a3"
+       ]
+      },
+      {
+       "id": "5301.T",
+       "role": {
+        "zh": "日本碳素廠，生產電爐熔化廢鋼用的石墨電極",
+        "en": "Japanese carbon maker whose graphite electrodes melt scrap in arc furnaces"
+       },
+       "src": [
+        "a4"
+       ]
+      },
+      {
+       "id": "RHIM.L",
+       "role": {
+        "zh": "生產高溫製程的耐火材料，鋼鐵是用途之一",
+        "en": "Makes refractories for high-temperature processes, including steelmaking"
+       },
+       "src": [
+        "a5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "byproduct",
+     "name": {
+      "zh": "爐石、集塵灰與副產物",
+      "en": "Slag, dust and by-products"
+     },
+     "note": {
+      "zh": "爐石是浮在鋼鐵液上的熔渣冷卻物；集塵灰是除塵設備收下的細粉，電爐集塵灰含鋅。",
+      "en": "Slag is the cooled molten layer that floats on metal. Dust is fine powder caught by filters; arc furnace dust contains zinc."
+     },
+     "companies": [
+      {
+       "id": "9930",
+       "role": {
+        "zh": "把高爐水淬爐石磨成爐石粉，再製高爐水泥",
+        "en": "Grinds granulated blast furnace slag into powder and slag cement"
+       },
+       "src": [
+        "a6"
+       ]
+      },
+      {
+       "id": "6581",
+       "role": {
+        "zh": "用旋轉窯處理煉鋼集塵灰，回收粗氧化鋅",
+        "en": "Recovers crude zinc oxide from steelmaking dust in rotary kilns"
+       },
+       "src": [
+        "a7"
+       ]
+      },
+      {
+       "id": "1723",
+       "role": {
+        "zh": "以煉焦副產的煤焦油、輕油等製化學品與碳材",
+        "en": "Turns coking by-products such as coal tar and light oil into chemicals and carbon materials"
+       },
+       "src": [
+        "a8"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steelmaking",
+   "name": {
+    "zh": "煉鋼與條鋼",
+    "en": "Steelmaking and long products"
+   },
+   "summary": {
+    "zh": "兩條主要路線：一貫作業廠用高爐煉出鐵水，再進轉爐吹氧成鋼；電爐廠直接熔化廢鋼。鋼液澆鑄成鋼胚後，才能軋成鋼筋、型鋼或鋼板。",
+    "en": "There are two main routes: integrated mills make hot metal in blast furnaces and blow oxygen through it in converters; electric furnace mills melt scrap. The liquid steel is cast into semis before rolling."
+   },
+   "segments": [
+    {
+     "id": "integrated-mill",
+     "name": {
+      "zh": "高爐與一貫作業煉鋼",
+      "en": "Blast furnaces and integrated mills"
+     },
+     "note": {
+      "zh": "一貫作業指從煉鐵、煉鋼到軋延都在同一廠區完成。轉爐是向鐵水吹氧、降低碳含量的爐子。",
+      "en": "Integrated means ironmaking, steelmaking and rolling on one site. A converter blows oxygen into hot metal to lower its carbon."
+     },
+     "companies": [
+      {
+       "id": "2002",
+       "role": {
+        "zh": "高爐煉鐵、轉爐煉鋼，再連鑄成扁鋼胚與大鋼胚",
+        "en": "Makes iron in blast furnaces and steel in converters, then casts slabs and blooms"
+       },
+       "src": [
+        "a9",
+        "a10"
+       ]
+      },
+      {
+       "id": "dragon-steel",
+       "role": {
+        "zh": "中鋼全資子公司，高爐、轉爐與電爐並用",
+        "en": "China Steel subsidiary running blast furnaces, converters and an electric furnace"
+       },
+       "src": [
+        "a11"
+       ]
+      },
+      {
+       "id": "formosa-ha-tinh",
+       "role": {
+        "zh": "台塑集團投資的越南高爐鋼廠，2018年啟用二號高爐",
+        "en": "Formosa Plastics-backed mill in Vietnam that fired its second blast furnace in 2018"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "5401.T",
+       "role": {
+        "zh": "日本鋼廠，供應鋼板、棒線、型鋼與鋼管等",
+        "en": "Japanese steelmaker supplying plate, sheet, bar and wire, sections and pipe"
+       },
+       "src": [
+        "a13"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eaf-bar",
+     "name": {
+      "zh": "電爐煉鋼與條鋼",
+      "en": "Electric furnace steel and long products"
+     },
+     "note": {
+      "zh": "電弧爐用電弧的高熱熔化廢鋼。條鋼是鋼筋、型鋼、棒鋼、盤元這類長條形產品。",
+      "en": "An electric arc furnace melts scrap with the heat of an arc. Long products include rebar, sections, bar and coiled wire rod."
+     },
+     "companies": [
+      {
+       "id": "2006",
+       "role": {
+        "zh": "電爐熔煉廢鋼，產品有鋼筋、H型鋼與鋼板",
+        "en": "Melts scrap in electric furnaces to make rebar, H-beams and plate"
+       },
+       "src": [
+        "a14",
+        "a15",
+        "a16"
+       ]
+      },
+      {
+       "id": "2015",
+       "role": {
+        "zh": "后里兩座電爐煉鋼廠，軋成鋼筋、型鋼與條線",
+        "en": "Two electric-furnace meltshops in Houli feed rebar, section, bar and wire rod rolling"
+       },
+       "src": [
+        "a17",
+        "a74"
+       ]
+      },
+      {
+       "id": "2038",
+       "role": {
+        "zh": "高雄電弧爐煉鋼、連鑄小鋼胚，主產鋼筋",
+        "en": "Electric arc furnace and billet caster in Kaohsiung, mainly producing rebar"
+       },
+       "src": [
+        "a18"
+       ]
+      },
+      {
+       "id": "2028",
+       "role": {
+        "zh": "官田直流電弧爐煉鋼，鋼胚再軋成鋼筋與盤元",
+        "en": "DC arc furnace in Guantian casts billets rolled into rebar and wire rod"
+       },
+       "src": [
+        "a19",
+        "a20",
+        "a77"
+       ]
+      },
+      {
+       "id": "NUE",
+       "role": {
+        "zh": "北美鋼廠兼回收商，用廢鋼進電爐煉鋼",
+        "en": "North American steelmaker and recycler using scrap-based electric furnaces"
+       },
+       "src": [
+        "a21"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flat",
+   "name": {
+    "zh": "板材軋延與鍍面",
+    "en": "Flat rolling and coating"
+   },
+   "summary": {
+    "zh": "扁平的鋼胚經加熱後軋成熱軋鋼捲；再於常溫冷軋，可得到更薄、表面更細緻的鋼片。鍍鋅、鍍錫或烤漆能幫鋼材抵抗生鏽。",
+    "en": "Heated slabs are rolled into hot-rolled coil. Further rolling at room temperature gives thinner, smoother sheet. Zinc, tin or paint coatings help steel resist rust."
+   },
+   "segments": [
+    {
+     "id": "rolling",
+     "name": {
+      "zh": "熱軋與冷軋",
+      "en": "Hot and cold rolling"
+     },
+     "note": {
+      "zh": "熱軋在高溫下把鋼壓薄拉長；冷軋在常溫進行，尺寸控制較精細，之後常需退火讓鋼回軟。",
+      "en": "Hot rolling thins steel at high temperature. Cold rolling works near room temperature for tighter dimensions and is often followed by annealing to soften it."
+     },
+     "companies": [
+      {
+       "id": "2014",
+       "role": {
+        "zh": "中鋼子公司，產熱軋與冷軋鋼捲，另有鋼管廠",
+        "en": "China Steel subsidiary making hot- and cold-rolled coil, with its own pipe works"
+       },
+       "src": [
+        "a22",
+        "a75"
+       ]
+      },
+      {
+       "id": "CLF",
+       "role": {
+        "zh": "北美平軋鋼材生產商，也自產鐵礦球團",
+        "en": "North American flat-rolled producer that also supplies iron ore pellets"
+       },
+       "src": [
+        "a23"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "coated-sheet",
+     "name": {
+      "zh": "鍍面與烤漆鋼板",
+      "en": "Coated and prepainted sheet"
+     },
+     "note": {
+      "zh": "鍍鋅是在鋼片表面覆一層鋅；馬口鐵是鍍錫薄鋼片，常用來做罐頭；烤漆鋼捲是先上漆再出貨。",
+      "en": "Galvanizing covers sheet with zinc. Tinplate is tin-coated thin steel used for cans. Prepainted coil is painted before delivery."
+     },
+     "companies": [
+      {
+       "id": "2023",
+       "role": {
+        "zh": "生產鍍鋅、鋁鋅、鋅鋁鎂與烤漆鋼捲",
+        "en": "Makes zinc, aluminum-zinc, zinc-aluminum-magnesium coated and prepainted coil"
+       },
+       "src": [
+        "a24"
+       ]
+      },
+      {
+       "id": "2029",
+       "role": {
+        "zh": "小港廠做冷軋、鍍鋅與烤漆鋼捲",
+        "en": "Xiaogang plant producing cold-rolled, galvanized and prepainted coil"
+       },
+       "src": [
+        "a25",
+        "a26"
+       ]
+      },
+      {
+       "id": "9907",
+       "role": {
+        "zh": "軋超薄鋼片、鍍錫成馬口鐵，再製成金屬罐",
+        "en": "Rolls thin sheet, tin-plates it and forms it into metal cans"
+       },
+       "src": [
+        "a27",
+        "a28"
+       ]
+      },
+      {
+       "id": "BSL.AX",
+       "role": {
+        "zh": "澳洲公司，做建築用的金屬鍍層與彩塗鋼品",
+        "en": "Australian maker of metal-coated and painted steel for construction"
+       },
+       "src": [
+        "a29"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stainless-special",
+   "name": {
+    "zh": "不鏽鋼與特殊鋼",
+    "en": "Stainless and special steels"
+   },
+   "summary": {
+    "zh": "在鋼裡加入鉻、鎳、鉬等元素，可換來耐蝕、耐熱、耐磨或高強度。這類鋼的成分範圍較嚴，熔煉之後常需再精煉。",
+    "en": "Adding elements such as chromium, nickel and molybdenum gives corrosion, heat or wear resistance and strength. Tight chemistry often calls for further refining after melting."
+   },
+   "segments": [
+    {
+     "id": "stainless",
+     "name": {
+      "zh": "不鏽鋼",
+      "en": "Stainless steel"
+     },
+     "note": {
+      "zh": "鉻含量約一成以上的鋼，表面形成很薄的氧化膜，因此不易生鏽。300系多含鎳，400系多不含鎳。",
+      "en": "Steel with roughly a tenth or more chromium forms a thin oxide film that resists rust. 300-series grades usually contain nickel; 400-series usually do not."
+     },
+     "companies": [
+      {
+       "id": "9957",
+       "role": {
+        "zh": "煉鋼、熱軋到冷軋一貫的不鏽鋼廠，用大量廢鋼",
+        "en": "Integrated stainless mill, from scrap-rich melting to hot and cold rolling"
+       },
+       "src": [
+        "a30"
+       ]
+      },
+      {
+       "id": "2035",
+       "role": {
+        "zh": "產不鏽鋼鋼胚、厚板與熱軋、冷軋鋼捲",
+        "en": "Produces stainless semis, heavy plate and hot- and cold-rolled coil"
+       },
+       "src": [
+        "a31"
+       ]
+      },
+      {
+       "id": "1605",
+       "role": {
+        "zh": "產不鏽鋼盤元、棒材、無縫鋼管與鋼捲",
+        "en": "Makes stainless wire rod, bar, seamless pipe and coil"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "OUT1V.HE",
+       "role": {
+        "zh": "芬蘭不鏽鋼公司，供應多種不鏽鋼系列",
+        "en": "Finnish stainless steel producer with a range of grade families"
+       },
+       "src": [
+        "a33"
+       ]
+      },
+      {
+       "id": "ACX.MC",
+       "role": {
+        "zh": "西班牙集團，生產不鏽鋼與高性能合金",
+        "en": "Spanish group producing stainless steel and high-performance alloys"
+       },
+       "src": [
+        "a34"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "alloy-steel",
+     "name": {
+      "zh": "合金鋼與工具鋼",
+      "en": "Alloy and tool steels"
+     },
+     "note": {
+      "zh": "工具鋼用於模具與刀具，軸承鋼用於滾動軸承。鍛造是加熱後捶壓成形，讓組織更緻密。",
+      "en": "Tool steel is used for dies and cutters, bearing steel for rolling bearings. Forging hammers or presses hot metal into shape and densifies it."
+     },
+     "companies": [
+      {
+       "id": "5009",
+       "role": {
+        "zh": "35噸電弧爐熔煉特殊鋼，經重熔或鍛造製成棒材",
+        "en": "Melts special steels in a 35-ton arc furnace, then remelts or forges them into bar"
+       },
+       "src": [
+        "a35",
+        "a76"
+       ]
+      },
+      {
+       "id": "5471.T",
+       "role": {
+        "zh": "日本特殊鋼廠，產結構鋼、工具鋼與超合金",
+        "en": "Japanese specialty steelmaker: structural steel, tool steel and superalloys"
+       },
+       "src": [
+        "a36"
+       ]
+      },
+      {
+       "id": "VOE.VI",
+       "role": {
+        "zh": "奧地利鋼鐵集團，產品含工具鋼與特殊型鋼",
+        "en": "Austrian steel group whose products include tool steel and special sections"
+       },
+       "src": [
+        "a37"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "processing",
+   "name": {
+    "zh": "裁剪加工與鋼管",
+    "en": "Service centers and steel pipe"
+   },
+   "summary": {
+    "zh": "鋼廠出貨的多是大捲或大板，使用者要的尺寸各不相同。裁剪中心負責切成需要的寬度與長度；製管廠把鋼帶捲成管狀再銲接。",
+    "en": "Mills ship large coils and plates, while users need many sizes. Service centers cut to width and length; pipe mills form strip into tubes and weld them."
+   },
+   "segments": [
+    {
+     "id": "service-center",
+     "name": {
+      "zh": "裁剪與通路",
+      "en": "Cutting and distribution"
+     },
+     "note": {
+      "zh": "分條是把寬鋼捲剪成多條窄鋼帶；矯平是把捲過的鋼板壓平再裁成片。",
+      "en": "Slitting cuts a wide coil into narrow strips. Leveling flattens coiled steel before it is cut into sheets."
+     },
+     "companies": [
+      {
+       "id": "2010",
+       "role": {
+        "zh": "汐止廠把鋼捲矯平裁片、分條，供製造與建築業",
+        "en": "Levels, cuts and slits coil at its Xizhi plant for manufacturers and builders"
+       },
+       "src": [
+        "a38"
+       ]
+      },
+      {
+       "id": "2031",
+       "role": {
+        "zh": "鋼鐵物流中心，備料並代客裁剪鋼板",
+        "en": "Steel distribution center that stocks material and cuts plate to order"
+       },
+       "src": [
+        "a39",
+        "a40"
+       ]
+      },
+      {
+       "id": "2032",
+       "role": {
+        "zh": "不鏽鋼裁切分條，另做花紋止滑板與鏡面板",
+        "en": "Cuts and slits stainless and makes checkered and mirror-finish sheet"
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "2069",
+       "role": {
+        "zh": "不鏽鋼捲分條、定尺裁切與表面研磨",
+        "en": "Slits stainless coil, cuts to length and polishes surfaces"
+       },
+       "src": [
+        "a42"
+       ]
+      },
+      {
+       "id": "RS",
+       "role": {
+        "zh": "美國金屬通路商，供貨並提供切割等加值加工",
+        "en": "US metals distributor that also provides value-added processing"
+       },
+       "src": [
+        "a43"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pipe",
+     "name": {
+      "zh": "鋼管",
+      "en": "Steel pipe"
+     },
+     "note": {
+      "zh": "焊接管由鋼帶或鋼板捲成圓再銲合；潛弧焊是銲接電弧埋在粉狀銲劑下的方法，常用於大口徑管。",
+      "en": "Welded pipe is formed from strip or plate and joined. Submerged arc welding hides the arc under granular flux and is common for large diameters."
+     },
+     "companies": [
+      {
+       "id": "2020",
+       "role": {
+        "zh": "產鍍鋅鋼管、不鏽鋼管，也做液冷機櫃分歧管",
+        "en": "Makes galvanized and stainless pipe, plus liquid-cooling rack manifolds"
+       },
+       "src": [
+        "a44"
+       ]
+      },
+      {
+       "id": "2030",
+       "role": {
+        "zh": "生產不鏽鋼配管與機械構造用不鏽鋼管",
+        "en": "Makes stainless piping and stainless tube for machine structures"
+       },
+       "src": [
+        "a45"
+       ]
+      },
+      {
+       "id": "2034",
+       "role": {
+        "zh": "做不鏽鋼焊接鋼管，也裁切不鏽鋼板捲",
+        "en": "Makes welded stainless pipe and cuts stainless coil and sheet"
+       },
+       "src": [
+        "a46"
+       ]
+      },
+      {
+       "id": "2008",
+       "role": {
+        "zh": "產鍍鋅管、油氣輸送管與潛弧焊大口徑鋼管",
+        "en": "Makes galvanized pipe, API line pipe and large submerged-arc-welded pipe"
+       },
+       "src": [
+        "a47"
+       ]
+      },
+      {
+       "id": "TS",
+       "role": {
+        "zh": "供應能源產業用的鋼管與相關服務",
+        "en": "Supplies pipe and related services to the energy industry"
+       },
+       "src": [
+        "a48"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wire-fastener",
+   "name": {
+    "zh": "線材與扣件",
+    "en": "Wire rod and fasteners"
+   },
+   "summary": {
+    "zh": "盤元是捲成圈的熱軋細圓鋼。經酸洗去除鏽皮、抽線到指定粗細、熱處理後，可做成螺絲、螺帽、鋼線與鋼纜。",
+    "en": "Wire rod is hot-rolled round steel in coils. After pickling to remove scale, drawing to size and heat treatment, it becomes screws, nuts, wire and rope."
+   },
+   "segments": [
+    {
+     "id": "wire-rod",
+     "name": {
+      "zh": "線材加工與鋼線鋼纜",
+      "en": "Wire processing, wire and rope"
+     },
+     "note": {
+      "zh": "抽線是讓線材穿過模具而變細；球化退火是一種熱處理，讓鋼變軟，方便冷打成形。預力鋼線是先拉緊、讓混凝土受壓的高強度鋼線；鋼絞線由多根鋼線絞成。",
+      "en": "Drawing pulls wire through a die to make it thinner. Spheroidizing annealing softens steel so it can be cold headed. Prestressing wire is high-strength wire tensioned to keep concrete in compression; strand is several wires twisted together."
+     },
+     "companies": [
+      {
+       "id": "2073",
+       "role": {
+        "zh": "盤元加工廠，做酸洗與抽線，以客戶來料代工為主",
+        "en": "Pickles and draws wire rod, mostly toll-processing customers’ material"
+       },
+       "src": [
+        "a49",
+        "a50"
+       ]
+      },
+      {
+       "id": "2017",
+       "role": {
+        "zh": "產熱軋盤元、球化退火線材與鍍鋅鐵線",
+        "en": "Produces hot-rolled wire rod, spheroidize-annealed wire and galvanized wire"
+       },
+       "src": [
+        "a51"
+       ]
+      },
+      {
+       "id": "2033",
+       "role": {
+        "zh": "產預力鋼線與鋼絞線，用於預力混凝土",
+        "en": "Makes prestressing wire and strand used in prestressed concrete"
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "5016",
+       "role": {
+        "zh": "產鋼纜與鍍鋅鋼絞線，含電梯、吊橋用鋼纜",
+        "en": "Makes wire rope and galvanized strand, including elevator and bridge ropes"
+       },
+       "src": [
+        "a53"
+       ]
+      },
+      {
+       "id": "BEKB.BR",
+       "role": {
+        "zh": "比利時公司，專長是鋼線加工與表面鍍層",
+        "en": "Belgian company focused on steel wire transformation and coating"
+       },
+       "src": [
+        "a54"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fastener",
+     "name": {
+      "zh": "螺絲、螺帽與扣件",
+      "en": "Screws, nuts and fasteners"
+     },
+     "note": {
+      "zh": "扣件是把零件鎖在一起的小元件。冷打是在常溫下把線材打出頭部與外形，再加工出螺紋。",
+      "en": "Fasteners hold parts together. Cold heading forms the head and shape at room temperature before threads are made."
+     },
+     "companies": [
+      {
+       "id": "2012",
+       "role": {
+        "zh": "產汽車、鐵路、建築扣件，也生產球化線材",
+        "en": "Makes automotive, rail and construction fasteners, plus spheroidized wire"
+       },
+       "src": [
+        "a55"
+       ]
+      },
+      {
+       "id": "5007",
+       "role": {
+        "zh": "冷鍛螺帽一貫製造，從抽線到熱處理、表面處理",
+        "en": "Integrated cold-forged nut production, from wire drawing to heat and surface treatment"
+       },
+       "src": [
+        "a56"
+       ]
+      },
+      {
+       "id": "5015",
+       "role": {
+        "zh": "生產不鏽鋼小螺絲與不鏽鋼線材",
+        "en": "Makes small stainless screws and stainless wire"
+       },
+       "src": [
+        "a57"
+       ]
+      },
+      {
+       "id": "2065",
+       "role": {
+        "zh": "產鑽尾、石膏板與塑合板等建築用螺絲",
+        "en": "Makes self-drilling, drywall and chipboard screws for construction"
+       },
+       "src": [
+        "a58"
+       ]
+      },
+      {
+       "id": "8349",
+       "role": {
+        "zh": "車用扣件廠，供應汽車廠與一線車用系統商",
+        "en": "Automotive fastener maker supplying carmakers and tier-one system suppliers"
+       },
+       "src": [
+        "a59"
+       ]
+      },
+      {
+       "id": "5011",
+       "role": {
+        "zh": "主力是內、外六角頭螺栓與六角螺帽",
+        "en": "Focuses on hex head bolts, socket screws and hex nuts"
+       },
+       "src": [
+        "a60"
+       ]
+      },
+      {
+       "id": "3004",
+       "role": {
+        "zh": "做航空引擎等級的航太扣件，通過GE與Safran認證",
+        "en": "Makes aerospace fasteners approved by GE and Safran"
+       },
+       "src": [
+        "a61"
+       ]
+      },
+      {
+       "id": "FII.PA",
+       "role": {
+        "zh": "法國集團，供應航太與汽車用的組裝固定件",
+        "en": "French group supplying fasteners and assembly parts for aerospace and cars"
+       },
+       "src": [
+        "a62"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "name": {
+    "zh": "鋼結構與應用",
+    "en": "Steel structures and applications"
+   },
+   "summary": {
+    "zh": "型鋼與鋼板在鋼構廠切割、鑽孔、銲接，運到工地吊裝鎖合，成為大樓、橋梁與廠房的骨架。鋼廠本身的爐子和軋機，也要靠專門的設備商建造。",
+    "en": "Sections and plate are cut, drilled and welded in fabrication shops, then erected on site as frames for buildings, bridges and plants. Mills themselves rely on dedicated plant builders."
+   },
+   "segments": [
+    {
+     "id": "steel-structure",
+     "name": {
+      "zh": "鋼結構製造",
+      "en": "Structural steel fabrication"
+     },
+     "note": {
+      "zh": "鋼構廠依設計圖把型鋼、鋼板做成柱、梁與接頭；箱型柱是四片鋼板銲成的中空方柱。",
+      "en": "Fabricators turn sections and plate into columns, beams and joints. A box column is a hollow square column welded from four plates."
+     },
+     "companies": [
+      {
+       "id": "2013",
+       "role": {
+        "zh": "把鋼材做成高樓、橋梁鋼構與石化管架",
+        "en": "Turns steel into high-rise and bridge frames and petrochemical pipe racks"
+       },
+       "src": [
+        "a63"
+       ]
+      },
+      {
+       "id": "9958",
+       "role": {
+        "zh": "以鋼骨結構承作大跨度科技廠房與公共工程",
+        "en": "Builds long-span structural steel for tech plants and public works"
+       },
+       "src": [
+        "a64"
+       ]
+      },
+      {
+       "id": "2211",
+       "role": {
+        "zh": "鋼材切割、電銲、噴砂，做成鋼構件",
+        "en": "Cuts, welds and blast-cleans steel into structural members"
+       },
+       "src": [
+        "a65"
+       ]
+      },
+      {
+       "id": "SFR.L",
+       "role": {
+        "zh": "英國鋼結構公司，承作建築鋼骨工程",
+        "en": "UK structural steelwork group building steel frames"
+       },
+       "src": [
+        "a66"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mill-equipment",
+     "name": {
+      "zh": "鋼廠設備",
+      "en": "Mill equipment"
+     },
+     "note": {
+      "zh": "包含高爐、轉爐、電爐、連鑄機與軋機。短流程鋼廠指從電爐熔廢鋼，經連鑄到軋延的緊湊配置。",
+      "en": "Includes blast furnaces, converters, electric furnaces, casters and rolling mills. A mini-mill links scrap melting, casting and rolling compactly."
+     },
+     "companies": [
+      {
+       "id": "csmc",
+       "role": {
+        "zh": "承製高爐、轉爐、連鑄機與盛鋼桶等鋼廠設備",
+        "en": "Builds blast furnaces, converters, casters, ladles and other mill equipment"
+       },
+       "src": [
+        "a67"
+       ]
+      },
+      {
+       "id": "sms-group",
+       "role": {
+        "zh": "德國設備商，做鋼鐵等金屬的鑄造與軋延廠",
+        "en": "German plant builder for casting and rolling steel and other metals"
+       },
+       "src": [
+        "a68"
+       ]
+      },
+      {
+       "id": "DAN.MI",
+       "role": {
+        "zh": "義大利設備商，2025年簽約為SSAB建短流程鋼廠",
+        "en": "Italian plant builder contracted in 2025 to supply SSAB’s new mini-mill"
+       },
+       "src": [
+        "a69"
+       ]
+      },
+      {
+       "id": "primetals",
+       "role": {
+        "zh": "提供轉爐、電弧爐與不鏽鋼精煉爐等煉鋼廠技術",
+        "en": "Supplies converter, electric arc furnace and stainless refining plants"
+       },
+       "src": [
+        "a70"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "id": "shell",
+   "view": "machine",
+   "name": {
+    "zh": "爐殼與耐火內襯",
+    "en": "Furnace shell and refractory lining"
+   },
+   "what": {
+    "zh": "圓筒狀的鋼製爐殼，下半部砌上能耐高溫的耐火材料，用來盛住熔化的鋼液與爐渣。爐底像一只淺碗。",
+    "en": "A cylindrical steel shell whose lower part is lined with heat-resistant refractory material to hold molten steel and slag. The bottom is shaped like a shallow bowl."
+   },
+   "why": {
+    "zh": "鋼液超過 1,500 °C，直接碰到鋼殼會把它熔穿。耐火內襯擋住高溫也會慢慢損耗，所以需要定期修補或更換。",
+    "en": "Molten steel is above 1,500 °C and would melt through a bare steel shell. The lining holds back the heat but slowly wears away, so it is patched or replaced regularly."
+   },
+   "layer": "raw-material",
+   "segments": [
+    "electrode-refractory"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "爐體形式",
+      "en": "Vessel type"
+     },
+     "value": {
+      "zh": "圓筒形、內襯耐火材料",
+      "en": "Cylindrical and refractory-lined"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "耐火內襯消耗",
+      "en": "Lining consumption"
+     },
+     "value": {
+      "zh": "歐盟彙整：每噸鋼液約 4–60 公斤",
+      "en": "EU survey: about 4–60 kg per metric ton of liquid steel"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "water-panel",
+   "view": "machine",
+   "name": {
+    "zh": "水冷爐壁",
+    "en": "Water-cooled wall panels"
+   },
+   "what": {
+    "zh": "裝在爐壁上半部的中空鋼板，裡面有冷卻水不停流動，帶走電弧與高溫氣體傳來的熱。水走密閉迴路循環使用。",
+    "en": "Hollow panels on the upper furnace wall with cooling water flowing inside, carrying away heat from the arc and hot gas. The water circulates in a closed loop."
+   },
+   "why": {
+    "zh": "高功率電弧的熱很強，上半部爐壁若只用耐火磚會損耗很快。改用水冷板可省耐火材料，但水帶走的熱也是能量損失。",
+    "en": "The arc from a high-power furnace is intense and would quickly wear out brickwork up high. Water-cooled panels save refractory, though the heat the water removes is lost energy."
+   },
+   "layer": "structure",
+   "segments": [
+    "mill-equipment"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "普及時間",
+      "en": "In use since"
+     },
+     "value": {
+      "zh": "1980 年起，爐壁與爐蓋改裝水冷板",
+      "en": "Walls and roofs have used water-cooled panels since 1980"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "冷卻水量範例",
+      "en": "Cooling water example"
+     },
+     "value": {
+      "zh": "每小時產 70 噸的電爐，約需 1,000 m³/h",
+      "en": "About 1,000 m³ per hour for a furnace making 70 metric tons per hour"
+     },
+     "src": [
+      "b1"
+     ],
+     "like": {
+      "zh": "約半小時就流過一座 25 公尺泳池的水量",
+      "en": "a 25-meter pool’s worth of water passes through in about half an hour"
+     }
+    }
+   ]
+  },
+  {
+   "id": "roof",
+   "view": "machine",
+   "name": {
+    "zh": "可旋開爐蓋",
+    "en": "Swing-away roof"
+   },
+   "what": {
+    "zh": "蓋在爐口上的弧形頂蓋，有讓電極穿過的孔。加料時先把電極升起，整個爐蓋旋到一旁，讓吊車上的料籃把廢鋼倒進爐內。模型一爐只倒一籃廢鋼、約 22 秒走完；真實一爐常分 2 到 3 籃，要花幾十分鐘。",
+    "en": "A domed cover over the furnace with holes for the electrodes. For charging, the electrodes are raised and the whole roof swings aside so a crane basket can drop scrap in. The model charges one basket and finishes a heat in about 22 seconds; a real heat often takes two or three baskets and tens of minutes."
+   },
+   "why": {
+    "zh": "關上爐蓋能留住熱、收住煙塵；旋開則讓大量廢鋼一次從正上方倒入。開蓋時熱會散掉，所以加料動作要快。",
+    "en": "A closed roof keeps in heat and fumes, while swinging it open lets a large load of scrap drop straight in. Heat escapes while it is open, so charging needs to be quick."
+   },
+   "layer": "structure",
+   "segments": [
+    "mill-equipment"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "加料方式",
+      "en": "Charging method"
+     },
+     "value": {
+      "zh": "電極收起、爐蓋旋開，由吊車投料",
+      "en": "Electrodes retract, the roof rotates aside and a crane charges scrap"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "不通電時間範例",
+      "en": "Power-off time examples"
+     },
+     "value": {
+      "zh": "幾座設有廢鋼預熱的電爐：每爐約 7–17 分鐘",
+      "en": "Several furnaces with scrap preheating: about 7–17 minutes per heat"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "electrodes",
+   "view": "machine",
+   "name": {
+    "zh": "石墨電極",
+    "en": "Graphite electrodes"
+   },
+   "what": {
+    "zh": "三根粗大的石墨棒，從爐蓋的孔插進爐內。通電後，電極與金屬料之間產生電弧，放出高熱把廢鋼熔化。電極可以升降。",
+    "en": "Three thick graphite rods that reach into the furnace through the roof. When powered, arcs form between them and the metal charge, releasing intense heat that melts the scrap. They move up and down."
+   },
+   "why": {
+    "zh": "石墨能導電又耐高溫，適合把大電流送進爐內。電極端部在高溫下會一點一點耗掉，要接上新的一節補足長度。",
+    "en": "Graphite conducts electricity and withstands great heat, so it can deliver huge currents. The tips are slowly used up, and new sections are joined on to make up the length."
+   },
+   "layer": "raw-material",
+   "segments": [
+    "electrode-refractory"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "直徑範例",
+      "en": "Diameter example"
+     },
+     "value": {
+      "zh": "某原廠型號：600 與 700–750 mm",
+      "en": "One maker’s line: 600 mm and 700–750 mm"
+     },
+     "src": [
+      "b4"
+     ],
+     "like": {
+      "zh": "直徑約是籃球的 2.5 到 3 倍",
+      "en": "about 2.5 to 3 times as wide as a basketball"
+     }
+    },
+    {
+     "label": {
+      "zh": "單節長度範例",
+      "en": "Section length example"
+     },
+     "value": {
+      "zh": "2,700、3,000 或 3,400 mm",
+      "en": "2,700, 3,000 or 3,400 mm"
+     },
+     "src": [
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "zh": "消耗量",
+      "en": "Consumption"
+     },
+     "value": {
+      "zh": "歐盟彙整：每噸鋼液約 2–6 公斤",
+      "en": "EU survey: about 2–6 kg per metric ton of liquid steel"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mast",
+   "view": "machine",
+   "name": {
+    "zh": "電極臂與升降柱",
+    "en": "Electrode arms and masts"
+   },
+   "what": {
+    "zh": "每根電極由一支橫臂夾住，橫臂裝在可上下移動的直立升降柱上。橫臂同時傳送電流，上面還有夾持機構、冷卻水管與油壓管路。模型讓三根電極一起升降，實際上各自調整。",
+    "en": "Each electrode is clamped by a horizontal arm mounted on a vertical mast that moves up and down. The arm also carries current and holds the clamp, cooling water pipes and hydraulic lines. The model moves all three together; in reality each is adjusted on its own."
+   },
+   "why": {
+    "zh": "廢鋼熔化時會塌落移動，電極和料的距離一直在變。升降柱不斷微調高度，讓電弧維持穩定，也避免電極撞上廢鋼而折斷。",
+    "en": "Scrap slumps and shifts as it melts, so the gap keeps changing. The masts adjust height continually to keep the arc steady and to avoid crashing an electrode into the scrap."
+   },
+   "layer": "structure",
+   "segments": [
+    "mill-equipment"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "起弧距離",
+      "en": "Arc strike distance"
+     },
+     "value": {
+      "zh": "電極降到廢鋼上方約 200–300 mm 內起弧",
+      "en": "Arcs strike as the electrodes come within about 200–300 mm of the scrap"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "臂上配備",
+      "en": "Equipment on the arm"
+     },
+     "value": {
+      "zh": "夾持機構、冷卻水管與油壓管路",
+      "en": "Clamping mechanism, water piping and hydraulic piping"
+     },
+     "src": [
+      "b6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "furnace-transformer",
+   "view": "machine",
+   "name": {
+    "zh": "爐用變壓器與二次導體",
+    "en": "Furnace transformer and secondary conductors"
+   },
+   "what": {
+    "zh": "爐旁專用的大型變壓器，把電網的高電壓降成約數百到一千伏特、電流非常大的電，再經粗銅排與水冷電纜送到電極臂。模型每一相只畫一條電纜，實際上常有好幾條並聯。",
+    "en": "A dedicated large transformer beside the furnace that turns grid high voltage into a few hundred to about a thousand volts at enormous current, sent to the electrode arms through heavy copper bus and water-cooled cables. The model draws one cable per phase; real furnaces often run several in parallel."
+   },
+   "why": {
+    "zh": "熔鋼需要的功率很大，低電壓配上大電流才適合形成爐內電弧。電流大、線路發熱也多，所以導體要粗、還要水冷。",
+    "en": "Melting steel takes great power, and low voltage with very high current suits the furnace arc. High current also heats the conductors, so they must be thick and water-cooled."
+   },
+   "layer": "structure",
+   "segments": [
+    "mill-equipment"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "容量範圍",
+      "en": "Rating range"
+     },
+     "value": {
+      "zh": "電弧爐用變壓器約 10–300 MVA",
+      "en": "Arc furnace transformers are rated about 10–300 MVA"
+     },
+     "src": [
+      "b5"
+     ]
+    },
+    {
+     "label": {
+      "zh": "二次側電流",
+      "en": "Secondary current"
+     },
+     "value": {
+      "zh": "超過 100 kA 相當常見",
+      "en": "More than 100 kA is quite common"
+     },
+     "src": [
+      "b5"
+     ],
+     "like": {
+      "zh": "約是家用 20 安培插座迴路的 5,000 倍",
+      "en": "about 5,000 times a 20-amp household circuit"
+     }
+    },
+    {
+     "label": {
+      "zh": "實績範例",
+      "en": "Reference example"
+     },
+     "value": {
+      "zh": "90 MVA 機型：34.5 kV 降為 0.5–0.998 kV",
+      "en": "A 90 MVA unit: 34.5 kV down to 0.5–0.998 kV"
+     },
+     "src": [
+      "b5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oxygen-lance",
+   "view": "machine",
+   "name": {
+    "zh": "氧槍與碳粉噴槍",
+    "en": "Oxygen lance and carbon injector"
+   },
+   "what": {
+    "zh": "從爐壁或爐門伸入的噴管，一支把高速氧氣吹進鋼液，另一支噴入碳粉。兩者反應產生一氧化碳氣泡，讓爐渣膨脹成泡沫。",
+    "en": "Nozzles entering through the wall or door: one blows fast oxygen into the steel, another injects carbon powder. Their reaction makes carbon monoxide bubbles that foam up the slag."
+   },
+   "why": {
+    "zh": "泡沫渣把電弧包住，減少輻射熱打到爐壁，讓更多熱進到鋼液。吹氧的化學反應本身也放熱，並幫忙去掉多餘的碳。",
+    "en": "Foamy slag surrounds the arc, so less heat radiates to the walls and more reaches the steel. Oxygen reactions also give off heat and help remove excess carbon."
+   },
+   "layer": "structure",
+   "segments": [
+    "mill-equipment"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "氧氣用量",
+      "en": "Oxygen use"
+     },
+     "value": {
+      "zh": "歐盟彙整：每噸鋼液約 5–65 立方公尺",
+      "en": "EU survey: about 5–65 m³ per metric ton of liquid steel"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "化學熱",
+      "en": "Chemical heat"
+     },
+     "value": {
+      "zh": "氧氣和鐵、碳等反應放熱，幫助熔化",
+      "en": "Oxygen reactions with iron and other elements release heat that helps melting"
+     },
+     "src": [
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taphole",
+   "view": "machine",
+   "name": {
+    "zh": "偏心底出鋼口",
+    "en": "Eccentric bottom taphole"
+   },
+   "what": {
+    "zh": "開在爐底偏向一側凸出部位的出鋼孔，平時用填料堵住。出鋼時打開，爐體微微傾斜，鋼液從底部流進下方的盛鋼桶。",
+    "en": "A hole in the floor of a bulge off to one side of the furnace, normally plugged with filler. To tap, it is opened and the furnace tilts slightly so steel drains from below into a ladle."
+   },
+   "why": {
+    "zh": "爐渣比鋼液輕，浮在上面。從底部出鋼能讓較少爐渣跟著流走，方便後續精煉，也減少熱量散失與煙塵。",
+    "en": "Slag is lighter than steel and floats on top. Tapping from the bottom carries over less slag, which eases later refining and also cuts heat loss and fumes."
+   },
+   "layer": "steelmaking",
+   "segments": [
+    "eaf-bar"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "採用情況",
+      "en": "Adoption"
+     },
+     "value": {
+      "zh": "多數新建的碳鋼電弧爐採用底出鋼",
+      "en": "Most new carbon steel arc furnaces use bottom tapping"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "出鋼溫度範例",
+      "en": "Tapping temperature examples"
+     },
+     "value": {
+      "zh": "幾座電爐約 1,600–1,673 °C",
+      "en": "Several furnaces: about 1,600–1,673 °C"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "比較：鐵的熔點",
+      "en": "For comparison: iron melting"
+     },
+     "value": {
+      "zh": "純鐵約 1,536 °C 熔化",
+      "en": "Pure iron melts at about 1,536 °C"
+     },
+     "src": [
+      "b14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tilt-platform",
+   "view": "machine",
+   "name": {
+    "zh": "傾動搖架與油壓缸",
+    "en": "Tilting cradle and hydraulic cylinders"
+   },
+   "what": {
+    "zh": "整座爐子坐在弧形的搖架上，由油壓缸推動前後傾斜。向一側傾時倒出爐渣，向另一側傾時讓鋼液流向出鋼口。",
+    "en": "The whole furnace sits on curved rockers that hydraulic cylinders tilt back and forth. Tipping one way pours off slag; tipping the other way sends steel toward the taphole."
+   },
+   "why": {
+    "zh": "一爐鋼可達上百噸，不能用手倒。搖架讓沉重的爐體平穩轉動，控制傾斜角度，就能分開處理爐渣和鋼液。",
+    "en": "A heat can weigh over a hundred metric tons and cannot be poured by hand. The rockers turn the heavy vessel smoothly, and controlling the angle keeps slag and steel apart."
+   },
+   "layer": "structure",
+   "segments": [
+    "mill-equipment"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "除渣動作",
+      "en": "Slag removal"
+     },
+     "value": {
+      "zh": "爐子向出渣門一側後傾，讓爐渣流出",
+      "en": "The furnace tilts back toward the slag door so slag runs off"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "爐容量範例",
+      "en": "Heat size examples"
+     },
+     "value": {
+      "zh": "幾座電爐每爐約 73–187 噸",
+      "en": "Several furnaces: about 73–187 metric tons per heat"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fume-elbow",
+   "view": "machine",
+   "name": {
+    "zh": "集塵彎管",
+    "en": "Fume extraction elbow"
+   },
+   "what": {
+    "zh": "接在爐蓋第四個孔上的彎形水冷管，把爐內的高溫煙氣抽走，送往冷卻與集塵設備。三個孔給電極，這一孔專門排煙。模型只畫到彎管，後面的冷卻與集塵設備省略。",
+    "en": "A bent water-cooled duct on a fourth hole in the roof that draws hot gas out of the furnace to cooling and dust collection. Three holes serve the electrodes; this one is for fumes. The model stops at the duct and leaves out the cooling and dust collection plant."
+   },
+   "why": {
+    "zh": "煙氣帶著大量粉塵和熱，不能直接排到廠房。收下的集塵灰含鋅等金屬，需要妥善處理，也能回收有價成分。",
+    "en": "The gas carries lots of dust and heat and must not spill into the shop. The collected dust holds zinc and other metals, so it needs careful handling and can be recycled."
+   },
+   "layer": "raw-material",
+   "segments": [
+    "byproduct"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "取煙位置",
+      "en": "Extraction point"
+     },
+     "value": {
+      "zh": "交流電爐多由爐蓋第四孔抽取煙氣",
+      "en": "Most AC furnaces extract gas through a fourth roof hole"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "粉塵量",
+      "en": "Dust generated"
+     },
+     "value": {
+      "zh": "歐盟彙整：每噸鋼液約 10–30 公斤",
+      "en": "EU survey: about 10–30 kg per metric ton of liquid steel"
+     },
+     "src": [
+      "b1"
+     ],
+     "like": {
+      "zh": "煉一爐 100 噸的鋼，約收到 1–3 噸灰",
+      "en": "a 100-ton heat leaves about 1–3 metric tons of dust"
+     }
+    },
+    {
+     "label": {
+      "zh": "集塵灰含鋅量",
+      "en": "Zinc in the dust"
+     },
+     "value": {
+      "zh": "約 18–35%",
+      "en": "About 18–35%"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scrap-yard",
+   "view": "campus",
+   "name": {
+    "zh": "廢鋼場與料籃",
+    "en": "Scrap yard and charging basket"
+   },
+   "what": {
+    "zh": "堆放回收廢鋼的場地，來源有拆下的建物鋼材、舊車與加工邊料。分類後裝進底部可打開的大料籃，由吊車送到爐口上方。",
+    "en": "A yard of recycled steel from demolished buildings, old cars and factory offcuts. It is sorted into large baskets with opening bottoms that a crane carries over the furnace."
+   },
+   "why": {
+    "zh": "廢鋼是電弧爐主要的鐵來源，裝得密、搭配得好，熔得比較順，加料次數也少。雜質多會影響鋼的成分。",
+    "en": "Scrap is the main iron source for an arc furnace. A dense, well-mixed load melts more smoothly and needs fewer charges, while impurities affect the steel’s chemistry."
+   },
+   "layer": "steelmaking",
+   "segments": [
+    "eaf-bar"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "廢鋼用量",
+      "en": "Scrap needed"
+     },
+     "value": {
+      "zh": "歐盟彙整：每噸鋼液約 1,039–1,232 公斤",
+      "en": "EU survey: about 1,039–1,232 kg per metric ton of liquid steel"
+     },
+     "src": [
+      "b1"
+     ],
+     "like": {
+      "zh": "煉 100 噸鋼液的廢鋼，約有 70–90 輛小客車重",
+      "en": "the scrap for 100 tons of liquid steel weighs about as much as 70–90 cars"
+     }
+    },
+    {
+     "label": {
+      "zh": "分籃加料",
+      "en": "Basket charging"
+     },
+     "value": {
+      "zh": "第一籃通常先裝約 50–60%，熔化後再加",
+      "en": "The first basket usually holds about 50–60%; the rest follows after melting"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blast-furnace",
+   "view": "campus",
+   "name": {
+    "zh": "高爐與轉爐對照",
+    "en": "Blast furnace and converter comparison"
+   },
+   "what": {
+    "zh": "另一條煉鋼路線：高爐用焦炭把鐵礦石還原成鐵水，再送進轉爐吹氧，加入部分廢鋼煉成鋼。園區裡放在電爐旁做比較。模型省略了焦爐和燒結場。",
+    "en": "The other steelmaking route: a blast furnace uses coke to turn iron ore into liquid iron, which goes to a converter where oxygen and some scrap make steel. Shown here for comparison. The model leaves out the coke ovens and sinter plant."
+   },
+   "why": {
+    "zh": "高爐能從礦石做出新的鐵，不受廢鋼數量限制；但用碳把氧從礦石中帶走會排出大量二氧化碳，這是與廢鋼電爐的主要差別。",
+    "en": "Blast furnaces make new iron from ore and do not depend on scrap supply, but using carbon to strip oxygen from ore releases much carbon dioxide, unlike a scrap-fed arc furnace."
+   },
+   "layer": "steelmaking",
+   "segments": [
+    "integrated-mill"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "轉爐鋼占比",
+      "en": "Converter share"
+     },
+     "value": {
+      "zh": "2025 年全球粗鋼約 69.4% 來自轉爐",
+      "en": "About 69.4% of world crude steel came from oxygen converters in 2025"
+     },
+     "src": [
+      "a71"
+     ]
+    },
+    {
+     "label": {
+      "zh": "煉 1 噸鐵水的焦炭",
+      "en": "Coke per metric ton of hot metal"
+     },
+     "value": {
+      "zh": "歐盟高爐彙整（2004 年資料）：平均約 359 公斤，另噴煤粉約 162 公斤",
+      "en": "EU furnaces (2004 data): about 359 kg on average, plus about 162 kg of injected coal"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "每噸粗鋼排碳比較",
+      "en": "CO₂ per ton of crude steel"
+     },
+     "value": {
+      "zh": "全球平均（2024 年活動資料）：高爐轉爐 2.34 噸、廢鋼電爐 0.69 噸二氧化碳",
+      "en": "World averages (2024 activity data): 2.34 t of CO₂ for blast furnace–converter, 0.69 t for scrap arc furnace"
+     },
+     "src": [
+      "a71"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eaf-bay",
+   "view": "campus",
+   "name": {
+    "zh": "電弧爐廠房",
+    "en": "Electric arc furnace bay"
+   },
+   "what": {
+    "zh": "安置電弧爐、吊車、供電與集塵設備的高大廠房。一爐鋼依加料、熔化、精煉、出鋼的順序進行，一批接一批。",
+    "en": "A tall building housing the furnace, cranes, power supply and dust collection. Each heat goes through charging, melting, refining and tapping, one batch after another."
+   },
+   "why": {
+    "zh": "電爐是分批生產，可配合需求安排開爐。廠房要處理高熱、噪音與逸散的煙塵，常用屋頂大罩或密閉廠房收集。",
+    "en": "An arc furnace works in batches, so production can follow demand. The building must cope with heat, noise and escaping fumes, often with a canopy hood or an enclosed roof."
+   },
+   "layer": "steelmaking",
+   "segments": [
+    "eaf-bar"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "電爐鋼占比",
+      "en": "Electric furnace share"
+     },
+     "value": {
+      "zh": "2025 年全球約 30.3%，臺灣約 39.7%",
+      "en": "About 30.3% worldwide and 39.7% in Taiwan in 2025"
+     },
+     "src": [
+      "a71"
+     ]
+    },
+    {
+     "label": {
+      "zh": "通電時間範例",
+      "en": "Power-on time examples"
+     },
+     "value": {
+      "zh": "幾座設有廢鋼預熱的電爐：每爐約 30–50 分鐘",
+      "en": "Several furnaces with scrap preheating: about 30–50 minutes per heat"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "噪音",
+      "en": "Noise"
+     },
+     "value": {
+      "zh": "歐盟彙整：約 90–133 dB(A)",
+      "en": "EU survey: about 90–133 dB(A)"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ladle-furnace",
+   "view": "campus",
+   "name": {
+    "zh": "盛鋼桶精煉",
+    "en": "Ladle furnace refining"
+   },
+   "what": {
+    "zh": "出鋼後，裝鋼液的盛鋼桶送到精煉站。這裡用石墨電極補熱，加入合金與脫氧劑，並從桶內吹惰性氣體攪拌均勻。",
+    "en": "After tapping, the ladle of steel moves to a refining station. Graphite electrodes reheat it, alloys and deoxidizers are added, and inert gas stirs it until uniform."
+   },
+   "why": {
+    "zh": "把微調工作移到桶裡做，電爐可以早點開始下一爐；鋼液的成分和溫度也能調得更準，配合後面的連續鑄造。",
+    "en": "Moving fine-tuning to the ladle lets the furnace start the next heat sooner, and composition and temperature can be set more precisely for the caster."
+   },
+   "layer": "steelmaking",
+   "segments": [
+    "eaf-bar",
+    "integrated-mill"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "加熱方式",
+      "en": "Heating"
+     },
+     "value": {
+      "zh": "用石墨電極電弧調整鋼液溫度",
+      "en": "Graphite electrode arcs adjust the steel temperature"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "攪拌方式",
+      "en": "Stirring"
+     },
+     "value": {
+      "zh": "吹入氬氣或氮氣，使成分均勻",
+      "en": "Argon or nitrogen is injected to even out the steel"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "continuous-caster",
+   "view": "campus",
+   "name": {
+    "zh": "連續鑄造機",
+    "en": "Continuous caster"
+   },
+   "what": {
+    "zh": "鋼液從盛鋼桶流進中間分配槽，再注入水冷鑄模。外層先凝固成殼，鋼條一邊往下拉、一邊噴水冷卻，最後切成一段段鋼胚。模型只畫一條鑄流，實際常有好幾條並排。",
+    "en": "Steel flows from the ladle into a tundish and then a water-cooled mold. A shell freezes first, and the strand is pulled down under water sprays until solid and cut into lengths. The model shows a single strand; real casters often run several side by side."
+   },
+   "why": {
+    "zh": "不必一塊塊澆進鋼錠模再回爐加熱開胚，省時省料，是現在主要的鑄造方式。鋼胚形狀決定後面軋成什麼產品。",
+    "en": "It skips pouring separate ingots and reheating them to shape, saving time and metal, and is now the main way to cast. The shape cast decides what can be rolled next."
+   },
+   "layer": "steelmaking",
+   "segments": [
+    "integrated-mill",
+    "eaf-bar"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "全球連鑄比",
+      "en": "World share"
+     },
+     "value": {
+      "zh": "2025 年全球粗鋼約 97.4% 經連續鑄造",
+      "en": "About 97.4% of world crude steel was continuously cast in 2025"
+     },
+     "src": [
+      "a71"
+     ]
+    },
+    {
+     "label": {
+      "zh": "臺灣連鑄比",
+      "en": "Taiwan share"
+     },
+     "value": {
+      "zh": "2025 年約 100%",
+      "en": "About 100% in 2025"
+     },
+     "src": [
+      "a71"
+     ]
+    },
+    {
+     "label": {
+      "zh": "鋼胚種類",
+      "en": "Semi-finished shapes"
+     },
+     "value": {
+      "zh": "大鋼胚、小鋼胚與扁鋼胚",
+      "en": "Blooms, billets and slabs"
+     },
+     "src": [
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hot-rolling",
+   "view": "campus",
+   "name": {
+    "zh": "熱軋線",
+    "en": "Hot rolling line"
+   },
+   "what": {
+    "zh": "鋼胚先在加熱爐裡重新燒熱，再經粗軋機與精軋機一道道壓薄拉長，噴水冷卻後捲成鋼捲。條鋼產線則軋成鋼筋或線材。模型畫 1 座粗軋機和 5 座精軋機，實際座數依產線而定。",
+    "en": "Semi-finished steel is reheated in a furnace, squeezed thinner and longer through roughing and finishing stands, water-cooled and coiled. Long-product mills make rebar or wire rod. The model shows one roughing and five finishing stands; real lines vary."
+   },
+   "why": {
+    "zh": "鋼在高溫下較軟，容易大幅改變形狀。軋延不只改尺寸，也影響鋼的組織與強度，所以溫度和冷卻速度要控制。",
+    "en": "Hot steel is softer and easier to reshape. Rolling changes more than size: it also affects structure and strength, so temperature and cooling rate are controlled."
+   },
+   "layer": "flat",
+   "segments": [
+    "rolling"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "熱軋粗鋼捲厚度",
+      "en": "Hot coil thickness"
+     },
+     "value": {
+      "zh": "中鋼產品約 2.00–25.0 mm",
+      "en": "China Steel supplies about 2.00–25.0 mm"
+     },
+     "src": [
+      "b8"
+     ]
+    },
+    {
+     "label": {
+      "zh": "產線長度範例",
+      "en": "Line length example"
+     },
+     "value": {
+      "zh": "中鴻熱軋線全長 320 公尺",
+      "en": "Chung Hung’s hot line is 320 m long"
+     },
+     "src": [
+      "b10"
+     ],
+     "like": {
+      "zh": "約三座足球場排成一直線",
+      "en": "about three soccer fields end to end"
+     }
+    },
+    {
+     "label": {
+      "zh": "加熱爐範例",
+      "en": "Reheating furnace example"
+     },
+     "value": {
+      "zh": "中鋼一號熱軋：4 座，每座每小時 250 噸",
+      "en": "China Steel No. 1 hot strip mill: four, each 250 tons per hour"
+     },
+     "src": [
+      "b9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cold-coating",
+   "view": "campus",
+   "name": {
+    "zh": "冷軋與鍍面",
+    "en": "Cold rolling and coating"
+   },
+   "what": {
+    "zh": "熱軋鋼捲先用酸洗去掉表面氧化層，在常溫下軋得更薄更平，再退火恢復加工性。需要防鏽的鋼帶會通過熔融鋅槽鍍上一層鋅。",
+    "en": "Hot coil is pickled to remove oxide, rolled thinner and flatter at room temperature, then annealed to restore formability. Strip that needs rust protection runs through a molten zinc bath."
+   },
+   "why": {
+    "zh": "冷軋讓厚度更準、表面更好，適合家電與車殼。鍍鋅層隔開水氣，刮傷處鋅還會先被腐蝕，幫底下的鋼擋住鏽蝕。",
+    "en": "Cold rolling gives accurate thickness and a fine surface for appliances and car bodies. Zinc keeps out moisture, and at a scratch it corrodes first, protecting the steel."
+   },
+   "layer": "flat",
+   "segments": [
+    "coated-sheet",
+    "rolling"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "鋅浴溫度",
+      "en": "Zinc bath temperature"
+     },
+     "value": {
+      "zh": "連續鍍鋅多約 463–465 °C",
+      "en": "Continuous galvanizing typically runs at about 463–465 °C"
+     },
+     "src": [
+      "b11"
+     ],
+     "like": {
+      "zh": "約是家用烤箱最高溫的兩倍",
+      "en": "about twice the top setting of a home oven"
+     }
+    },
+    {
+     "label": {
+      "zh": "冷軋厚度範例",
+      "en": "Cold-rolled thickness"
+     },
+     "value": {
+      "zh": "中鋼冷軋約 0.20–3.20 mm",
+      "en": "China Steel cold-rolled products: about 0.20–3.20 mm"
+     },
+     "src": [
+      "b8"
+     ]
+    },
+    {
+     "label": {
+      "zh": "切口保護",
+      "en": "Protection at cuts"
+     },
+     "value": {
+      "zh": "鋼面外露時，鄰近的鋅先腐蝕來保護鋼",
+      "en": "Where steel is exposed, nearby zinc corrodes first to protect it"
+     },
+     "src": [
+      "b12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finishing-dock",
+   "view": "campus",
+   "name": {
+    "zh": "裁剪與成品碼頭",
+    "en": "Cutting and shipping dock"
+   },
+   "what": {
+    "zh": "鋼捲在裁剪線上整平、剪成鋼板或分切成窄條，綁紮標記後，由卡車或船運到客戶端。碼頭旁排著待裝船的鋼捲與型鋼。",
+    "en": "Coils are leveled, sheared into plates or slit into narrow strips, strapped and labeled, then shipped by truck or sea. Coils and sections wait on the dock for loading."
+   },
+   "why": {
+    "zh": "使用者要的是特定厚度、寬度和長度，裁剪中心把大捲鋼材改成合用尺寸。鋼很重，靠港口能降低遠距運輸成本。",
+    "en": "Users need particular thicknesses, widths and lengths, so service centers cut big coils to fit. Steel is heavy, and ports make long-distance shipping cheaper."
+   },
+   "layer": "processing",
+   "segments": [
+    "service-center"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "剪切整平",
+      "en": "Shearing and leveling"
+     },
+     "value": {
+      "zh": "熱軋鋼板可由熱軋粗鋼捲經剪切線整平剪成",
+      "en": "Hot-rolled plate can be leveled and sheared from hot coil on a shear line"
+     },
+     "src": [
+      "b9"
+     ]
+    },
+    {
+     "label": {
+      "zh": "臺灣鋼品出口",
+      "en": "Taiwan steel exports"
+     },
+     "value": {
+      "zh": "2025 年約 850 萬噸（含半成品與成品）",
+      "en": "About 8.5 million metric tons in 2025, semi-finished and finished products"
+     },
+     "src": [
+      "a71"
+     ],
+     "like": {
+      "zh": "平均每位臺灣人約 360 公斤",
+      "en": "roughly 360 kg for every person in Taiwan"
+     }
+    }
+   ]
+  }
+ ],
+ "tour": [
+  {
+   "part": "scrap-yard",
+   "text": {
+    "zh": "從一堆舊鋼開始。廢鋼場把拆樓的鋼材、舊車和邊料分類，裝進底部能打開的料籃，準備送去重新熔化。",
+    "en": "Start with old steel. The yard sorts demolition steel, old cars and offcuts into baskets with opening bottoms, ready to be melted again."
+   }
+  },
+  {
+   "part": "roof",
+   "text": {
+    "zh": "電極升起、爐蓋旋到一旁，料籃從爐子正上方把廢鋼倒進去。蓋回爐蓋，才能留住熱、收住煙。",
+    "en": "The electrodes rise, the roof swings aside and the basket drops scrap straight in. The roof then closes to hold the heat and fumes."
+   }
+  },
+  {
+   "part": "electrodes",
+   "text": {
+    "zh": "三根石墨電極降下來通電，棒端和廢鋼之間迸出電弧。這道極熱的電火花，就是熔化鋼的主要熱源。",
+    "en": "Three graphite electrodes come down and arcs leap to the scrap. These fierce electric sparks are the main heat source that melts the steel."
+   }
+  },
+  {
+   "part": "oxygen-lance",
+   "text": {
+    "zh": "熔化途中吹氧、噴碳粉，爐渣冒泡蓋住電弧。熱較不會打到爐壁，氧的反應還另外放出熱。",
+    "en": "During melting, oxygen and carbon are blown in and the slag foams over the arc. Less heat hits the walls, and the oxygen reactions add more."
+   }
+  },
+  {
+   "part": "taphole",
+   "text": {
+    "zh": "鋼液達到溫度後，打開爐底偏一側的出鋼口，爐子傾斜，鋼液流進下方的盛鋼桶，多數爐渣留在爐裡。",
+    "en": "Once hot enough, the off-center bottom taphole opens, the furnace tilts and steel drains into a ladle below, leaving most slag behind."
+   }
+  },
+  {
+   "part": "ladle-furnace",
+   "text": {
+    "zh": "盛鋼桶到精煉站做最後調整：加合金、用電弧補熱、吹氣攪拌，讓成分和溫度符合訂單。",
+    "en": "At the refining station the ladle gets final adjustments: alloys, arc reheating and gas stirring until composition and temperature match the order."
+   }
+  },
+  {
+   "part": "continuous-caster",
+   "text": {
+    "zh": "鋼液流進水冷鑄模，外殼先凝固，一邊往下拉、一邊噴水，變成固體長條後切成鋼胚。",
+    "en": "Steel enters a water-cooled mold, freezes a shell, and is pulled down under sprays into a solid strand that is cut into pieces."
+   }
+  },
+  {
+   "part": "hot-rolling",
+   "text": {
+    "zh": "鋼胚重新燒紅，被滾輪一道道壓薄拉長，變成鋼捲、鋼筋或線材，之後才能加工成生活用品。",
+    "en": "Reheated red-hot, the steel is squeezed by roll after roll into coil, rebar or wire rod, ready to become everyday things."
+   }
+  },
+  {
+   "part": "blast-furnace",
+   "text": {
+    "zh": "最後看另一條路：高爐用焦炭把鐵礦石煉成鐵水，再到轉爐吹氧成鋼。原料不同，排碳量也差很多。",
+    "en": "Finally, the other route: a blast furnace uses coke to make liquid iron from ore, then a converter blows oxygen to make steel. Different feed, very different emissions."
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "zh": "電弧爐裡讓廢鋼熔化的高熱，主要從哪裡來？",
+    "en": "Where does most of the melting heat in an arc furnace come from?"
+   },
+   "options": [
+    {
+     "zh": "爐底堆著焦炭燃燒",
+     "en": "Coke burning on the floor"
+    },
+    {
+     "zh": "爐壁裡的電熱絲發燙",
+     "en": "Heating wires in the walls"
+    },
+    {
+     "zh": "電極和鋼料間的電弧",
+     "en": "Arcs from electrodes to metal"
+    },
+    {
+     "zh": "爐外的蒸汽管送熱入",
+     "en": "Steam piped in from outside"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "通電後，電極與金屬料之間產生電弧放出高熱。最容易誤選焦炭燃燒：那是高爐的做法，電弧爐主要靠電。",
+    "en": "Power makes arcs jump from the electrodes to the metal. The tempting pick is burning coke, but that is the blast furnace; an arc furnace runs mainly on electricity."
+   }
+  },
+  {
+   "q": {
+    "zh": "加廢鋼前，為什麼要先升起電極、旋開爐蓋？",
+    "en": "Why raise the electrodes and swing the roof away before adding scrap?"
+   },
+   "options": [
+    {
+     "zh": "讓料籃能從上方倒料",
+     "en": "So a basket can drop scrap in"
+    },
+    {
+     "zh": "讓爐裡的鋼液快冷卻",
+     "en": "So the molten steel cools fast"
+    },
+    {
+     "zh": "讓電極吸收空氣的氧",
+     "en": "So the rods absorb oxygen"
+    },
+    {
+     "zh": "讓變壓器趁機散熱量",
+     "en": "So the transformer can cool"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "爐蓋旋開後，料籃才能從正上方把大量廢鋼倒入。最容易誤選讓鋼液冷卻：開蓋確實散熱，但那是要避免的損失。",
+    "en": "With the roof away, a basket can drop a big load from above. The tempting pick is cooling: heat does escape, but that is a loss to limit, not the goal."
+   }
+  },
+  {
+   "q": {
+    "zh": "吹氧噴碳讓爐渣起泡，主要好處是什麼？",
+    "en": "What is the main benefit of foaming the slag with oxygen and carbon?"
+   },
+   "options": [
+    {
+     "zh": "讓鋼液降到熔點以下",
+     "en": "Cools steel below melting"
+    },
+    {
+     "zh": "把廢鋼中的鐵變成氣",
+     "en": "Turns the iron into gas"
+    },
+    {
+     "zh": "讓爐蓋不必再度打開",
+     "en": "Keeps the roof shut for good"
+    },
+    {
+     "zh": "包住電弧，保護爐壁",
+     "en": "Covers the arc, spares walls"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "泡沫渣蓋住電弧，熱較少輻射到爐壁，更多進到鋼液。最容易誤選讓鋼液降溫：泡沫渣像保溫被，作用相反。",
+    "en": "Foam covers the arc, so less heat reaches the walls and more goes into the steel. The tempting pick is cooling, but the foam works like a blanket, the opposite."
+   }
+  },
+  {
+   "q": {
+    "zh": "爐壁上半部改用通水的鋼板，主要原因是什麼？",
+    "en": "Why use water-filled panels on the upper furnace wall?"
+   },
+   "options": [
+    {
+     "zh": "加水讓鋼液冷得更快",
+     "en": "To quench the steel faster"
+    },
+    {
+     "zh": "耐高熱並省下耐火磚",
+     "en": "To take heat and save brick"
+    },
+    {
+     "zh": "先把廢鋼上的油洗掉",
+     "en": "To wash oil off the scrap"
+    },
+    {
+     "zh": "靠水把電流送進爐裡",
+     "en": "To carry current in by water"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "水帶走熱，爐壁撐得住強電弧，也少用耐火材料。最容易誤選讓鋼液冷卻：水在板子裡循環，沒有倒進爐中。",
+    "en": "The water removes heat so the wall survives the arc and less refractory is used. The tempting pick is cooling the steel, but the water stays inside the panels."
+   }
+  },
+  {
+   "q": {
+    "zh": "出鋼口開在爐底偏一側，有什麼好處？",
+    "en": "What is gained by putting the taphole in the off-center floor?"
+   },
+   "options": [
+    {
+     "zh": "流出的爐渣比較少",
+     "en": "Less slag flows out with it"
+    },
+    {
+     "zh": "爐體從此不必傾動",
+     "en": "The furnace never has to tilt"
+    },
+    {
+     "zh": "電弧能從爐底往上打",
+     "en": "Arcs can strike from below"
+    },
+    {
+     "zh": "廢鋼可由底部慢慢加",
+     "en": "Scrap can be fed from below"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "爐渣浮在鋼液上面，從底部出鋼能少帶走爐渣。最容易誤選不必傾動：出鋼時爐子仍要微微傾斜。",
+    "en": "Slag floats, so draining from below carries over less of it. The tempting pick is no tilting, but the furnace still tilts slightly to tap."
+   }
+  },
+  {
+   "q": {
+    "zh": "電爐收下的集塵灰，為什麼值得回收處理？",
+    "en": "Why is the dust caught from an arc furnace worth recycling?"
+   },
+   "options": [
+    {
+     "zh": "灰可當爐底的耐火磚",
+     "en": "It works as floor brick"
+    },
+    {
+     "zh": "灰冷卻後會變回鋼液",
+     "en": "It turns back into steel"
+    },
+    {
+     "zh": "裡面含有可回收的鋅",
+     "en": "It holds recoverable zinc"
+    },
+    {
+     "zh": "灰能直接代替石墨電極",
+     "en": "It can replace the electrodes"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "集塵灰含鋅等金屬，可以回收，也不能隨意丟棄。最容易誤選變回鋼液：灰裡多是氧化物，不會自己變回鋼。",
+    "en": "The dust holds zinc and other metals that can be recovered and must not be dumped. The tempting pick is turning back to steel, but it is mostly oxides."
+   }
+  },
+  {
+   "q": {
+    "zh": "爐用變壓器把電網高壓降低，是為了得到什麼？",
+    "en": "What does the furnace transformer gain by lowering grid voltage?"
+   },
+   "options": [
+    {
+     "zh": "把交流電改成直流電",
+     "en": "Direct current from AC"
+    },
+    {
+     "zh": "很大的電流供給電弧",
+     "en": "Very high current for arcs"
+    },
+    {
+     "zh": "更高的頻率震動鋼液",
+     "en": "Higher frequency to shake steel"
+    },
+    {
+     "zh": "讓爐壁不再需要冷卻",
+     "en": "Walls that need no cooling"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "降壓的同時電流放大，適合在爐內產生強電弧。最容易誤選改成直流：變壓器只改變電壓與電流大小，仍是交流。",
+    "en": "Lowering voltage raises the current, which suits a strong arc. The tempting pick is DC, but a transformer only changes voltage and current; it stays AC."
+   }
+  },
+  {
+   "q": {
+    "zh": "高爐路線的排碳比廢鋼電爐高，主要原因是什麼？",
+    "en": "Why does the blast furnace route emit more than a scrap-fed arc furnace?"
+   },
+   "options": [
+    {
+     "zh": "高爐的爐體比電爐高大",
+     "en": "The furnace is much taller"
+    },
+    {
+     "zh": "轉爐每次煉的量比較少",
+     "en": "Converters make small batches"
+    },
+    {
+     "zh": "高爐煉鐵用的水比較多",
+     "en": "Ironmaking uses more water"
+    },
+    {
+     "zh": "要用碳把鐵礦石變成鐵",
+     "en": "Carbon must free iron from ore"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "鐵礦石裡的鐵和氧結合，用焦炭帶走氧就生成大量二氧化碳。最容易誤選爐體大：大小不決定排碳，原料和反應才是關鍵。",
+    "en": "Ore holds iron bound to oxygen, and coke removes it as much carbon dioxide. The tempting pick is size, but the feed and reaction matter, not the height."
+   }
+  },
+  {
+   "q": {
+    "zh": "連續鑄造時，鋼液怎麼變成固體鋼胚？",
+    "en": "How does liquid steel become solid in a continuous caster?"
+   },
+   "options": [
+    {
+     "zh": "在模子裡一次整塊凍住",
+     "en": "All at once in one mold"
+    },
+    {
+     "zh": "靠滾輪把液體壓成固體",
+     "en": "Rollers squeeze it solid"
+    },
+    {
+     "zh": "外殼先凝固再往內變硬",
+     "en": "Shell first, then inward"
+    },
+    {
+     "zh": "加入石灰讓鋼液變硬塊",
+     "en": "Lime makes it set hard"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "水冷鑄模先讓外層結殼，拉出後噴水，內部才陸續凝固。最容易誤選整塊凍住：鋼條很長，中心離開鑄模時仍是液體。",
+    "en": "The cooled mold forms a skin, and sprays finish the inside later. The tempting pick is freezing all at once, but the core is still liquid on leaving the mold."
+   }
+  },
+  {
+   "q": {
+    "zh": "出鋼後，為什麼還要送到盛鋼桶精煉站？",
+    "en": "Why send the steel to a ladle station after tapping?"
+   },
+   "options": [
+    {
+     "zh": "微調成分和鋼液溫度",
+     "en": "To fine-tune mix and heat"
+    },
+    {
+     "zh": "把鋼胚軋成鋼板鋼捲",
+     "en": "To roll slabs into coil"
+    },
+    {
+     "zh": "把鋅鍍到鋼液的表面",
+     "en": "To coat the liquid with zinc"
+    },
+    {
+     "zh": "讓料籃能裝更多廢鋼",
+     "en": "To fill the baskets fuller"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "精煉站加合金、補熱、攪拌，配合鑄造要求。最容易誤選軋成鋼板：此時鋼還是液體，要先鑄造才能軋延。",
+    "en": "The station adds alloys, heat and stirring to meet casting needs. The tempting pick is rolling, but the steel is still liquid and must be cast first."
+   }
+  }
+ ],
+ "glossary": [
+  {
+   "term": {
+    "zh": "電弧爐",
+    "en": "EAF (electric arc furnace)"
+   },
+   "def": {
+    "zh": "用電弧的高熱熔化廢鋼等金屬料的煉鋼爐。",
+    "en": "A steelmaking furnace that melts scrap and other metal with the heat of electric arcs."
+   },
+   "alias": [
+    "electric arc furnace",
+    "電爐"
+   ]
+  },
+  {
+   "term": {
+    "zh": "高爐",
+    "en": "BF (blast furnace)"
+   },
+   "def": {
+    "zh": "用焦炭把鐵礦石還原成鐵水的高大爐子。",
+    "en": "A tall furnace where coke reduces iron ore to liquid iron."
+   },
+   "alias": [
+    "blast furnace"
+   ]
+  },
+  {
+   "term": {
+    "zh": "轉爐",
+    "en": "BOF (basic oxygen furnace)"
+   },
+   "def": {
+    "zh": "把氧氣吹進鐵水，去掉多餘的碳而煉成鋼的爐子。",
+    "en": "A vessel that blows oxygen into liquid iron to remove excess carbon and make steel."
+   },
+   "alias": [
+    "converter"
+   ]
+  },
+  {
+   "term": {
+    "zh": "廢鋼",
+    "en": "Scrap"
+   },
+   "def": {
+    "zh": "回收來、可重新熔煉的舊鋼鐵與加工邊料。",
+    "en": "Old steel and factory offcuts collected to be melted again."
+   },
+   "alias": [
+    "scrap"
+   ]
+  },
+  {
+   "term": {
+    "zh": "電弧",
+    "en": "Electric arc"
+   },
+   "def": {
+    "zh": "電流穿過氣體形成的強烈放電，溫度極高。",
+    "en": "An intense, very hot discharge as current crosses a gas."
+   },
+   "alias": [
+    "arc",
+    "arcs"
+   ]
+  },
+  {
+   "term": {
+    "zh": "石墨電極",
+    "en": "Graphite electrode"
+   },
+   "def": {
+    "zh": "由石墨做成的粗棒，把大電流送進爐內。",
+    "en": "A thick graphite rod that carries heavy current into the furnace."
+   },
+   "alias": [
+    "graphite electrodes"
+   ]
+  },
+  {
+   "term": {
+    "zh": "耐火材料",
+    "en": "Refractory"
+   },
+   "def": {
+    "zh": "能承受高溫、用來砌爐子與鋼桶內層的磚或材料。",
+    "en": "Brick or other material that withstands high heat and lines furnaces and ladles."
+   },
+   "alias": [
+    "耐火內襯",
+    "耐火磚"
+   ]
+  },
+  {
+   "term": {
+    "zh": "爐渣",
+    "en": "Slag"
+   },
+   "def": {
+    "zh": "浮在鋼液上的一層熔融氧化物，收集雜質。",
+    "en": "A layer of molten oxides floating on the steel that collects impurities."
+   },
+   "alias": [
+    "slag"
+   ]
+  },
+  {
+   "term": {
+    "zh": "泡沫渣",
+    "en": "Foamy slag"
+   },
+   "def": {
+    "zh": "因氣泡而膨脹的爐渣，能蓋住電弧、減少熱散失。",
+    "en": "Slag swollen with gas bubbles that covers the arc and cuts heat loss."
+   },
+   "alias": [
+    "foaming slag"
+   ]
+  },
+  {
+   "term": {
+    "zh": "出鋼",
+    "en": "Tapping"
+   },
+   "def": {
+    "zh": "把煉好的鋼液從爐子放到盛鋼桶。",
+    "en": "Releasing finished steel from the furnace into a ladle."
+   },
+   "alias": [
+    "出鋼口",
+    "taphole"
+   ]
+  },
+  {
+   "term": {
+    "zh": "偏心底出鋼",
+    "en": "EBT (eccentric bottom tapping)"
+   },
+   "def": {
+    "zh": "出鋼口開在爐底偏離中心處，少帶爐渣。",
+    "en": "Tapping through an off-center hole in the floor to carry over less slag."
+   },
+   "alias": [
+    "偏心底",
+    "bottom tapping"
+   ]
+  },
+  {
+   "term": {
+    "zh": "盛鋼桶",
+    "en": "Ladle"
+   },
+   "def": {
+    "zh": "內襯耐火材料、用來運送和處理鋼液的大桶。",
+    "en": "A large refractory-lined bucket for carrying and treating liquid steel."
+   },
+   "alias": [
+    "ladle"
+   ]
+  },
+  {
+   "term": {
+    "zh": "精煉",
+    "en": "Secondary metallurgy"
+   },
+   "def": {
+    "zh": "出鋼後在鋼桶中調整成分、溫度與雜質的工序。",
+    "en": "Adjusting composition, temperature and impurities in the ladle after tapping."
+   },
+   "alias": [
+    "二次精煉",
+    "refining"
+   ]
+  },
+  {
+   "term": {
+    "zh": "連續鑄造",
+    "en": "Continuous casting"
+   },
+   "def": {
+    "zh": "讓鋼液邊凝固邊拉出，連續做成鋼胚。",
+    "en": "Pulling steel from a mold as it freezes to make semi-finished shapes without stopping."
+   },
+   "alias": [
+    "連鑄",
+    "caster"
+   ]
+  },
+  {
+   "term": {
+    "zh": "鋼胚",
+    "en": "Semi-finished steel"
+   },
+   "def": {
+    "zh": "鑄好但還沒軋成成品的鋼塊或鋼條。",
+    "en": "Cast slabs or bars not yet rolled into products."
+   },
+   "alias": [
+    "扁鋼胚",
+    "小鋼胚",
+    "大鋼胚",
+    "slabs",
+    "billets"
+   ]
+  },
+  {
+   "term": {
+    "zh": "熱軋",
+    "en": "Hot rolling"
+   },
+   "def": {
+    "zh": "把鋼加熱後用滾輪壓薄拉長。",
+    "en": "Heating steel and squeezing it thinner and longer between rolls."
+   },
+   "alias": [
+    "hot-rolled"
+   ]
+  },
+  {
+   "term": {
+    "zh": "冷軋",
+    "en": "Cold rolling"
+   },
+   "def": {
+    "zh": "在常溫下再把鋼板軋薄，讓尺寸和表面更精細。",
+    "en": "Rolling sheet at room temperature for finer thickness and surface."
+   },
+   "alias": [
+    "cold-rolled"
+   ]
+  },
+  {
+   "term": {
+    "zh": "熱浸鍍鋅",
+    "en": "Hot-dip galvanizing"
+   },
+   "def": {
+    "zh": "把鋼浸過熔融的鋅，表面形成防鏽層。",
+    "en": "Passing steel through molten zinc to form a rust-resistant coat."
+   },
+   "alias": [
+    "鍍鋅",
+    "galvanizing"
+   ]
+  },
+  {
+   "term": {
+    "zh": "爐用變壓器",
+    "en": "Furnace transformer"
+   },
+   "def": {
+    "zh": "專供電弧爐、把高壓電變成低壓大電流的變壓器。",
+    "en": "A transformer that turns high voltage into low voltage and high current for an arc furnace."
+   },
+   "alias": [
+    "furnace transformer"
+   ]
+  },
+  {
+   "term": {
+    "zh": "集塵灰",
+    "en": "Furnace dust"
+   },
+   "def": {
+    "zh": "從爐子煙氣中過濾收下的細粉。",
+    "en": "Fine powder filtered out of furnace gas."
+   },
+   "alias": [
+    "EAF dust"
+   ]
+  },
+  {
+   "term": {
+    "zh": "焦炭",
+    "en": "Coke"
+   },
+   "def": {
+    "zh": "煤隔絕空氣加熱後得到的固體，高爐用它當燃料與還原劑。",
+    "en": "A solid made by heating coal without air; the fuel and reducing agent of blast furnaces."
+   }
+  },
+  {
+   "term": {
+    "zh": "一貫作業",
+    "en": "Integrated steelmaking"
+   },
+   "def": {
+    "zh": "從鐵礦石煉鐵、煉鋼到軋延都在同一廠區完成。",
+    "en": "Ironmaking, steelmaking and rolling from ore, all on one site."
+   },
+   "alias": [
+    "integrated mill"
+   ]
+  },
+  {
+   "term": {
+    "zh": "潛熱",
+    "en": "Latent heat"
+   },
+   "def": {
+    "zh": "物質熔化等狀態改變時吸收、但溫度不升高的熱。",
+    "en": "Heat absorbed in a change of state, such as melting, without a temperature rise."
+   },
+   "alias": [
+    "latent heat of fusion"
+   ]
+  },
+  {
+   "term": {
+    "zh": "排碳係數",
+    "en": "Emission factor"
+   },
+   "def": {
+    "zh": "每用一單位能源或電所對應的溫室氣體排放量。",
+    "en": "Greenhouse gas emitted per unit of energy or electricity used."
+   },
+   "alias": [
+    "carbon factor"
+   ]
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "台灣粗鋼：高爐轉爐約六成、電爐約四成",
+    "en": "Taiwan crude steel: about 60% converter, 40% electric"
+   },
+   "text": {
+    "zh": "世界鋼鐵協會統計，台灣2025年粗鋼產量1,720萬噸，轉爐占60.3%、電爐占39.7%；同年全球電爐占比為30.3%。",
+    "en": "According to worldsteel, Taiwan made 17.2 million metric tons of crude steel in 2025: 60.3% by converter and 39.7% by electric furnace. The global electric share was 30.3%."
+   },
+   "src": [
+    "a71"
+   ]
+  },
+  {
+   "title": {
+    "zh": "電爐的排碳，也看電從哪裡來",
+    "en": "Electric furnace emissions also depend on the power"
+   },
+   "text": {
+    "zh": "電爐少了高爐煉鐵的步驟，但很耗電。經濟部公告114年度（2025年）公用售電業電力排碳係數為每度0.467公斤二氧化碳當量，產業電力排碳係數為0.466公斤。",
+    "en": "Electric furnaces skip blast furnace ironmaking but use much power. For 2025, Taiwan’s utility grid factor was 0.467 kg CO2e per kWh, and the industrial power factor 0.466."
+   },
+   "src": [
+    "a72"
+   ]
+  },
+  {
+   "title": {
+    "zh": "歐盟碳邊境機制已進入正式階段",
+    "en": "The EU carbon border mechanism is now in force"
+   },
+   "text": {
+    "zh": "歐盟碳邊境調整機制（CBAM）自2026年1月1日起實施正式制度，鋼鐵是適用產業之一：進口商須依貨品製造過程的內含碳排購買並繳交憑證。",
+    "en": "The EU Carbon Border Adjustment Mechanism entered its definitive regime on 1 January 2026. Iron and steel are covered, and importers must surrender certificates for embedded emissions."
+   },
+   "src": [
+    "a73"
+   ]
+  },
+  {
+   "title": {
+    "zh": "爐石與集塵灰有下一站",
+    "en": "Slag and dust move on to a second use"
+   },
+   "text": {
+    "zh": "高爐爐石經水淬、研磨後成為爐石粉，可與水泥混合使用；煉鋼集塵灰含鋅，鋼聯用旋轉窯回收粗氧化鋅，官網標示年產5至6萬噸。",
+    "en": "Water-quenched and ground blast furnace slag can be blended with cement. Steelmaking dust holds zinc; Taiwan Steel Union states it recovers 50,000 to 60,000 metric tons of crude zinc oxide a year."
+   },
+   "src": [
+    "a6",
+    "a7"
+   ]
+  },
+  {
+   "title": {
+    "zh": "建築用鋼看的不只強度",
+    "en": "Building steel is about more than strength"
+   },
+   "text": {
+    "zh": "耐震結構希望鋼材受力後能伸長變形、好銲接。東和鋼鐵供應CNS SN400YB耐震H型鋼；中龍表示已開發SM570M高強度耐震鋼材並用於高樓案。",
+    "en": "Seismic frames need steel that can deform and weld well. Tung Ho supplies CNS SN400YB H-beams, and Dragon Steel says its SM570M high-strength seismic steel is used in high-rise projects."
+   },
+   "src": [
+    "a14",
+    "a11"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "Vale: Mining, Logistics, and Energy",
+   "publisher": "Vale",
+   "url": "https://vale.com/",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "Iron Ore",
+   "publisher": "Rio Tinto",
+   "url": "https://www.riotinto.com/en/products/iron-ore",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "GrafTech: graphite electrodes",
+   "publisher": "GrafTech",
+   "url": "https://www.graftech.com/",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "Graphite Electrodes",
+   "publisher": "Tokai Carbon",
+   "url": "https://www.tokaicarbon.co.jp/en/products/graphite/",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "What we do",
+   "publisher": "RHI Magnesita",
+   "url": "https://ir.rhimagnesita.com/about/what-we-do/",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "爐石粉及高爐水泥",
+   "publisher": "中聯資源",
+   "url": "https://www.chc.com.tw/product_1.html",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "粗氧化鋅",
+   "publisher": "台灣鋼聯",
+   "url": "https://www.tsutw.com.tw/%E7%94%A2%E5%93%81%E8%88%87%E6%9C%8D%E5%8B%99/%E7%B2%97%E6%B0%A7%E5%8C%96%E9%8B%85/",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "公司簡介（主要產品與煤焦油、輕油加工產能）",
+   "publisher": "中鋼碳素化學",
+   "url": "https://www.cscc.com.tw/about.htm",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "高爐作業說明",
+   "publisher": "中鋼公司",
+   "url": "https://www.csc.com.tw/csc/pd/prs03.htm",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "煉鋼作業說明",
+   "publisher": "中鋼公司",
+   "url": "https://www.csc.com.tw/csc/pd/prs04.htm",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "產品與服務：H型鋼與窄幅鋼板",
+   "publisher": "中龍鋼鐵",
+   "url": "https://www.dragonsteel.com.tw/pro/pro_h.html",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "Formosa to fire up second furnace at Vietnam plant（2018-05-18）",
+   "publisher": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2018/05/18/2003693267",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "About Nippon Steel",
+   "publisher": "Nippon Steel",
+   "url": "https://www.nipponsteel.com/en/company/",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "型鋼產品概述",
+   "publisher": "東和鋼鐵",
+   "url": "https://www.tunghosteel.com/Product/Intro/2",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "公司簡介（各廠產品分工）",
+   "publisher": "東和鋼鐵",
+   "url": "https://www.tunghosteel.com/about/intro",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "東和鋼鐵首頁（電爐煉鋼說明）",
+   "publisher": "東和鋼鐵",
+   "url": "https://www.tunghosteel.com/",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "豐興鋼鐵 打造台製造業材料根基",
+   "publisher": "1111 產經新聞網",
+   "url": "https://www.1111.com.tw/news/jobns/168131",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "公司簡介與沿革",
+   "publisher": "海光企業",
+   "url": "https://www.haikwang.com.tw/h/about?key=986075855303&cont=196190",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "鋼鐵製造流程",
+   "publisher": "威致鋼鐵",
+   "url": "http://www.weichih.com.tw/technology.php",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "產品介紹：鋼筋",
+   "publisher": "威致鋼鐵",
+   "url": "http://www.weichih.com.tw/products.php?pid=9",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "How to Make Steel: Blast Furnace vs. Electric Arc Furnace",
+   "publisher": "Nucor",
+   "url": "https://nucor.com/article/how-to-make-steel-blast-furnace-vs-electric-arc-furnace/",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "產品製造",
+   "publisher": "中鴻鋼鐵",
+   "url": "https://www.chsteel.com.tw/pr/pro.html",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "Cleveland-Cliffs",
+   "publisher": "Cleveland-Cliffs",
+   "url": "https://www.clevelandcliffs.com/",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "企業概要介紹",
+   "publisher": "燁輝企業",
+   "url": "https://www.yiehphui.com.tw/content.php?id=AR201211300018",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "盛餘公司基本資料（主要經營業務）",
+   "publisher": "鉅亨網",
+   "url": "https://www.cnyes.com/twstock/2029/company/profile",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "盛餘集團首頁（產品類別）",
+   "publisher": "盛餘",
+   "url": "https://www.shengyusteel.com/",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "馬口鐵產品",
+   "publisher": "統一實業",
+   "url": "https://www.tonyi.com.tw/show_products.php?id=6",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "產品介紹",
+   "publisher": "統一實業",
+   "url": "https://www.tonyi.com.tw/products.php",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "Our Company",
+   "publisher": "BlueScope",
+   "url": "https://www.bluescope.com/our-company",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "公司介紹",
+   "publisher": "燁聯鋼鐵",
+   "url": "https://www.yusco.com.tw/yu_web_m/GoToYU.aspx?Page=AboutUs",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "產品介紹",
+   "publisher": "唐榮鐵工廠",
+   "url": "https://www.tangeng.com.tw/pro_des.html",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "不銹鋼事業",
+   "publisher": "華新麗華",
+   "url": "https://www.walsin.com/our-business/stainless-steel/",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "About Outokumpu",
+   "publisher": "Outokumpu",
+   "url": "https://www.outokumpu.com/en/about",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "Acerinox | Stainless steel and advanced alloys",
+   "publisher": "Acerinox",
+   "url": "https://www.acerinox.com/en/",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "生產製造能力（熔煉、二次重熔、鍛造）",
+   "publisher": "榮剛材料科技",
+   "url": "https://www.gmtc.com.tw/tw/capability/manufacturing",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "Products",
+   "publisher": "Daido Steel",
+   "url": "https://www.daido.co.jp/en/products/",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "Group overview",
+   "publisher": "voestalpine",
+   "url": "https://www.voestalpine.com/group/en/group/overview/",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "鋼板事業部簡介",
+   "publisher": "春源鋼鐵",
+   "url": "https://www.cysco.com.tw/businessdepartmentintroduction-01",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "新光鋼鐵首頁",
+   "publisher": "新光鋼鐵",
+   "url": "https://www.hkssteel.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "鋼板客製化裁剪加工服務",
+   "publisher": "新光鋼鐵",
+   "url": "https://www.hkssteel.com.tw/ser_page07.html",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "新鋼工業首頁（服務項目）",
+   "publisher": "新鋼工業",
+   "url": "https://www.sinkang.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "YCSS: Services",
+   "publisher": "運錩",
+   "url": "https://www.yuenchang.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "Reliance, Inc.",
+   "publisher": "Reliance",
+   "url": "https://www.reliance.com/",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "產品服務",
+   "publisher": "美亞鋼管",
+   "url": "https://www.mayer.com.tw/zh-tw/product",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "彰源企業首頁",
+   "publisher": "彰源企業",
+   "url": "https://www.froch.com.tw/TCHI/index.html",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "允強公司基本資料（主要經營業務）",
+   "publisher": "鉅亨網",
+   "url": "https://www.cnyes.com/twstock/2034/company/profile",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "高興昌鋼鐵首頁（主要產品）",
+   "publisher": "高興昌鋼鐵",
+   "url": "http://www.khc.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "Tenaris",
+   "publisher": "Tenaris",
+   "url": "https://www.tenaris.com/en/",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "雄順金屬首頁（公司簡介）",
+   "publisher": "雄順金屬",
+   "url": "https://www.ssmc.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "線材盤元族群添生力軍，雄順6月上櫃掛牌",
+   "publisher": "Yahoo奇摩股市",
+   "url": "https://tw.stock.yahoo.com/news/%E7%B7%9A%E6%9D%90%E7%9B%A4%E5%85%83%E6%97%8F%E7%BE%A4%E6%B7%BB%E7%94%9F%E5%8A%9B%E8%BB%8D-%E9%9B%84%E9%A0%866%E6%9C%88%E4%B8%8A%E6%AB%83%E6%8E%9B%E7%89%8C-075839290.html",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "官田鋼鐵首頁",
+   "publisher": "官田鋼鐵",
+   "url": "https://www.quintain.com.tw/zh-TW",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "佳大世界首頁（產品）",
+   "publisher": "佳大世界",
+   "url": "http://www.ctworld.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "產品介紹",
+   "publisher": "松和工業",
+   "url": "https://www.songho.com/",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "Bekaert: steel wire transformation and coatings",
+   "publisher": "Bekaert",
+   "url": "https://www.bekaert.com/en",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "公司簡介",
+   "publisher": "春雨集團",
+   "url": "https://www.chunyu.com.tw/company-profile/",
+   "checked": "2026-12-27"
+  },
+  "a56": {
+   "title": "產品介紹：螺帽",
+   "publisher": "三星科技",
+   "url": "https://www.sanshing.com.tw/nut.html",
+   "checked": "2026-12-27"
+  },
+  "a57": {
+   "title": "華祺工業首頁",
+   "publisher": "華祺工業",
+   "url": "https://www.rodex.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a58": {
+   "title": "Sheh Fung Screws",
+   "publisher": "世豐螺絲",
+   "url": "https://www.shehfung.com/",
+   "checked": "2026-12-27"
+  },
+  "a59": {
+   "title": "恒耀國際首頁（公司介紹）",
+   "publisher": "恒耀國際",
+   "url": "https://www.qst.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a60": {
+   "title": "久陽精密首頁",
+   "publisher": "久陽精密",
+   "url": "https://www.ofco.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a61": {
+   "title": "豐達科首頁",
+   "publisher": "豐達科技",
+   "url": "https://www.nafco.com.tw/home/",
+   "checked": "2026-12-27"
+  },
+  "a62": {
+   "title": "LISI Group",
+   "publisher": "LISI",
+   "url": "https://www.lisi-group.com/fr/index.html",
+   "checked": "2026-12-27"
+  },
+  "a63": {
+   "title": "公司簡介",
+   "publisher": "中鋼結構",
+   "url": "https://www.cssc.com.tw/company/index.htm",
+   "checked": "2026-12-27"
+  },
+  "a64": {
+   "title": "公司簡介",
+   "publisher": "世紀鋼構",
+   "url": "https://www.century.com.tw/tw/about/1/",
+   "checked": "2026-12-27"
+  },
+  "a65": {
+   "title": "公司基本資料",
+   "publisher": "長榮鋼鐵",
+   "url": "https://www.evergreennet.com/customPage/%E5%85%AC%E5%8F%B8%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99",
+   "checked": "2026-12-27"
+  },
+  "a66": {
+   "title": "About Severfield",
+   "publisher": "Severfield",
+   "url": "https://www.severfield.com/about",
+   "checked": "2026-12-27"
+  },
+  "a67": {
+   "title": "鋼鐵廠設備",
+   "publisher": "中鋼機械",
+   "url": "https://www.csmc.com.tw/tw/Products/IronFactory",
+   "checked": "2026-12-27"
+  },
+  "a68": {
+   "title": "Plants",
+   "publisher": "SMS group",
+   "url": "https://www.sms-group.com/plants",
+   "checked": "2026-12-27"
+  },
+  "a69": {
+   "title": "Danieli to Supply SSAB’s New Green Mini-Mill（2025-06-10）",
+   "publisher": "AIST",
+   "url": "https://www.aist.org/danieli-to-supply-ssab%E2%80%99s-new-green-mini-mill",
+   "checked": "2026-12-27"
+  },
+  "a70": {
+   "title": "Steelmaking",
+   "publisher": "Primetals Technologies",
+   "url": "https://www.primetals.com/en/portfolio/solutions/steelmaking/",
+   "checked": "2026-12-27"
+  },
+  "a71": {
+   "title": "World Steel in Figures 2026",
+   "publisher": "World Steel Association",
+   "url": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+   "checked": "2026-12-27"
+  },
+  "a72": {
+   "title": "能源署公布114年度公用售電業電力排碳係數",
+   "publisher": "經濟部",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=122891",
+   "checked": "2026-12-27"
+  },
+  "a73": {
+   "title": "Carbon Border Adjustment Mechanism",
+   "publisher": "European Commission",
+   "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
+   "checked": "2026-12-27"
+  },
+  "a74": {
+   "title": "豐興鋼筋加工廠與煉軋合一作業報導（2026-07-29）",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260729700239-439901",
+   "checked": "2026-12-27"
+  },
+  "a75": {
+   "title": "中鋼公司 113 年度合併財務報告（子公司中鴻鋼鐵）",
+   "publisher": "中國鋼鐵股份有限公司",
+   "url": "https://www.csc.com.tw/csc/ss/fin/pdf/fin_report113_Q4.pdf",
+   "checked": "2026-12-27"
+  },
+  "a76": {
+   "title": "產品專區（不銹鋼、工具鋼、高速鋼、低合金鋼棒材）",
+   "publisher": "榮剛材料科技",
+   "url": "https://www.gmtc.com.tw/tw/product",
+   "checked": "2026-12-27"
+  },
+  "a77": {
+   "title": "公司簡介（台南官田煉軋一貫廠與產品）",
+   "publisher": "威致鋼鐵",
+   "url": "http://www.weichih.com.tw/about.php",
+   "checked": "2026-12-27"
+  },
+  "b1": {
+   "title": "Best Available Techniques (BAT) Reference Document for Iron and Steel Production (2013)",
+   "publisher": "European Commission Joint Research Centre（Publications Office of the EU）",
+   "url": "https://op.europa.eu/o/opportal-service/download-handler?identifier=eaa047e8-644c-4149-bdcb-9dde79c64a12&format=pdf&language=en&productionSystem=cellar&part=",
+   "checked": "2026-12-27"
+  },
+  "b2": {
+   "title": "AP-42 Section 12.5.1 Steel Minimills (April 2009)",
+   "publisher": "U.S. Environmental Protection Agency",
+   "url": "https://www.epa.gov/sites/default/files/2020-11/documents/c12s0501.pdf",
+   "checked": "2026-12-27"
+  },
+  "b4": {
+   "title": "UCAR ALX Pin-less Electrode System overview (2026)",
+   "publisher": "GrafTech",
+   "url": "https://s202.q4cdn.com/770747151/files/doc_downloads/2026/04/ALX-Overview-4-2026.pdf",
+   "checked": "2026-12-27"
+  },
+  "b5": {
+   "title": "Electrical Arc Furnace Power Transformers (brochure)",
+   "publisher": "GE Vernova",
+   "url": "https://www.gevernova.com/grid-solutions/sites/default/files/2025-09/Arc-Furnace-Power-Transformers-brochure-EN-N50093-Hybrid-202504-R001.pdf",
+   "checked": "2026-12-27"
+  },
+  "b6": {
+   "title": "Current Conducting Electrode Arm (CCEA) Refurbishment and Upgrades",
+   "publisher": "Primetals Technologies",
+   "url": "https://www.primetals.com/en/portfolio/services/maintenance-and-repairs/current-conducting-electrode-arm-refurbishment-and-upgrades/",
+   "checked": "2026-12-27"
+  },
+  "b8": {
+   "title": "產品製造：製造流程與熱軋、冷軋產品",
+   "publisher": "中國鋼鐵股份有限公司",
+   "url": "https://www.csc.com.tw/csc/pd/pd.html",
+   "checked": "2026-12-27"
+  },
+  "b9": {
+   "title": "熱軋產品手冊（2025）",
+   "publisher": "中國鋼鐵股份有限公司",
+   "url": "https://www.csc.com.tw/csc_e/pd/doc/spec_hr_2025.pdf",
+   "checked": "2026-12-27"
+  },
+  "b10": {
+   "title": "產品製造：熱軋專區",
+   "publisher": "中鴻鋼鐵股份有限公司",
+   "url": "https://www.chsteel.com.tw/pr/pro_hot.html",
+   "checked": "2026-12-27"
+  },
+  "b11": {
+   "title": "GalvInfoNote 2.4.1: The Zinc Bath",
+   "publisher": "GalvInfo Center, International Zinc Association",
+   "url": "https://www.galvinfo.com/wp-content/uploads/sites/8/2017/05/GalvInfoNote_2_4_1.pdf",
+   "checked": "2026-12-27"
+  },
+  "b12": {
+   "title": "Galvanizing 2022",
+   "publisher": "GalvInfo Center, International Zinc Association",
+   "url": "https://www.galvinfo.com/wp-content/uploads/sites/8/2022/01/Galvanizing-2022.pdf",
+   "checked": "2026-12-27"
+  },
+  "b14": {
+   "title": "NIST Chemistry WebBook: Iron, condensed phase thermochemistry data",
+   "publisher": "National Institute of Standards and Technology",
+   "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7439896&Units=SI&Mask=2",
+   "checked": "2026-12-27"
+  }
+ }
+}

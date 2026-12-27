@@ -16,7 +16,7 @@ export default function Lab() {
   const thick = wall >= 4 ? t(`壁厚偏厚：冷卻占一次循環的 ${share}%，厚的地方也容易縮水凹陷，產品設計常改用薄壁加肋。`, `Thick wall: cooling takes ${share}% of the cycle and thick spots tend to sink. Designers often use a thin wall with ribs instead.`)
     : s.share < .4 ? t(`冷卻很快，只占一次循環的 ${share}%；這時開合模、射出保壓這些固定的 ${OTHER} 秒才是主要時間。`, `Cooling is quick, only ${share}% of the cycle. Now the fixed ${OTHER} s for moving the mold, injecting and holding dominates.`)
       : t(`冷卻占一次循環的 ${share}%。想做得更快，減薄壁厚最有效；降低模溫的效果小得多。`, `Cooling takes ${share}% of the cycle. A thinner wall speeds things up the most; a colder mold helps far less.`)
-  const verdict = (s.big ? t(`鎖模力超過 ${num(BIG_TONF)} 公噸力，要用很大型的射出機。實務上常減少穴數，或分給幾台較小的機台做。`, `Clamp force above ${num(BIG_TONF)} tonnes-force needs a very large machine. Shops often cut the cavity count or split the work over smaller machines. `) : '') + thick
+  const verdict = (s.big ? t(`鎖模力超過 ${num(BIG_TONF)} 公噸力，要用很大型的射出機。實務上常減少穴數，或分給幾台較小的機台做。`, `Clamp force above ${num(BIG_TONF)} metric tons-force needs a very large machine. Shops often cut the cavity count or split the work over smaller machines. `) : '') + thick
 
   // 版面：寬版左右兩欄、窄版上下排
   const g = narrow ? { W: 320, H: 750, mx: 40, my: 40, px: 0, py: 312, pw: 320, cx: 0, cy: 512, cw: 320, ch: 130, bx: 0, by: 700, bw: 320 }
@@ -44,13 +44,13 @@ export default function Lab() {
       <Slider label={t('模具溫度（Tw）', 'Mold temperature (Tw)')} min={15} max={80} step={5} value={mold} onChange={setMold} show={`${mold} °C`} />
     </>}
     readouts={<>
-      <Readout label={t('鎖模力（F）', 'Clamp force (F)')} value={num(s.tonf)} unit={t(`公噸力（${num(s.kn)} kN）`, `tonnes-force (${num(s.kn)} kN)`)} alert={s.big} />
+      <Readout label={t('鎖模力（F）', 'Clamp force (F)')} value={num(s.tonf)} unit={t(`公噸力（${num(s.kn)} kN）`, `metric tons-force (${num(s.kn)} kN)`)} alert={s.big} />
       <Readout label={t('冷卻時間（t）', 'Cooling time (t)')} value={num(s.cool, 1)} unit={t('秒', 's')} />
       <Readout label={t('一次循環', 'One cycle')} value={num(s.cycle, 1)} unit={t('秒', 's')} />
       <Readout label={t('每小時做幾個', 'Parts per hour')} value={num(s.perHour)} unit={t('個', 'parts')} />
     </>}
     verdict={verdict}
-    note={t(`計算式：鎖模力 F = p × A × n；冷卻時間 t = h² ÷（π² α）× ln[（4 ÷ π）×（Tm − Tw）÷（Te − Tw）]；每小時產量 = 3600 ÷（t + ${OTHER}）× n。固定值：模穴平均壓力 p = ${PRESSURE} MPa、頂出溫度 Te = ${EJECT_T} °C、熱擴散率 α = ${ALPHA} mm²/s、冷卻以外的時間 ${OTHER} 秒。簡化：冷卻用一維平板熱傳的首項近似、模壁溫度固定；實際壓力、時間會隨塑料、流道長度、厚薄分布與機台而不同。「超過 ${num(BIG_TONF)} 公噸力」是示意用的提醒門檻。`, `Formulas: clamp force F = p × A × n; cooling time t = h² ÷ (π² α) × ln[(4 ÷ π) × (Tm − Tw) ÷ (Te − Tw)]; parts per hour = 3600 ÷ (t + ${OTHER}) × n. Fixed values: mean cavity pressure p = ${PRESSURE} MPa, ejection temperature Te = ${EJECT_T} °C, thermal diffusivity α = ${ALPHA} mm²/s, non-cooling time ${OTHER} s. Simplifications: first-term solution for a flat plate with a constant wall temperature; real pressure and time depend on the resin, flow length, thickness variation and machine. The ${num(BIG_TONF)} tonne-force warning is an illustrative limit.`)}>
+    note={t(`計算式：鎖模力 F = p × A × n；冷卻時間 t = h² ÷（π² α）× ln[（4 ÷ π）×（Tm − Tw）÷（Te − Tw）]；每小時產量 = 3600 ÷（t + ${OTHER}）× n。固定值：模穴平均壓力 p = ${PRESSURE} MPa、頂出溫度 Te = ${EJECT_T} °C、熱擴散率 α = ${ALPHA} mm²/s、冷卻以外的時間 ${OTHER} 秒。簡化：冷卻用一維平板熱傳的首項近似、模壁溫度固定；實際壓力、時間會隨塑料、流道長度、厚薄分布與機台而不同。「超過 ${num(BIG_TONF)} 公噸力」是示意用的提醒門檻。`, `Formulas: clamp force F = p × A × n; cooling time t = h² ÷ (π² α) × ln[(4 ÷ π) × (Tm − Tw) ÷ (Te − Tw)]; parts per hour = 3600 ÷ (t + ${OTHER}) × n. Fixed values: mean cavity pressure p = ${PRESSURE} MPa, ejection temperature Te = ${EJECT_T} °C, thermal diffusivity α = ${ALPHA} mm²/s, non-cooling time ${OTHER} s. Simplifications: first-term solution for a flat plate with a constant wall temperature; real pressure and time depend on the resin, flow length, thickness variation and machine. The ${num(BIG_TONF)} metric ton-force warning is an illustrative limit.`)}>
     <svg className="pc-mold" viewBox={`0 0 ${g.W} ${g.H}`} role="img" aria-label={t(`剖開的模具：壁厚 ${wall} mm，熔膠 ${melt} °C，模溫 ${mold} °C，${cav} 穴、每穴 ${area} cm²`, `Cut-open mold: ${wall} mm wall, melt ${melt} °C, mold ${mold} °C, ${cav} cavities of ${area} cm² each`)}>
       <style>{narrow ? '.pc-mold .svg-t{font-size:13.5px}' : '.pc-mold .svg-t{font-size:17px}'}</style>
       {/* 剖開的模具與塑件：左公模、右母模 */}

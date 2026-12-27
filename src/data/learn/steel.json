@@ -1,0 +1,368 @@
+{
+ "slug": "steel",
+ "goals": [
+  {
+   "zh": "說出廢鋼進爐、熔化、出鋼到鑄造的先後順序",
+   "en": "Trace scrap through charging, melting, tapping and casting"
+  },
+  {
+   "zh": "比較電弧爐和高爐兩條路線的原料與排碳",
+   "en": "Compare the feed and emissions of the arc and blast furnace routes"
+  },
+  {
+   "zh": "用實驗找出哪些條件會改變用電和通電時間",
+   "en": "Test which conditions change electricity use and power-on time"
+  }
+ ],
+ "life": {
+  "zh": "家裡的鐵櫃、大樓裡的鋼筋，很多鋼可以回收再熔。眼前這座電弧爐，就是用電把舊鋼變成新鋼液的大爐子。",
+  "en": "The steel in shelves and buildings can be melted down and used again. This electric arc furnace uses power to turn old steel into new liquid steel."
+ },
+ "plain": {
+  "shell": {
+   "zh": "爐子的身體，外面是鋼殼，裡面鋪一層耐高溫的耐火材料，裝住熔化的鋼。像隔熱的湯鍋，內層會慢慢磨損要修補。",
+   "en": "The body of the furnace: a steel shell lined with refractory material to hold molten steel. Like an insulated pot, its inner layer slowly wears and needs repair."
+  },
+  "water-panel": {
+   "zh": "爐壁上半部的鋼板裡有水在流，把多餘的熱帶走，讓爐壁不被燒壞，也省下耐火材料。像汽車引擎靠水降溫。",
+   "en": "Water flows inside the upper wall panels and carries off extra heat, protecting the wall and saving refractory. It is like the water cooling of a car engine."
+  },
+  "roof": {
+   "zh": "爐子的大蓋子。加廢鋼時電極先升高，蓋子轉到旁邊，料籃從上面倒料。像掀開鍋蓋下料，再趕快蓋回保溫。",
+   "en": "The big lid of the furnace. The electrodes lift, the lid swings aside and a basket tips scrap in, like lifting a pot lid to add food and closing it fast to keep the heat."
+  },
+  "electrodes": {
+   "zh": "三根大石墨棒把電送進爐裡，棒端和廢鋼之間迸出電弧，熱得能熔化鋼。像超大型的電焊，電極本身也會慢慢變短。",
+   "en": "Three big graphite rods bring power in. An electric arc leaps between their tips and the scrap, hot enough to melt steel. It is like giant arc welding, and the rods slowly shorten."
+  },
+  "mast": {
+   "zh": "夾住電極的手臂和讓它上下移動的柱子。它隨時調整高低，保持電弧穩定。像裁縫機的針桿上下動，只是慢得多也大得多。",
+   "en": "Arms that grip the electrodes and masts that raise and lower them, adjusting all the time to keep the arc steady, like a sewing machine’s needle bar, far bigger and slower."
+  },
+  "furnace-transformer": {
+   "zh": "把高壓電降成電壓低、電流超大的電，供電極使用。像把細長水管的高水壓，換成低壓但很粗的大水流。",
+   "en": "It turns high-voltage power into low voltage and huge current for the electrodes, like trading a thin high-pressure hose for a very wide, gentle flow."
+  },
+  "oxygen-lance": {
+   "zh": "一邊吹氧、一邊噴碳粉，讓爐渣冒泡變厚，像厚棉被蓋住電弧，保護爐壁也把熱留在鋼裡。氧的反應還能額外發熱。",
+   "en": "Blowing oxygen and carbon makes the slag foam up like a thick blanket over the arc, protecting the walls and keeping heat in the steel. The oxygen also adds heat."
+  },
+  "taphole": {
+   "zh": "爐底偏一邊的出口。爐渣浮在鋼液上面，從底下放鋼，渣就少跟著流走。像分離油湯時，從底部舀清湯。",
+   "en": "An outlet in the floor, off to one side. Slag floats on the steel, so draining from below leaves most of it behind, like pouring broth out from under the fat."
+  },
+  "tilt-platform": {
+   "zh": "托住整座爐子、讓它傾斜的弧形架和油壓缸。一邊倒渣、一邊出鋼。像搖椅一樣沿弧面轉動，只是很重很穩。",
+   "en": "Curved rockers and hydraulic cylinders that hold and tip the furnace, one way for slag and the other for steel. It rolls like a rocking chair, only very heavy and steady."
+  },
+  "fume-elbow": {
+   "zh": "爐蓋上的排煙管，把又熱又多灰的煙抽走去過濾。像廚房的抽油煙機。收下的集塵灰裡有鋅，可以回收。",
+   "en": "A duct on the roof that pulls out hot, dusty gas for filtering, like a kitchen range hood. The collected dust contains zinc that can be recovered."
+  },
+  "scrap-yard": {
+   "zh": "堆舊鋼的地方。廢鋼挑好裝進大籃子，吊到爐子上方打開籃底倒下去。像把回收物分好類，再一籃籃送進工廠。",
+   "en": "Where old steel piles up. Sorted scrap goes into huge baskets that are lifted over the furnace and opened from the bottom, like sorting recyclables and sending them in by the load."
+  },
+  "blast-furnace": {
+   "zh": "另一種煉鋼方法：先用焦炭把鐵礦石煉成鐵水，再吹氧變成鋼。像從原料做新的，電爐則像回收再製。",
+   "en": "The other way to make steel: coke turns iron ore into liquid iron, then oxygen turns it into steel. It is like making from raw materials, while the arc furnace remakes used ones."
+  },
+  "eaf-bay": {
+   "zh": "放電弧爐的大房子，吊車、電力和抽煙設備都在裡面。像大型中央廚房，一鍋煮完接下一鍋。",
+   "en": "The big building for the arc furnace, with cranes, power and fume hoods inside. It works like a large central kitchen, finishing one pot and starting the next."
+  },
+  "ladle-furnace": {
+   "zh": "鋼液倒進大桶後做最後調味：加合金、補熱、攪拌，讓成分和溫度剛剛好。像湯煮好後再嘗味道、加料。",
+   "en": "The steel gets a final seasoning in a big bucket: alloys, a bit more heat and stirring until composition and temperature are right, like tasting and adjusting soup."
+  },
+  "continuous-caster": {
+   "zh": "把鋼液連續做成長條的機器。外皮先凍硬，裡面慢慢跟著凝固，邊拉邊切。像擠冰淇淋成長條，再切成一段段。",
+   "en": "A machine that turns liquid steel into long bars. The skin freezes first, then the inside, while it is pulled and cut, like extruding a long roll and slicing it."
+  },
+  "hot-rolling": {
+   "zh": "把燒紅的鋼胚用滾輪一次次壓薄拉長，像擀麵棍擀麵團。最後捲成一大捲，或軋成鋼筋與線材。",
+   "en": "Rollers squeeze red-hot steel thinner and longer again and again, like a rolling pin on dough. It ends up as a big coil, or as rebar and wire rod."
+  },
+  "cold-coating": {
+   "zh": "把鋼板在常溫下再壓薄壓平，有些再浸進熔化的鋅裡穿上防鏽外衣。像先把麵皮擀勻，再裹一層保護膜。",
+   "en": "Steel sheet is rolled thinner and flatter at room temperature, and some is dipped in molten zinc for a rustproof coat, like smoothing dough and then glazing it."
+  },
+  "finishing-dock": {
+   "zh": "把大鋼捲攤平、剪成客人要的尺寸，再打包上車上船。像布店從整捲布剪下需要的長度。",
+   "en": "Big coils are flattened, cut to the sizes customers want, packed and loaded onto trucks or ships, like a fabric shop cutting lengths off a bolt."
+  }
+ },
+ "basic": [
+  1,
+  2,
+  4
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "一爐 100 噸廢鋼，供電功率從 70 MW 加倍到 140 MW，通電時間會剩多少？",
+    "en": "For a 100-metric-ton heat, power doubles from 70 MW to 140 MW. How much power-on time remains?"
+   },
+   "options": [
+    {
+     "zh": "幾乎一樣久",
+     "en": "About the same"
+    },
+    {
+     "zh": "大約一半",
+     "en": "About half"
+    },
+    {
+     "zh": "大約四分之一",
+     "en": "About a quarter"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "mass": 100,
+    "t0": 25,
+    "tap": 1620,
+    "eff": 65,
+    "mw": 70
+   },
+   "to": {
+    "mass": 100,
+    "t0": 25,
+    "tap": 1620,
+    "eff": 65,
+    "mw": 140
+   },
+   "change": {
+    "zh": "供電功率 70 MW → 140 MW",
+    "en": "Power 70 MW → 140 MW"
+   },
+   "watch": 2,
+   "expect": [
+    0.45,
+    0.55
+   ],
+   "why": {
+    "zh": "要送進爐裡的總電量沒變，每秒送的電加倍，時間就大約減半。實際爐子還受爐壁耐熱和熔化情況限制。",
+    "en": "The total electricity needed is unchanged, so delivering it twice as fast takes about half the time. Real furnaces are also limited by wall wear and how the scrap melts."
+   },
+   "seen": {
+    "zh": "這一爐通電多久：50.3 分鐘 → 25.2 分鐘",
+    "en": "Power-on time for this heat: 50.3 min → 25.2 min"
+   }
+  },
+  {
+   "q": {
+    "zh": "廢鋼先從 25 °C 預熱到 500 °C 再進爐，每噸用電大約省多少？",
+    "en": "Scrap is preheated from 25 °C to 500 °C before charging. About how much electricity per metric ton is saved?"
+   },
+   "options": [
+    {
+     "zh": "不到一成",
+     "en": "Under a tenth"
+    },
+    {
+     "zh": "約一半",
+     "en": "About half"
+    },
+    {
+     "zh": "約四分之一",
+     "en": "About a quarter"
+    }
+   ],
+   "answer": 2,
+   "from": {
+    "mass": 100,
+    "t0": 25,
+    "tap": 1620,
+    "eff": 65,
+    "mw": 70
+   },
+   "to": {
+    "mass": 100,
+    "t0": 500,
+    "tap": 1620,
+    "eff": 65,
+    "mw": 70
+   },
+   "change": {
+    "zh": "廢鋼溫度 25 °C → 500 °C",
+    "en": "Scrap temperature 25 °C → 500 °C"
+   },
+   "watch": 1,
+   "expect": [
+    0.72,
+    0.8
+   ],
+   "why": {
+    "zh": "預熱先補了升到 500 °C 的熱，但熔化和後段升溫仍要靠電，所以大約省四分之一。預熱常利用爐子排出的高溫廢氣。",
+    "en": "Preheating supplies the heat up to 500 °C, but electricity still covers the rest of the heating and the melting, saving about a quarter. Hot furnace off-gas is often used for this."
+   },
+   "seen": {
+    "zh": "實際每噸用電：587 kWh/t → 445 kWh/t",
+    "en": "Electricity actually used per metric ton: 587 kWh/t → 445 kWh/t"
+   }
+  },
+  {
+   "q": {
+    "zh": "出鋼溫度從 1,620 °C 提高到 1,700 °C，每噸用電會多多少？",
+    "en": "Tapping temperature rises from 1,620 °C to 1,700 °C. How much more electricity per metric ton is used?"
+   },
+   "options": [
+    {
+     "zh": "約多 5%",
+     "en": "About 5% more"
+    },
+    {
+     "zh": "約多 20%",
+     "en": "About 20% more"
+    },
+    {
+     "zh": "約多 40%",
+     "en": "About 40% more"
+    }
+   ],
+   "answer": 0,
+   "from": {
+    "mass": 100,
+    "t0": 25,
+    "tap": 1620,
+    "eff": 65,
+    "mw": 70
+   },
+   "to": {
+    "mass": 100,
+    "t0": 25,
+    "tap": 1700,
+    "eff": 65,
+    "mw": 70
+   },
+   "change": {
+    "zh": "出鋼溫度 1,620 °C → 1,700 °C",
+    "en": "Tapping 1,620 °C → 1,700 °C"
+   },
+   "watch": 1,
+   "expect": [
+    1.02,
+    1.08
+   ],
+   "why": {
+    "zh": "多出的只是把鋼液再升 80 度的熱。大部分的電花在把冷廢鋼加熱到熔點並熔化，所以只多約 5%。",
+    "en": "Only the heat to raise liquid steel another 80 degrees is added. Most electricity goes into heating cold scrap to its melting point and melting it, so use rises about 5%."
+   },
+   "seen": {
+    "zh": "實際每噸用電：587 kWh/t → 615 kWh/t",
+    "en": "Electricity actually used per metric ton: 587 kWh/t → 615 kWh/t"
+   }
+  }
+ ],
+ "review": [
+  "electrodes",
+  "roof",
+  "oxygen-lance",
+  "water-panel",
+  "taphole",
+  "fume-elbow",
+  "furnace-transformer",
+  "blast-furnace",
+  "continuous-caster",
+  "ladle-furnace"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "電弧爐用電煉鋼，所以不會排碳。",
+    "en": "Arc furnaces run on electricity, so they emit no carbon."
+   },
+   "fact": {
+    "zh": "發電會排碳，爐裡用的碳和燃料也會。全球平均，廢鋼電爐每噸鋼約排 0.69 噸二氧化碳，高爐路線約 2.34 噸。",
+    "en": "Making the power emits carbon, as do the carbon and fuel used in the furnace. On average scrap-based arc furnaces emit about 0.69 t of CO₂ per metric ton of steel, against 2.34 t for blast furnaces."
+   },
+   "src": [
+    "a71",
+    "a72",
+    "b1"
+   ]
+  },
+  {
+   "say": {
+    "zh": "回收再熔的鋼，性能會一次比一次差。",
+    "en": "Steel gets weaker every time it is recycled."
+   },
+   "fact": {
+    "zh": "世界鋼鐵協會指出，鋼可以反覆回收，不會因此失去原有的性質。",
+    "en": "The World Steel Association states that steel can be recycled repeatedly without losing its inherent properties."
+   },
+   "src": [
+    "a71"
+   ]
+  },
+  {
+   "say": {
+    "zh": "電弧爐裡的熱全部來自電。",
+    "en": "All the heat in an arc furnace comes from electricity."
+   },
+   "fact": {
+    "zh": "許多電爐還會吹氧、用燃燒器。歐盟文件的一個例子中，每噸 690 kWh 的輸入裡，電只占 380。",
+    "en": "Many furnaces also use oxygen and burners. In one EU example, electricity supplied only 380 of the 690 kWh per metric ton put in."
+   },
+   "src": [
+    "b1",
+    "b2"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "臺灣該多用廢鋼電爐煉鋼，還是保留高爐？",
+    "en": "Should Taiwan rely more on scrap-fed arc furnaces, or keep its blast furnaces?"
+   },
+   "hint": {
+    "zh": "比較「高爐與轉爐對照」的排碳數字和「電弧爐廠房」的占比，再想廢鋼夠不夠、電從哪裡來。",
+    "en": "Compare the emissions on the blast furnace part with the shares on the furnace bay part, then ask whether there is enough scrap and where the power comes from."
+   },
+   "src": [
+    "a71",
+    "a72"
+   ]
+  },
+  {
+   "q": {
+    "zh": "集塵灰裡有可回收的鋅，也有需要管制的金屬，處理成本該由誰負擔？",
+    "en": "Furnace dust holds recoverable zinc and also metals that need control. Who should pay to treat it?"
+   },
+   "hint": {
+    "zh": "看「集塵彎管」的粉塵量和含鋅量，想想鋼廠、回收業者和使用者各得到什麼、承擔什麼。",
+    "en": "Use the dust and zinc figures on the fume elbow part, and consider what steelmakers, recyclers and users each gain and bear."
+   },
+   "src": [
+    "b1"
+   ]
+  }
+ ],
+ "recap": [
+  {
+   "zh": "電弧爐主要熔化廢鋼，高爐加轉爐主要從鐵礦石煉鋼。",
+   "en": "Arc furnaces mainly melt scrap; blast furnaces and converters mainly start from ore."
+  },
+  {
+   "zh": "電弧提供高熱，泡沫渣蓋住電弧，保護爐壁。",
+   "en": "Arcs supply intense heat, and foamy slag covers them to protect the walls."
+  },
+  {
+   "zh": "鋼液先精煉、再連續鑄造成鋼胚，最後軋成產品。",
+   "en": "Liquid steel is refined, continuously cast, then rolled into products."
+  }
+ ],
+ "after": {
+  "zh": "走完後再點開「爐用變壓器與二次導體」和「集塵彎管」，說說電怎麼進爐、煙往哪裡去。",
+  "en": "Then open the furnace transformer and fume elbow parts, and explain how power gets in and where the fumes go."
+ },
+ "words": [
+  "電弧爐",
+  "廢鋼",
+  "電弧",
+  "爐渣",
+  "連續鑄造"
+ ]
+}

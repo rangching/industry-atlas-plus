@@ -1,0 +1,1467 @@
+{
+ "title": {
+  "zh": "鋼鐵館",
+  "en": "Steel"
+ },
+ "tagline": {
+  "zh": "跟著鐵走一趟：從廢鋼與鐵礦石，到鋼筋、鋼板、螺絲與大樓骨架",
+  "en": "Follow the iron: from scrap and ore to rebar, sheet, screws and building frames"
+ },
+ "intro": {
+  "zh": "鋼是鐵加上少量的碳與其他元素。煉出鋼液、澆成鋼胚，再軋延、鍍面、裁剪與加工，才變成生活裡的鋼筋、罐頭、螺絲和鋼梁。本館依原料到應用分成七層，說明各層在做什麼、有哪些公司。內容僅供認識產業，不構成任何投資建議。",
+  "en": "Steel is iron with a little carbon and other elements. It is melted, cast, rolled, coated, cut and processed before it becomes rebar, cans, screws and beams. Seven layers from raw materials to use show what each step does and who does it. Educational only, not investment advice."
+ },
+ "layers": [
+  {
+   "id": "raw-material",
+   "name": {
+    "zh": "原料、爐用耗材與副產資源",
+    "en": "Raw materials, furnace consumables and by-products"
+   },
+   "summary": {
+    "zh": "煉鋼要先有鐵的來源：鐵礦石配焦炭，或回收的廢鋼。爐子另需石墨電極與耐火材料。煉完留下的爐石、集塵灰與焦爐副產物，還能再做成別的產品。",
+    "en": "Steel starts from a source of iron: ore with coke, or recycled scrap. Furnaces also need graphite electrodes and refractories. Slag, dust and coking by-products left over can become other products."
+   },
+   "segments": [
+    {
+     "id": "ore-coal",
+     "name": {
+      "zh": "鐵礦與煉鐵原料",
+      "en": "Iron ore and ironmaking feed"
+     },
+     "note": {
+      "zh": "高爐吃鐵礦石、焦炭與助熔劑。焦炭由煉焦煤隔絕空氣加熱製成，助熔劑幫雜質形成爐渣。",
+      "en": "Blast furnaces take iron ore, coke and flux. Coke is coking coal heated without air; flux helps impurities form slag."
+     },
+     "companies": [
+      {
+       "id": "VALE",
+       "role": {
+        "zh": "巴西礦業公司，開採並供應煉鐵用的鐵礦石",
+        "en": "Brazilian miner producing iron ore for ironmaking"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "RIO.L",
+       "role": {
+        "zh": "在西澳皮爾巴拉開採鐵礦砂",
+        "en": "Mines iron ore in the Pilbara region of Western Australia"
+       },
+       "src": [
+        "a2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "electrode-refractory",
+     "name": {
+      "zh": "石墨電極與耐火材料",
+      "en": "Graphite electrodes and refractories"
+     },
+     "note": {
+      "zh": "電極把大電流送進爐內產生電弧；耐火材料是襯在爐子與盛鋼桶內、耐高溫的磚與料。",
+      "en": "Electrodes carry heavy current that forms the arc. Refractories are heat-resistant bricks and mixes lining furnaces and ladles."
+     },
+     "companies": [
+      {
+       "id": "EAF",
+       "role": {
+        "zh": "美國石墨電極廠，產品供電弧爐煉鋼使用",
+        "en": "US maker of graphite electrodes for electric arc furnaces"
+       },
+       "src": [
+        "a3"
+       ]
+      },
+      {
+       "id": "5301.T",
+       "role": {
+        "zh": "日本碳素廠，生產電爐熔化廢鋼用的石墨電極",
+        "en": "Japanese carbon maker whose graphite electrodes melt scrap in arc furnaces"
+       },
+       "src": [
+        "a4"
+       ]
+      },
+      {
+       "id": "RHIM.L",
+       "role": {
+        "zh": "生產高溫製程的耐火材料，鋼鐵是用途之一",
+        "en": "Makes refractories for high-temperature processes, including steelmaking"
+       },
+       "src": [
+        "a5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "byproduct",
+     "name": {
+      "zh": "爐石、集塵灰與副產物",
+      "en": "Slag, dust and by-products"
+     },
+     "note": {
+      "zh": "爐石是浮在鋼鐵液上的熔渣冷卻物；集塵灰是除塵設備收下的細粉，電爐集塵灰含鋅。",
+      "en": "Slag is the cooled molten layer that floats on metal. Dust is fine powder caught by filters; arc furnace dust contains zinc."
+     },
+     "companies": [
+      {
+       "id": "9930",
+       "role": {
+        "zh": "把高爐水淬爐石磨成爐石粉，再製高爐水泥",
+        "en": "Grinds granulated blast furnace slag into powder and slag cement"
+       },
+       "src": [
+        "a6"
+       ]
+      },
+      {
+       "id": "6581",
+       "role": {
+        "zh": "用旋轉窯處理煉鋼集塵灰，回收粗氧化鋅",
+        "en": "Recovers crude zinc oxide from steelmaking dust in rotary kilns"
+       },
+       "src": [
+        "a7"
+       ]
+      },
+      {
+       "id": "1723",
+       "role": {
+        "zh": "以煉焦副產的煤焦油、輕油等製化學品與碳材",
+        "en": "Turns coking by-products such as coal tar and light oil into chemicals and carbon materials"
+       },
+       "src": [
+        "a8"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steelmaking",
+   "name": {
+    "zh": "煉鋼與條鋼",
+    "en": "Steelmaking and long products"
+   },
+   "summary": {
+    "zh": "兩條主要路線：一貫作業廠用高爐煉出鐵水，再進轉爐吹氧成鋼；電爐廠直接熔化廢鋼。鋼液澆鑄成鋼胚後，才能軋成鋼筋、型鋼或鋼板。",
+    "en": "There are two main routes: integrated mills make hot metal in blast furnaces and blow oxygen through it in converters; electric furnace mills melt scrap. The liquid steel is cast into semis before rolling."
+   },
+   "segments": [
+    {
+     "id": "integrated-mill",
+     "name": {
+      "zh": "高爐與一貫作業煉鋼",
+      "en": "Blast furnaces and integrated mills"
+     },
+     "note": {
+      "zh": "一貫作業指從煉鐵、煉鋼到軋延都在同一廠區完成。轉爐是向鐵水吹氧、降低碳含量的爐子。",
+      "en": "Integrated means ironmaking, steelmaking and rolling on one site. A converter blows oxygen into hot metal to lower its carbon."
+     },
+     "companies": [
+      {
+       "id": "2002",
+       "role": {
+        "zh": "高爐煉鐵、轉爐煉鋼，再連鑄成扁鋼胚與大鋼胚",
+        "en": "Makes iron in blast furnaces and steel in converters, then casts slabs and blooms"
+       },
+       "src": [
+        "a9",
+        "a10"
+       ]
+      },
+      {
+       "id": "dragon-steel",
+       "role": {
+        "zh": "中鋼全資子公司，高爐、轉爐與電爐並用",
+        "en": "China Steel subsidiary running blast furnaces, converters and an electric furnace"
+       },
+       "src": [
+        "a11"
+       ]
+      },
+      {
+       "id": "formosa-ha-tinh",
+       "role": {
+        "zh": "台塑集團投資的越南高爐鋼廠，2018年啟用二號高爐",
+        "en": "Formosa Plastics-backed mill in Vietnam that fired its second blast furnace in 2018"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "5401.T",
+       "role": {
+        "zh": "日本鋼廠，供應鋼板、棒線、型鋼與鋼管等",
+        "en": "Japanese steelmaker supplying plate, sheet, bar and wire, sections and pipe"
+       },
+       "src": [
+        "a13"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eaf-bar",
+     "name": {
+      "zh": "電爐煉鋼與條鋼",
+      "en": "Electric furnace steel and long products"
+     },
+     "note": {
+      "zh": "電弧爐用電弧的高熱熔化廢鋼。條鋼是鋼筋、型鋼、棒鋼、盤元這類長條形產品。",
+      "en": "An electric arc furnace melts scrap with the heat of an arc. Long products include rebar, sections, bar and coiled wire rod."
+     },
+     "companies": [
+      {
+       "id": "2006",
+       "role": {
+        "zh": "電爐熔煉廢鋼，產品有鋼筋、H型鋼與鋼板",
+        "en": "Melts scrap in electric furnaces to make rebar, H-beams and plate"
+       },
+       "src": [
+        "a14",
+        "a15",
+        "a16"
+       ]
+      },
+      {
+       "id": "2015",
+       "role": {
+        "zh": "后里兩座電爐煉鋼廠，軋成鋼筋、型鋼與條線",
+        "en": "Two electric-furnace meltshops in Houli feed rebar, section, bar and wire rod rolling"
+       },
+       "src": [
+        "a17",
+        "a74"
+       ]
+      },
+      {
+       "id": "2038",
+       "role": {
+        "zh": "高雄電弧爐煉鋼、連鑄小鋼胚，主產鋼筋",
+        "en": "Electric arc furnace and billet caster in Kaohsiung, mainly producing rebar"
+       },
+       "src": [
+        "a18"
+       ]
+      },
+      {
+       "id": "2028",
+       "role": {
+        "zh": "官田直流電弧爐煉鋼，鋼胚再軋成鋼筋與盤元",
+        "en": "DC arc furnace in Guantian casts billets rolled into rebar and wire rod"
+       },
+       "src": [
+        "a19",
+        "a20",
+        "a77"
+       ]
+      },
+      {
+       "id": "NUE",
+       "role": {
+        "zh": "北美鋼廠兼回收商，用廢鋼進電爐煉鋼",
+        "en": "North American steelmaker and recycler using scrap-based electric furnaces"
+       },
+       "src": [
+        "a21"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flat",
+   "name": {
+    "zh": "板材軋延與鍍面",
+    "en": "Flat rolling and coating"
+   },
+   "summary": {
+    "zh": "扁平的鋼胚經加熱後軋成熱軋鋼捲；再於常溫冷軋，可得到更薄、表面更細緻的鋼片。鍍鋅、鍍錫或烤漆能幫鋼材抵抗生鏽。",
+    "en": "Heated slabs are rolled into hot-rolled coil. Further rolling at room temperature gives thinner, smoother sheet. Zinc, tin or paint coatings help steel resist rust."
+   },
+   "segments": [
+    {
+     "id": "rolling",
+     "name": {
+      "zh": "熱軋與冷軋",
+      "en": "Hot and cold rolling"
+     },
+     "note": {
+      "zh": "熱軋在高溫下把鋼壓薄拉長；冷軋在常溫進行，尺寸控制較精細，之後常需退火讓鋼回軟。",
+      "en": "Hot rolling thins steel at high temperature. Cold rolling works near room temperature for tighter dimensions and is often followed by annealing to soften it."
+     },
+     "companies": [
+      {
+       "id": "2014",
+       "role": {
+        "zh": "中鋼子公司，產熱軋與冷軋鋼捲，另有鋼管廠",
+        "en": "China Steel subsidiary making hot- and cold-rolled coil, with its own pipe works"
+       },
+       "src": [
+        "a22",
+        "a75"
+       ]
+      },
+      {
+       "id": "CLF",
+       "role": {
+        "zh": "北美平軋鋼材生產商，也自產鐵礦球團",
+        "en": "North American flat-rolled producer that also supplies iron ore pellets"
+       },
+       "src": [
+        "a23"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "coated-sheet",
+     "name": {
+      "zh": "鍍面與烤漆鋼板",
+      "en": "Coated and prepainted sheet"
+     },
+     "note": {
+      "zh": "鍍鋅是在鋼片表面覆一層鋅；馬口鐵是鍍錫薄鋼片，常用來做罐頭；烤漆鋼捲是先上漆再出貨。",
+      "en": "Galvanizing covers sheet with zinc. Tinplate is tin-coated thin steel used for cans. Prepainted coil is painted before delivery."
+     },
+     "companies": [
+      {
+       "id": "2023",
+       "role": {
+        "zh": "生產鍍鋅、鋁鋅、鋅鋁鎂與烤漆鋼捲",
+        "en": "Makes zinc, aluminum-zinc, zinc-aluminum-magnesium coated and prepainted coil"
+       },
+       "src": [
+        "a24"
+       ]
+      },
+      {
+       "id": "2029",
+       "role": {
+        "zh": "小港廠做冷軋、鍍鋅與烤漆鋼捲",
+        "en": "Xiaogang plant producing cold-rolled, galvanized and prepainted coil"
+       },
+       "src": [
+        "a25",
+        "a26"
+       ]
+      },
+      {
+       "id": "9907",
+       "role": {
+        "zh": "軋超薄鋼片、鍍錫成馬口鐵，再製成金屬罐",
+        "en": "Rolls thin sheet, tin-plates it and forms it into metal cans"
+       },
+       "src": [
+        "a27",
+        "a28"
+       ]
+      },
+      {
+       "id": "BSL.AX",
+       "role": {
+        "zh": "澳洲公司，做建築用的金屬鍍層與彩塗鋼品",
+        "en": "Australian maker of metal-coated and painted steel for construction"
+       },
+       "src": [
+        "a29"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stainless-special",
+   "name": {
+    "zh": "不鏽鋼與特殊鋼",
+    "en": "Stainless and special steels"
+   },
+   "summary": {
+    "zh": "在鋼裡加入鉻、鎳、鉬等元素，可換來耐蝕、耐熱、耐磨或高強度。這類鋼的成分範圍較嚴，熔煉之後常需再精煉。",
+    "en": "Adding elements such as chromium, nickel and molybdenum gives corrosion, heat or wear resistance and strength. Tight chemistry often calls for further refining after melting."
+   },
+   "segments": [
+    {
+     "id": "stainless",
+     "name": {
+      "zh": "不鏽鋼",
+      "en": "Stainless steel"
+     },
+     "note": {
+      "zh": "鉻含量約一成以上的鋼，表面形成很薄的氧化膜，因此不易生鏽。300系多含鎳，400系多不含鎳。",
+      "en": "Steel with roughly a tenth or more chromium forms a thin oxide film that resists rust. 300-series grades usually contain nickel; 400-series usually do not."
+     },
+     "companies": [
+      {
+       "id": "9957",
+       "role": {
+        "zh": "煉鋼、熱軋到冷軋一貫的不鏽鋼廠，用大量廢鋼",
+        "en": "Integrated stainless mill, from scrap-rich melting to hot and cold rolling"
+       },
+       "src": [
+        "a30"
+       ]
+      },
+      {
+       "id": "2035",
+       "role": {
+        "zh": "產不鏽鋼鋼胚、厚板與熱軋、冷軋鋼捲",
+        "en": "Produces stainless semis, heavy plate and hot- and cold-rolled coil"
+       },
+       "src": [
+        "a31"
+       ]
+      },
+      {
+       "id": "1605",
+       "role": {
+        "zh": "產不鏽鋼盤元、棒材、無縫鋼管與鋼捲",
+        "en": "Makes stainless wire rod, bar, seamless pipe and coil"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "OUT1V.HE",
+       "role": {
+        "zh": "芬蘭不鏽鋼公司，供應多種不鏽鋼系列",
+        "en": "Finnish stainless steel producer with a range of grade families"
+       },
+       "src": [
+        "a33"
+       ]
+      },
+      {
+       "id": "ACX.MC",
+       "role": {
+        "zh": "西班牙集團，生產不鏽鋼與高性能合金",
+        "en": "Spanish group producing stainless steel and high-performance alloys"
+       },
+       "src": [
+        "a34"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "alloy-steel",
+     "name": {
+      "zh": "合金鋼與工具鋼",
+      "en": "Alloy and tool steels"
+     },
+     "note": {
+      "zh": "工具鋼用於模具與刀具，軸承鋼用於滾動軸承。鍛造是加熱後捶壓成形，讓組織更緻密。",
+      "en": "Tool steel is used for dies and cutters, bearing steel for rolling bearings. Forging hammers or presses hot metal into shape and densifies it."
+     },
+     "companies": [
+      {
+       "id": "5009",
+       "role": {
+        "zh": "35噸電弧爐熔煉特殊鋼，經重熔或鍛造製成棒材",
+        "en": "Melts special steels in a 35-ton arc furnace, then remelts or forges them into bar"
+       },
+       "src": [
+        "a35",
+        "a76"
+       ]
+      },
+      {
+       "id": "5471.T",
+       "role": {
+        "zh": "日本特殊鋼廠，產結構鋼、工具鋼與超合金",
+        "en": "Japanese specialty steelmaker: structural steel, tool steel and superalloys"
+       },
+       "src": [
+        "a36"
+       ]
+      },
+      {
+       "id": "VOE.VI",
+       "role": {
+        "zh": "奧地利鋼鐵集團，產品含工具鋼與特殊型鋼",
+        "en": "Austrian steel group whose products include tool steel and special sections"
+       },
+       "src": [
+        "a37"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "processing",
+   "name": {
+    "zh": "裁剪加工與鋼管",
+    "en": "Service centers and steel pipe"
+   },
+   "summary": {
+    "zh": "鋼廠出貨的多是大捲或大板，使用者要的尺寸各不相同。裁剪中心負責切成需要的寬度與長度；製管廠把鋼帶捲成管狀再銲接。",
+    "en": "Mills ship large coils and plates, while users need many sizes. Service centers cut to width and length; pipe mills form strip into tubes and weld them."
+   },
+   "segments": [
+    {
+     "id": "service-center",
+     "name": {
+      "zh": "裁剪與通路",
+      "en": "Cutting and distribution"
+     },
+     "note": {
+      "zh": "分條是把寬鋼捲剪成多條窄鋼帶；矯平是把捲過的鋼板壓平再裁成片。",
+      "en": "Slitting cuts a wide coil into narrow strips. Leveling flattens coiled steel before it is cut into sheets."
+     },
+     "companies": [
+      {
+       "id": "2010",
+       "role": {
+        "zh": "汐止廠把鋼捲矯平裁片、分條，供製造與建築業",
+        "en": "Levels, cuts and slits coil at its Xizhi plant for manufacturers and builders"
+       },
+       "src": [
+        "a38"
+       ]
+      },
+      {
+       "id": "2031",
+       "role": {
+        "zh": "鋼鐵物流中心，備料並代客裁剪鋼板",
+        "en": "Steel distribution center that stocks material and cuts plate to order"
+       },
+       "src": [
+        "a39",
+        "a40"
+       ]
+      },
+      {
+       "id": "2032",
+       "role": {
+        "zh": "不鏽鋼裁切分條，另做花紋止滑板與鏡面板",
+        "en": "Cuts and slits stainless and makes checkered and mirror-finish sheet"
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "2069",
+       "role": {
+        "zh": "不鏽鋼捲分條、定尺裁切與表面研磨",
+        "en": "Slits stainless coil, cuts to length and polishes surfaces"
+       },
+       "src": [
+        "a42"
+       ]
+      },
+      {
+       "id": "RS",
+       "role": {
+        "zh": "美國金屬通路商，供貨並提供切割等加值加工",
+        "en": "US metals distributor that also provides value-added processing"
+       },
+       "src": [
+        "a43"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pipe",
+     "name": {
+      "zh": "鋼管",
+      "en": "Steel pipe"
+     },
+     "note": {
+      "zh": "焊接管由鋼帶或鋼板捲成圓再銲合；潛弧焊是銲接電弧埋在粉狀銲劑下的方法，常用於大口徑管。",
+      "en": "Welded pipe is formed from strip or plate and joined. Submerged arc welding hides the arc under granular flux and is common for large diameters."
+     },
+     "companies": [
+      {
+       "id": "2020",
+       "role": {
+        "zh": "產鍍鋅鋼管、不鏽鋼管，也做液冷機櫃分歧管",
+        "en": "Makes galvanized and stainless pipe, plus liquid-cooling rack manifolds"
+       },
+       "src": [
+        "a44"
+       ]
+      },
+      {
+       "id": "2030",
+       "role": {
+        "zh": "生產不鏽鋼配管與機械構造用不鏽鋼管",
+        "en": "Makes stainless piping and stainless tube for machine structures"
+       },
+       "src": [
+        "a45"
+       ]
+      },
+      {
+       "id": "2034",
+       "role": {
+        "zh": "做不鏽鋼焊接鋼管，也裁切不鏽鋼板捲",
+        "en": "Makes welded stainless pipe and cuts stainless coil and sheet"
+       },
+       "src": [
+        "a46"
+       ]
+      },
+      {
+       "id": "2008",
+       "role": {
+        "zh": "產鍍鋅管、油氣輸送管與潛弧焊大口徑鋼管",
+        "en": "Makes galvanized pipe, API line pipe and large submerged-arc-welded pipe"
+       },
+       "src": [
+        "a47"
+       ]
+      },
+      {
+       "id": "TS",
+       "role": {
+        "zh": "供應能源產業用的鋼管與相關服務",
+        "en": "Supplies pipe and related services to the energy industry"
+       },
+       "src": [
+        "a48"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wire-fastener",
+   "name": {
+    "zh": "線材與扣件",
+    "en": "Wire rod and fasteners"
+   },
+   "summary": {
+    "zh": "盤元是捲成圈的熱軋細圓鋼。經酸洗去除鏽皮、抽線到指定粗細、熱處理後，可做成螺絲、螺帽、鋼線與鋼纜。",
+    "en": "Wire rod is hot-rolled round steel in coils. After pickling to remove scale, drawing to size and heat treatment, it becomes screws, nuts, wire and rope."
+   },
+   "segments": [
+    {
+     "id": "wire-rod",
+     "name": {
+      "zh": "線材加工與鋼線鋼纜",
+      "en": "Wire processing, wire and rope"
+     },
+     "note": {
+      "zh": "抽線是讓線材穿過模具而變細；球化退火是一種熱處理，讓鋼變軟，方便冷打成形。預力鋼線是先拉緊、讓混凝土受壓的高強度鋼線；鋼絞線由多根鋼線絞成。",
+      "en": "Drawing pulls wire through a die to make it thinner. Spheroidizing annealing softens steel so it can be cold headed. Prestressing wire is high-strength wire tensioned to keep concrete in compression; strand is several wires twisted together."
+     },
+     "companies": [
+      {
+       "id": "2073",
+       "role": {
+        "zh": "盤元加工廠，做酸洗與抽線，以客戶來料代工為主",
+        "en": "Pickles and draws wire rod, mostly toll-processing customers’ material"
+       },
+       "src": [
+        "a49",
+        "a50"
+       ]
+      },
+      {
+       "id": "2017",
+       "role": {
+        "zh": "產熱軋盤元、球化退火線材與鍍鋅鐵線",
+        "en": "Produces hot-rolled wire rod, spheroidize-annealed wire and galvanized wire"
+       },
+       "src": [
+        "a51"
+       ]
+      },
+      {
+       "id": "2033",
+       "role": {
+        "zh": "產預力鋼線與鋼絞線，用於預力混凝土",
+        "en": "Makes prestressing wire and strand used in prestressed concrete"
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "5016",
+       "role": {
+        "zh": "產鋼纜與鍍鋅鋼絞線，含電梯、吊橋用鋼纜",
+        "en": "Makes wire rope and galvanized strand, including elevator and bridge ropes"
+       },
+       "src": [
+        "a53"
+       ]
+      },
+      {
+       "id": "BEKB.BR",
+       "role": {
+        "zh": "比利時公司，專長是鋼線加工與表面鍍層",
+        "en": "Belgian company focused on steel wire transformation and coating"
+       },
+       "src": [
+        "a54"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fastener",
+     "name": {
+      "zh": "螺絲、螺帽與扣件",
+      "en": "Screws, nuts and fasteners"
+     },
+     "note": {
+      "zh": "扣件是把零件鎖在一起的小元件。冷打是在常溫下把線材打出頭部與外形，再加工出螺紋。",
+      "en": "Fasteners hold parts together. Cold heading forms the head and shape at room temperature before threads are made."
+     },
+     "companies": [
+      {
+       "id": "2012",
+       "role": {
+        "zh": "產汽車、鐵路、建築扣件，也生產球化線材",
+        "en": "Makes automotive, rail and construction fasteners, plus spheroidized wire"
+       },
+       "src": [
+        "a55"
+       ]
+      },
+      {
+       "id": "5007",
+       "role": {
+        "zh": "冷鍛螺帽一貫製造，從抽線到熱處理、表面處理",
+        "en": "Integrated cold-forged nut production, from wire drawing to heat and surface treatment"
+       },
+       "src": [
+        "a56"
+       ]
+      },
+      {
+       "id": "5015",
+       "role": {
+        "zh": "生產不鏽鋼小螺絲與不鏽鋼線材",
+        "en": "Makes small stainless screws and stainless wire"
+       },
+       "src": [
+        "a57"
+       ]
+      },
+      {
+       "id": "2065",
+       "role": {
+        "zh": "產鑽尾、石膏板與塑合板等建築用螺絲",
+        "en": "Makes self-drilling, drywall and chipboard screws for construction"
+       },
+       "src": [
+        "a58"
+       ]
+      },
+      {
+       "id": "8349",
+       "role": {
+        "zh": "車用扣件廠，供應汽車廠與一線車用系統商",
+        "en": "Automotive fastener maker supplying carmakers and tier-one system suppliers"
+       },
+       "src": [
+        "a59"
+       ]
+      },
+      {
+       "id": "5011",
+       "role": {
+        "zh": "主力是內、外六角頭螺栓與六角螺帽",
+        "en": "Focuses on hex head bolts, socket screws and hex nuts"
+       },
+       "src": [
+        "a60"
+       ]
+      },
+      {
+       "id": "3004",
+       "role": {
+        "zh": "做航空引擎等級的航太扣件，通過GE與Safran認證",
+        "en": "Makes aerospace fasteners approved by GE and Safran"
+       },
+       "src": [
+        "a61"
+       ]
+      },
+      {
+       "id": "FII.PA",
+       "role": {
+        "zh": "法國集團，供應航太與汽車用的組裝固定件",
+        "en": "French group supplying fasteners and assembly parts for aerospace and cars"
+       },
+       "src": [
+        "a62"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "name": {
+    "zh": "鋼結構與應用",
+    "en": "Steel structures and applications"
+   },
+   "summary": {
+    "zh": "型鋼與鋼板在鋼構廠切割、鑽孔、銲接，運到工地吊裝鎖合，成為大樓、橋梁與廠房的骨架。鋼廠本身的爐子和軋機，也要靠專門的設備商建造。",
+    "en": "Sections and plate are cut, drilled and welded in fabrication shops, then erected on site as frames for buildings, bridges and plants. Mills themselves rely on dedicated plant builders."
+   },
+   "segments": [
+    {
+     "id": "steel-structure",
+     "name": {
+      "zh": "鋼結構製造",
+      "en": "Structural steel fabrication"
+     },
+     "note": {
+      "zh": "鋼構廠依設計圖把型鋼、鋼板做成柱、梁與接頭；箱型柱是四片鋼板銲成的中空方柱。",
+      "en": "Fabricators turn sections and plate into columns, beams and joints. A box column is a hollow square column welded from four plates."
+     },
+     "companies": [
+      {
+       "id": "2013",
+       "role": {
+        "zh": "把鋼材做成高樓、橋梁鋼構與石化管架",
+        "en": "Turns steel into high-rise and bridge frames and petrochemical pipe racks"
+       },
+       "src": [
+        "a63"
+       ]
+      },
+      {
+       "id": "9958",
+       "role": {
+        "zh": "以鋼骨結構承作大跨度科技廠房與公共工程",
+        "en": "Builds long-span structural steel for tech plants and public works"
+       },
+       "src": [
+        "a64"
+       ]
+      },
+      {
+       "id": "2211",
+       "role": {
+        "zh": "鋼材切割、電銲、噴砂，做成鋼構件",
+        "en": "Cuts, welds and blast-cleans steel into structural members"
+       },
+       "src": [
+        "a65"
+       ]
+      },
+      {
+       "id": "SFR.L",
+       "role": {
+        "zh": "英國鋼結構公司，承作建築鋼骨工程",
+        "en": "UK structural steelwork group building steel frames"
+       },
+       "src": [
+        "a66"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mill-equipment",
+     "name": {
+      "zh": "鋼廠設備",
+      "en": "Mill equipment"
+     },
+     "note": {
+      "zh": "包含高爐、轉爐、電爐、連鑄機與軋機。短流程鋼廠指從電爐熔廢鋼，經連鑄到軋延的緊湊配置。",
+      "en": "Includes blast furnaces, converters, electric furnaces, casters and rolling mills. A mini-mill links scrap melting, casting and rolling compactly."
+     },
+     "companies": [
+      {
+       "id": "csmc",
+       "role": {
+        "zh": "承製高爐、轉爐、連鑄機與盛鋼桶等鋼廠設備",
+        "en": "Builds blast furnaces, converters, casters, ladles and other mill equipment"
+       },
+       "src": [
+        "a67"
+       ]
+      },
+      {
+       "id": "sms-group",
+       "role": {
+        "zh": "德國設備商，做鋼鐵等金屬的鑄造與軋延廠",
+        "en": "German plant builder for casting and rolling steel and other metals"
+       },
+       "src": [
+        "a68"
+       ]
+      },
+      {
+       "id": "DAN.MI",
+       "role": {
+        "zh": "義大利設備商，2025年簽約為SSAB建短流程鋼廠",
+        "en": "Italian plant builder contracted in 2025 to supply SSAB’s new mini-mill"
+       },
+       "src": [
+        "a69"
+       ]
+      },
+      {
+       "id": "primetals",
+       "role": {
+        "zh": "提供轉爐、電弧爐與不鏽鋼精煉爐等煉鋼廠技術",
+        "en": "Supplies converter, electric arc furnace and stainless refining plants"
+       },
+       "src": [
+        "a70"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "台灣粗鋼：高爐轉爐約六成、電爐約四成",
+    "en": "Taiwan crude steel: about 60% converter, 40% electric"
+   },
+   "text": {
+    "zh": "世界鋼鐵協會統計，台灣2025年粗鋼產量1,720萬噸，轉爐占60.3%、電爐占39.7%；同年全球電爐占比為30.3%。",
+    "en": "According to worldsteel, Taiwan made 17.2 million metric tons of crude steel in 2025: 60.3% by converter and 39.7% by electric furnace. The global electric share was 30.3%."
+   },
+   "src": [
+    "a71"
+   ]
+  },
+  {
+   "title": {
+    "zh": "電爐的排碳，也看電從哪裡來",
+    "en": "Electric furnace emissions also depend on the power"
+   },
+   "text": {
+    "zh": "電爐少了高爐煉鐵的步驟，但很耗電。經濟部公告114年度（2025年）公用售電業電力排碳係數為每度0.467公斤二氧化碳當量，產業電力排碳係數為0.466公斤。",
+    "en": "Electric furnaces skip blast furnace ironmaking but use much power. For 2025, Taiwan’s utility grid factor was 0.467 kg CO2e per kWh, and the industrial power factor 0.466."
+   },
+   "src": [
+    "a72"
+   ]
+  },
+  {
+   "title": {
+    "zh": "歐盟碳邊境機制已進入正式階段",
+    "en": "The EU carbon border mechanism is now in force"
+   },
+   "text": {
+    "zh": "歐盟碳邊境調整機制（CBAM）自2026年1月1日起實施正式制度，鋼鐵是適用產業之一：進口商須依貨品製造過程的內含碳排購買並繳交憑證。",
+    "en": "The EU Carbon Border Adjustment Mechanism entered its definitive regime on 1 January 2026. Iron and steel are covered, and importers must surrender certificates for embedded emissions."
+   },
+   "src": [
+    "a73"
+   ]
+  },
+  {
+   "title": {
+    "zh": "爐石與集塵灰有下一站",
+    "en": "Slag and dust move on to a second use"
+   },
+   "text": {
+    "zh": "高爐爐石經水淬、研磨後成為爐石粉，可與水泥混合使用；煉鋼集塵灰含鋅，鋼聯用旋轉窯回收粗氧化鋅，官網標示年產5至6萬噸。",
+    "en": "Water-quenched and ground blast furnace slag can be blended with cement. Steelmaking dust holds zinc; Taiwan Steel Union states it recovers 50,000 to 60,000 metric tons of crude zinc oxide a year."
+   },
+   "src": [
+    "a6",
+    "a7"
+   ]
+  },
+  {
+   "title": {
+    "zh": "建築用鋼看的不只強度",
+    "en": "Building steel is about more than strength"
+   },
+   "text": {
+    "zh": "耐震結構希望鋼材受力後能伸長變形、好銲接。東和鋼鐵供應CNS SN400YB耐震H型鋼；中龍表示已開發SM570M高強度耐震鋼材並用於高樓案。",
+    "en": "Seismic frames need steel that can deform and weld well. Tung Ho supplies CNS SN400YB H-beams, and Dragon Steel says its SM570M high-strength seismic steel is used in high-rise projects."
+   },
+   "src": [
+    "a14",
+    "a11"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "Vale: Mining, Logistics, and Energy",
+   "publisher": "Vale",
+   "url": "https://vale.com/",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "Iron Ore",
+   "publisher": "Rio Tinto",
+   "url": "https://www.riotinto.com/en/products/iron-ore",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "GrafTech: graphite electrodes",
+   "publisher": "GrafTech",
+   "url": "https://www.graftech.com/",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "Graphite Electrodes",
+   "publisher": "Tokai Carbon",
+   "url": "https://www.tokaicarbon.co.jp/en/products/graphite/",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "What we do",
+   "publisher": "RHI Magnesita",
+   "url": "https://ir.rhimagnesita.com/about/what-we-do/",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "爐石粉及高爐水泥",
+   "publisher": "中聯資源",
+   "url": "https://www.chc.com.tw/product_1.html",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "粗氧化鋅",
+   "publisher": "台灣鋼聯",
+   "url": "https://www.tsutw.com.tw/%E7%94%A2%E5%93%81%E8%88%87%E6%9C%8D%E5%8B%99/%E7%B2%97%E6%B0%A7%E5%8C%96%E9%8B%85/",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "公司簡介（主要產品與煤焦油、輕油加工產能）",
+   "publisher": "中鋼碳素化學",
+   "url": "https://www.cscc.com.tw/about.htm",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "高爐作業說明",
+   "publisher": "中鋼公司",
+   "url": "https://www.csc.com.tw/csc/pd/prs03.htm",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "煉鋼作業說明",
+   "publisher": "中鋼公司",
+   "url": "https://www.csc.com.tw/csc/pd/prs04.htm",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "產品與服務：H型鋼與窄幅鋼板",
+   "publisher": "中龍鋼鐵",
+   "url": "https://www.dragonsteel.com.tw/pro/pro_h.html",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "Formosa to fire up second furnace at Vietnam plant（2018-05-18）",
+   "publisher": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2018/05/18/2003693267",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "About Nippon Steel",
+   "publisher": "Nippon Steel",
+   "url": "https://www.nipponsteel.com/en/company/",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "型鋼產品概述",
+   "publisher": "東和鋼鐵",
+   "url": "https://www.tunghosteel.com/Product/Intro/2",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "公司簡介（各廠產品分工）",
+   "publisher": "東和鋼鐵",
+   "url": "https://www.tunghosteel.com/about/intro",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "東和鋼鐵首頁（電爐煉鋼說明）",
+   "publisher": "東和鋼鐵",
+   "url": "https://www.tunghosteel.com/",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "豐興鋼鐵 打造台製造業材料根基",
+   "publisher": "1111 產經新聞網",
+   "url": "https://www.1111.com.tw/news/jobns/168131",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "公司簡介與沿革",
+   "publisher": "海光企業",
+   "url": "https://www.haikwang.com.tw/h/about?key=986075855303&cont=196190",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "鋼鐵製造流程",
+   "publisher": "威致鋼鐵",
+   "url": "http://www.weichih.com.tw/technology.php",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "產品介紹：鋼筋",
+   "publisher": "威致鋼鐵",
+   "url": "http://www.weichih.com.tw/products.php?pid=9",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "How to Make Steel: Blast Furnace vs. Electric Arc Furnace",
+   "publisher": "Nucor",
+   "url": "https://nucor.com/article/how-to-make-steel-blast-furnace-vs-electric-arc-furnace/",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "產品製造",
+   "publisher": "中鴻鋼鐵",
+   "url": "https://www.chsteel.com.tw/pr/pro.html",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "Cleveland-Cliffs",
+   "publisher": "Cleveland-Cliffs",
+   "url": "https://www.clevelandcliffs.com/",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "企業概要介紹",
+   "publisher": "燁輝企業",
+   "url": "https://www.yiehphui.com.tw/content.php?id=AR201211300018",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "盛餘公司基本資料（主要經營業務）",
+   "publisher": "鉅亨網",
+   "url": "https://www.cnyes.com/twstock/2029/company/profile",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "盛餘集團首頁（產品類別）",
+   "publisher": "盛餘",
+   "url": "https://www.shengyusteel.com/",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "馬口鐵產品",
+   "publisher": "統一實業",
+   "url": "https://www.tonyi.com.tw/show_products.php?id=6",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "產品介紹",
+   "publisher": "統一實業",
+   "url": "https://www.tonyi.com.tw/products.php",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "Our Company",
+   "publisher": "BlueScope",
+   "url": "https://www.bluescope.com/our-company",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "公司介紹",
+   "publisher": "燁聯鋼鐵",
+   "url": "https://www.yusco.com.tw/yu_web_m/GoToYU.aspx?Page=AboutUs",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "產品介紹",
+   "publisher": "唐榮鐵工廠",
+   "url": "https://www.tangeng.com.tw/pro_des.html",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "不銹鋼事業",
+   "publisher": "華新麗華",
+   "url": "https://www.walsin.com/our-business/stainless-steel/",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "About Outokumpu",
+   "publisher": "Outokumpu",
+   "url": "https://www.outokumpu.com/en/about",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "Acerinox | Stainless steel and advanced alloys",
+   "publisher": "Acerinox",
+   "url": "https://www.acerinox.com/en/",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "生產製造能力（熔煉、二次重熔、鍛造）",
+   "publisher": "榮剛材料科技",
+   "url": "https://www.gmtc.com.tw/tw/capability/manufacturing",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "Products",
+   "publisher": "Daido Steel",
+   "url": "https://www.daido.co.jp/en/products/",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "Group overview",
+   "publisher": "voestalpine",
+   "url": "https://www.voestalpine.com/group/en/group/overview/",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "鋼板事業部簡介",
+   "publisher": "春源鋼鐵",
+   "url": "https://www.cysco.com.tw/businessdepartmentintroduction-01",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "新光鋼鐵首頁",
+   "publisher": "新光鋼鐵",
+   "url": "https://www.hkssteel.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "鋼板客製化裁剪加工服務",
+   "publisher": "新光鋼鐵",
+   "url": "https://www.hkssteel.com.tw/ser_page07.html",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "新鋼工業首頁（服務項目）",
+   "publisher": "新鋼工業",
+   "url": "https://www.sinkang.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "YCSS: Services",
+   "publisher": "運錩",
+   "url": "https://www.yuenchang.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "Reliance, Inc.",
+   "publisher": "Reliance",
+   "url": "https://www.reliance.com/",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "產品服務",
+   "publisher": "美亞鋼管",
+   "url": "https://www.mayer.com.tw/zh-tw/product",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "彰源企業首頁",
+   "publisher": "彰源企業",
+   "url": "https://www.froch.com.tw/TCHI/index.html",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "允強公司基本資料（主要經營業務）",
+   "publisher": "鉅亨網",
+   "url": "https://www.cnyes.com/twstock/2034/company/profile",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "高興昌鋼鐵首頁（主要產品）",
+   "publisher": "高興昌鋼鐵",
+   "url": "http://www.khc.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "Tenaris",
+   "publisher": "Tenaris",
+   "url": "https://www.tenaris.com/en/",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "雄順金屬首頁（公司簡介）",
+   "publisher": "雄順金屬",
+   "url": "https://www.ssmc.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "線材盤元族群添生力軍，雄順6月上櫃掛牌",
+   "publisher": "Yahoo奇摩股市",
+   "url": "https://tw.stock.yahoo.com/news/%E7%B7%9A%E6%9D%90%E7%9B%A4%E5%85%83%E6%97%8F%E7%BE%A4%E6%B7%BB%E7%94%9F%E5%8A%9B%E8%BB%8D-%E9%9B%84%E9%A0%866%E6%9C%88%E4%B8%8A%E6%AB%83%E6%8E%9B%E7%89%8C-075839290.html",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "官田鋼鐵首頁",
+   "publisher": "官田鋼鐵",
+   "url": "https://www.quintain.com.tw/zh-TW",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "佳大世界首頁（產品）",
+   "publisher": "佳大世界",
+   "url": "http://www.ctworld.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "產品介紹",
+   "publisher": "松和工業",
+   "url": "https://www.songho.com/",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "Bekaert: steel wire transformation and coatings",
+   "publisher": "Bekaert",
+   "url": "https://www.bekaert.com/en",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "公司簡介",
+   "publisher": "春雨集團",
+   "url": "https://www.chunyu.com.tw/company-profile/",
+   "checked": "2026-12-27"
+  },
+  "a56": {
+   "title": "產品介紹：螺帽",
+   "publisher": "三星科技",
+   "url": "https://www.sanshing.com.tw/nut.html",
+   "checked": "2026-12-27"
+  },
+  "a57": {
+   "title": "華祺工業首頁",
+   "publisher": "華祺工業",
+   "url": "https://www.rodex.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a58": {
+   "title": "Sheh Fung Screws",
+   "publisher": "世豐螺絲",
+   "url": "https://www.shehfung.com/",
+   "checked": "2026-12-27"
+  },
+  "a59": {
+   "title": "恒耀國際首頁（公司介紹）",
+   "publisher": "恒耀國際",
+   "url": "https://www.qst.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a60": {
+   "title": "久陽精密首頁",
+   "publisher": "久陽精密",
+   "url": "https://www.ofco.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a61": {
+   "title": "豐達科首頁",
+   "publisher": "豐達科技",
+   "url": "https://www.nafco.com.tw/home/",
+   "checked": "2026-12-27"
+  },
+  "a62": {
+   "title": "LISI Group",
+   "publisher": "LISI",
+   "url": "https://www.lisi-group.com/fr/index.html",
+   "checked": "2026-12-27"
+  },
+  "a63": {
+   "title": "公司簡介",
+   "publisher": "中鋼結構",
+   "url": "https://www.cssc.com.tw/company/index.htm",
+   "checked": "2026-12-27"
+  },
+  "a64": {
+   "title": "公司簡介",
+   "publisher": "世紀鋼構",
+   "url": "https://www.century.com.tw/tw/about/1/",
+   "checked": "2026-12-27"
+  },
+  "a65": {
+   "title": "公司基本資料",
+   "publisher": "長榮鋼鐵",
+   "url": "https://www.evergreennet.com/customPage/%E5%85%AC%E5%8F%B8%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99",
+   "checked": "2026-12-27"
+  },
+  "a66": {
+   "title": "About Severfield",
+   "publisher": "Severfield",
+   "url": "https://www.severfield.com/about",
+   "checked": "2026-12-27"
+  },
+  "a67": {
+   "title": "鋼鐵廠設備",
+   "publisher": "中鋼機械",
+   "url": "https://www.csmc.com.tw/tw/Products/IronFactory",
+   "checked": "2026-12-27"
+  },
+  "a68": {
+   "title": "Plants",
+   "publisher": "SMS group",
+   "url": "https://www.sms-group.com/plants",
+   "checked": "2026-12-27"
+  },
+  "a69": {
+   "title": "Danieli to Supply SSAB’s New Green Mini-Mill（2025-06-10）",
+   "publisher": "AIST",
+   "url": "https://www.aist.org/danieli-to-supply-ssab%E2%80%99s-new-green-mini-mill",
+   "checked": "2026-12-27"
+  },
+  "a70": {
+   "title": "Steelmaking",
+   "publisher": "Primetals Technologies",
+   "url": "https://www.primetals.com/en/portfolio/solutions/steelmaking/",
+   "checked": "2026-12-27"
+  },
+  "a71": {
+   "title": "World Steel in Figures 2026",
+   "publisher": "World Steel Association",
+   "url": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+   "checked": "2026-12-27"
+  },
+  "a72": {
+   "title": "能源署公布114年度公用售電業電力排碳係數",
+   "publisher": "經濟部",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=122891",
+   "checked": "2026-12-27"
+  },
+  "a73": {
+   "title": "Carbon Border Adjustment Mechanism",
+   "publisher": "European Commission",
+   "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
+   "checked": "2026-12-27"
+  },
+  "a74": {
+   "title": "豐興鋼筋加工廠與煉軋合一作業報導（2026-07-29）",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260729700239-439901",
+   "checked": "2026-12-27"
+  },
+  "a75": {
+   "title": "中鋼公司 113 年度合併財務報告（子公司中鴻鋼鐵）",
+   "publisher": "中國鋼鐵股份有限公司",
+   "url": "https://www.csc.com.tw/csc/ss/fin/pdf/fin_report113_Q4.pdf",
+   "checked": "2026-12-27"
+  },
+  "a76": {
+   "title": "產品專區（不銹鋼、工具鋼、高速鋼、低合金鋼棒材）",
+   "publisher": "榮剛材料科技",
+   "url": "https://www.gmtc.com.tw/tw/product",
+   "checked": "2026-12-27"
+  },
+  "a77": {
+   "title": "公司簡介（台南官田煉軋一貫廠與產品）",
+   "publisher": "威致鋼鐵",
+   "url": "http://www.weichih.com.tw/about.php",
+   "checked": "2026-12-27"
+  }
+ }
+}

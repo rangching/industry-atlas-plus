@@ -1,0 +1,684 @@
+[
+ {
+  "id": "9930",
+  "name": {
+   "zh": "中聯資源",
+   "en": "CHC Resources"
+  },
+  "market": "TWSE",
+  "ticker": "9930",
+  "country": "TW",
+  "url": "https://www.chc.com.tw"
+ },
+ {
+  "id": "6581",
+  "name": {
+   "zh": "鋼聯",
+   "en": "Taiwan Steel Union"
+  },
+  "market": "TWSE",
+  "ticker": "6581",
+  "country": "TW",
+  "url": "https://www.tsutw.com.tw"
+ },
+ {
+  "id": "1723",
+  "name": {
+   "zh": "中碳",
+   "en": "China Steel Chemical"
+  },
+  "market": "TWSE",
+  "ticker": "1723",
+  "country": "TW",
+  "url": "https://www.cscc.com.tw"
+ },
+ {
+  "id": "VALE",
+  "name": {
+   "zh": "淡水河谷",
+   "en": "Vale"
+  },
+  "market": "US",
+  "ticker": "VALE",
+  "country": "BR",
+  "url": "https://vale.com"
+ },
+ {
+  "id": "RIO.L",
+  "name": {
+   "zh": "力拓",
+   "en": "Rio Tinto"
+  },
+  "market": "EU",
+  "ticker": "RIO",
+  "country": "GB",
+  "url": "https://www.riotinto.com"
+ },
+ {
+  "id": "EAF",
+  "name": {
+   "zh": "GrafTech",
+   "en": "GrafTech"
+  },
+  "market": "US",
+  "ticker": "EAF",
+  "country": "US",
+  "url": "https://www.graftech.com"
+ },
+ {
+  "id": "5301.T",
+  "name": {
+   "zh": "東海碳素",
+   "en": "Tokai Carbon"
+  },
+  "market": "JP",
+  "ticker": "5301",
+  "country": "JP",
+  "url": "https://www.tokaicarbon.co.jp"
+ },
+ {
+  "id": "RHIM.L",
+  "name": {
+   "zh": "RHI Magnesita",
+   "en": "RHI Magnesita"
+  },
+  "market": "EU",
+  "ticker": "RHIM",
+  "country": "AT",
+  "url": "https://www.rhimagnesita.com"
+ },
+ {
+  "id": "2002",
+  "name": {
+   "zh": "中鋼",
+   "en": "China Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2002",
+  "country": "TW",
+  "url": "https://www.csc.com.tw"
+ },
+ {
+  "id": "dragon-steel",
+  "name": {
+   "zh": "中龍鋼鐵",
+   "en": "Dragon Steel"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.dragonsteel.com.tw"
+ },
+ {
+  "id": "formosa-ha-tinh",
+  "name": {
+   "zh": "台塑河靜鋼鐵",
+   "en": "Formosa Ha Tinh Steel"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "VN",
+  "url": "https://www.fhs.com.vn"
+ },
+ {
+  "id": "5401.T",
+  "name": {
+   "zh": "日本製鐵",
+   "en": "Nippon Steel"
+  },
+  "market": "JP",
+  "ticker": "5401.T",
+  "country": "JP",
+  "url": "https://www.nipponsteel.com"
+ },
+ {
+  "id": "2006",
+  "name": {
+   "zh": "東和鋼鐵",
+   "en": "Tung Ho Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2006",
+  "country": "TW",
+  "url": "https://www.tunghosteel.com"
+ },
+ {
+  "id": "2015",
+  "name": {
+   "zh": "豐興",
+   "en": "Feng Hsin Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2015",
+  "country": "TW",
+  "url": "https://www.fenghsin.com.tw"
+ },
+ {
+  "id": "2038",
+  "name": {
+   "zh": "海光",
+   "en": "Hai Kwang Enterprise"
+  },
+  "market": "TWSE",
+  "ticker": "2038",
+  "country": "TW",
+  "url": "https://www.haikwang.com.tw"
+ },
+ {
+  "id": "2028",
+  "name": {
+   "zh": "威致",
+   "en": "Wei Chih Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2028",
+  "country": "TW",
+  "url": "http://www.weichih.com.tw"
+ },
+ {
+  "id": "NUE",
+  "name": {
+   "zh": "Nucor",
+   "en": "Nucor"
+  },
+  "market": "US",
+  "ticker": "NUE",
+  "country": "US",
+  "url": "https://nucor.com"
+ },
+ {
+  "id": "2014",
+  "name": {
+   "zh": "中鴻",
+   "en": "Chung Hung Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2014",
+  "country": "TW",
+  "url": "https://www.chsteel.com.tw"
+ },
+ {
+  "id": "CLF",
+  "name": {
+   "zh": "Cleveland-Cliffs",
+   "en": "Cleveland-Cliffs"
+  },
+  "market": "US",
+  "ticker": "CLF",
+  "country": "US",
+  "url": "https://www.clevelandcliffs.com"
+ },
+ {
+  "id": "2023",
+  "name": {
+   "zh": "燁輝",
+   "en": "Yieh Phui Enterprise"
+  },
+  "market": "TWSE",
+  "ticker": "2023",
+  "country": "TW",
+  "url": "https://www.yiehphui.com.tw"
+ },
+ {
+  "id": "2029",
+  "name": {
+   "zh": "盛餘",
+   "en": "Sheng Yu Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2029",
+  "country": "TW",
+  "url": "https://www.shengyusteel.com"
+ },
+ {
+  "id": "9907",
+  "name": {
+   "zh": "統一實",
+   "en": "Ton Yi Industrial"
+  },
+  "market": "TWSE",
+  "ticker": "9907",
+  "country": "TW",
+  "url": "https://www.tonyi.com.tw"
+ },
+ {
+  "id": "BSL.AX",
+  "name": {
+   "zh": "BlueScope",
+   "en": "BlueScope"
+  },
+  "market": "OTHER",
+  "ticker": "BSL",
+  "country": "AU",
+  "url": "https://www.bluescope.com"
+ },
+ {
+  "id": "9957",
+  "name": {
+   "zh": "燁聯",
+   "en": "Yieh United Steel"
+  },
+  "market": "ESB",
+  "ticker": "9957",
+  "country": "TW",
+  "url": "https://www.yusco.com.tw"
+ },
+ {
+  "id": "2035",
+  "name": {
+   "zh": "唐榮公司",
+   "en": "Tang Eng Iron Works"
+  },
+  "market": "TPEX",
+  "ticker": "2035",
+  "country": "TW",
+  "url": "https://www.tangeng.com.tw"
+ },
+ {
+  "id": "1605",
+  "name": {
+   "zh": "華新",
+   "en": "Walsin Lihwa"
+  },
+  "market": "TWSE",
+  "ticker": "1605",
+  "country": "TW",
+  "url": "https://www.walsin.com"
+ },
+ {
+  "id": "OUT1V.HE",
+  "name": {
+   "zh": "奧托昆普",
+   "en": "Outokumpu"
+  },
+  "market": "EU",
+  "ticker": "OUT1V",
+  "country": "FI",
+  "url": "https://www.outokumpu.com"
+ },
+ {
+  "id": "ACX.MC",
+  "name": {
+   "zh": "Acerinox",
+   "en": "Acerinox"
+  },
+  "market": "EU",
+  "ticker": "ACX",
+  "country": "ES",
+  "url": "https://www.acerinox.com"
+ },
+ {
+  "id": "5009",
+  "name": {
+   "zh": "榮剛",
+   "en": "Gloria Material Technology"
+  },
+  "market": "TPEX",
+  "ticker": "5009",
+  "country": "TW",
+  "url": "https://www.gmtc.com.tw"
+ },
+ {
+  "id": "5471.T",
+  "name": {
+   "zh": "大同特殊鋼",
+   "en": "Daido Steel"
+  },
+  "market": "JP",
+  "ticker": "5471",
+  "country": "JP",
+  "url": "https://www.daido.co.jp"
+ },
+ {
+  "id": "VOE.VI",
+  "name": {
+   "zh": "奧鋼聯",
+   "en": "voestalpine"
+  },
+  "market": "EU",
+  "ticker": "VOE",
+  "country": "AT",
+  "url": "https://www.voestalpine.com"
+ },
+ {
+  "id": "2010",
+  "name": {
+   "zh": "春源",
+   "en": "Chun Yuan Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2010",
+  "country": "TW",
+  "url": "https://www.cysco.com.tw"
+ },
+ {
+  "id": "2031",
+  "name": {
+   "zh": "新光鋼",
+   "en": "Hsin Kuang Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2031",
+  "country": "TW",
+  "url": "https://www.hkssteel.com.tw"
+ },
+ {
+  "id": "2032",
+  "name": {
+   "zh": "新鋼",
+   "en": "Sinkang Industries"
+  },
+  "market": "TWSE",
+  "ticker": "2032",
+  "country": "TW",
+  "url": "https://www.sinkang.com.tw"
+ },
+ {
+  "id": "2069",
+  "name": {
+   "zh": "運錩",
+   "en": "Yuen Chang Stainless Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2069",
+  "country": "TW",
+  "url": "https://www.yuenchang.com.tw"
+ },
+ {
+  "id": "RS",
+  "name": {
+   "zh": "Reliance",
+   "en": "Reliance"
+  },
+  "market": "US",
+  "ticker": "RS",
+  "country": "US",
+  "url": "https://www.reliance.com"
+ },
+ {
+  "id": "2020",
+  "name": {
+   "zh": "美亞",
+   "en": "Mayer Steel Pipe"
+  },
+  "market": "TWSE",
+  "ticker": "2020",
+  "country": "TW",
+  "url": "https://www.mayer.com.tw"
+ },
+ {
+  "id": "2030",
+  "name": {
+   "zh": "彰源",
+   "en": "Froch Enterprise"
+  },
+  "market": "TWSE",
+  "ticker": "2030",
+  "country": "TW",
+  "url": "https://www.froch.com.tw"
+ },
+ {
+  "id": "2034",
+  "name": {
+   "zh": "允強",
+   "en": "YC Inox"
+  },
+  "market": "TWSE",
+  "ticker": "2034",
+  "country": "TW",
+  "url": "https://www.ycinox.com"
+ },
+ {
+  "id": "2008",
+  "name": {
+   "zh": "高興昌",
+   "en": "Kao Hsing Chang Iron & Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2008",
+  "country": "TW",
+  "url": "http://www.khc.com.tw"
+ },
+ {
+  "id": "TS",
+  "name": {
+   "zh": "Tenaris",
+   "en": "Tenaris"
+  },
+  "market": "US",
+  "ticker": "TS",
+  "country": "LU",
+  "url": "https://www.tenaris.com"
+ },
+ {
+  "id": "2073",
+  "name": {
+   "zh": "雄順",
+   "en": "Syong Shun Metal"
+  },
+  "market": "TPEX",
+  "ticker": "2073",
+  "country": "TW",
+  "url": "https://www.ssmc.com.tw"
+ },
+ {
+  "id": "2017",
+  "name": {
+   "zh": "官田鋼",
+   "en": "Quintain Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2017",
+  "country": "TW",
+  "url": "https://www.quintain.com.tw"
+ },
+ {
+  "id": "2033",
+  "name": {
+   "zh": "佳大",
+   "en": "Chia Ta World"
+  },
+  "market": "TWSE",
+  "ticker": "2033",
+  "country": "TW",
+  "url": "http://www.ctworld.com.tw"
+ },
+ {
+  "id": "5016",
+  "name": {
+   "zh": "松和",
+   "en": "Song Ho Industrial"
+  },
+  "market": "TPEX",
+  "ticker": "5016",
+  "country": "TW",
+  "url": "https://www.songho.com"
+ },
+ {
+  "id": "BEKB.BR",
+  "name": {
+   "zh": "Bekaert",
+   "en": "Bekaert"
+  },
+  "market": "EU",
+  "ticker": "BEKB",
+  "country": "BE",
+  "url": "https://www.bekaert.com"
+ },
+ {
+  "id": "2012",
+  "name": {
+   "zh": "春雨",
+   "en": "Chun Yu Works"
+  },
+  "market": "TWSE",
+  "ticker": "2012",
+  "country": "TW",
+  "url": "https://www.chunyu.com.tw"
+ },
+ {
+  "id": "5007",
+  "name": {
+   "zh": "三星",
+   "en": "San Shing Fastech"
+  },
+  "market": "TWSE",
+  "ticker": "5007",
+  "country": "TW",
+  "url": "https://www.sanshing.com.tw"
+ },
+ {
+  "id": "5015",
+  "name": {
+   "zh": "華祺",
+   "en": "Rodex Fasteners"
+  },
+  "market": "TPEX",
+  "ticker": "5015",
+  "country": "TW",
+  "url": "https://www.rodex.com.tw"
+ },
+ {
+  "id": "2065",
+  "name": {
+   "zh": "世豐",
+   "en": "Sheh Fung Screws"
+  },
+  "market": "TPEX",
+  "ticker": "2065",
+  "country": "TW",
+  "url": "https://www.shehfung.com"
+ },
+ {
+  "id": "8349",
+  "name": {
+   "zh": "恒耀國際",
+   "en": "QST International"
+  },
+  "market": "TPEX",
+  "ticker": "8349",
+  "country": "TW",
+  "url": "https://www.qst.com.tw"
+ },
+ {
+  "id": "5011",
+  "name": {
+   "zh": "久陽",
+   "en": "OFCO Industrial"
+  },
+  "market": "TPEX",
+  "ticker": "5011",
+  "country": "TW",
+  "url": "https://www.ofco.com.tw"
+ },
+ {
+  "id": "3004",
+  "name": {
+   "zh": "豐達科",
+   "en": "NAFCO"
+  },
+  "market": "TWSE",
+  "ticker": "3004",
+  "country": "TW",
+  "url": "https://www.nafco.com.tw"
+ },
+ {
+  "id": "FII.PA",
+  "name": {
+   "zh": "LISI",
+   "en": "LISI"
+  },
+  "market": "EU",
+  "ticker": "FII",
+  "country": "FR",
+  "url": "https://www.lisi-group.com"
+ },
+ {
+  "id": "2013",
+  "name": {
+   "zh": "中鋼構",
+   "en": "China Steel Structure"
+  },
+  "market": "TWSE",
+  "ticker": "2013",
+  "country": "TW",
+  "url": "https://www.cssc.com.tw"
+ },
+ {
+  "id": "9958",
+  "name": {
+   "zh": "世紀鋼",
+   "en": "Century Iron and Steel"
+  },
+  "market": "TWSE",
+  "ticker": "9958",
+  "country": "TW",
+  "url": "https://www.century.com.tw"
+ },
+ {
+  "id": "2211",
+  "name": {
+   "zh": "長榮鋼",
+   "en": "Evergreen Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2211",
+  "country": "TW",
+  "url": "https://www.evergreennet.com"
+ },
+ {
+  "id": "SFR.L",
+  "name": {
+   "zh": "Severfield",
+   "en": "Severfield"
+  },
+  "market": "EU",
+  "ticker": "SFR",
+  "country": "GB",
+  "url": "https://www.severfield.com"
+ },
+ {
+  "id": "csmc",
+  "name": {
+   "zh": "中鋼機械",
+   "en": "China Steel Machinery"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.csmc.com.tw"
+ },
+ {
+  "id": "sms-group",
+  "name": {
+   "zh": "SMS group",
+   "en": "SMS group"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "DE",
+  "url": "https://www.sms-group.com"
+ },
+ {
+  "id": "DAN.MI",
+  "name": {
+   "zh": "Danieli",
+   "en": "Danieli"
+  },
+  "market": "EU",
+  "ticker": "DAN",
+  "country": "IT",
+  "url": "https://www.danieli.com"
+ },
+ {
+  "id": "primetals",
+  "name": {
+   "zh": "Primetals Technologies",
+   "en": "Primetals Technologies"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "GB",
+  "url": "https://www.primetals.com"
+ }
+]
