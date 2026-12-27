@@ -1,0 +1,684 @@
+[
+ {
+  "id": "6505",
+  "name": {
+   "zh": "台塑化",
+   "en": "Formosa Petrochemical"
+  },
+  "market": "TWSE",
+  "ticker": "6505",
+  "country": "TW",
+  "url": "https://www.fpcc.com.tw"
+ },
+ {
+  "id": "cpc-taiwan",
+  "name": {
+   "zh": "台灣中油",
+   "en": "CPC Corporation, Taiwan"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.cpc.com.tw"
+ },
+ {
+  "id": "1326",
+  "name": {
+   "zh": "台化",
+   "en": "Formosa Chemicals & Fibre"
+  },
+  "market": "TWSE",
+  "ticker": "1326",
+  "country": "TW",
+  "url": "https://www.fcfc.com.tw"
+ },
+ {
+  "id": "1314",
+  "name": {
+   "zh": "中石化",
+   "en": "China Petrochemical Development"
+  },
+  "market": "TWSE",
+  "ticker": "1314",
+  "country": "TW",
+  "url": "https://www.cpdc.com.tw"
+ },
+ {
+  "id": "1710",
+  "name": {
+   "zh": "東聯",
+   "en": "Oriental Union Chemical"
+  },
+  "market": "TWSE",
+  "ticker": "1710",
+  "country": "TW",
+  "url": "https://www.oucc.com.tw"
+ },
+ {
+  "id": "1709",
+  "name": {
+   "zh": "和益",
+   "en": "Formosan Union Chemical"
+  },
+  "market": "TWSE",
+  "ticker": "1709",
+  "country": "TW",
+  "url": "https://www.fucc.com.tw"
+ },
+ {
+  "id": "1714",
+  "name": {
+   "zh": "和桐",
+   "en": "Ho Tung Chemical"
+  },
+  "market": "TWSE",
+  "ticker": "1714",
+  "country": "TW",
+  "url": "https://www.htgroup.com.tw"
+ },
+ {
+  "id": "BAS.DE",
+  "name": {
+   "zh": "巴斯夫",
+   "en": "BASF"
+  },
+  "market": "EU",
+  "ticker": "BAS",
+  "country": "DE",
+  "url": "https://www.basf.com"
+ },
+ {
+  "id": "1301",
+  "name": {
+   "zh": "台塑",
+   "en": "Formosa Plastics"
+  },
+  "market": "TWSE",
+  "ticker": "1301",
+  "country": "TW",
+  "url": "https://www.fpc.com.tw"
+ },
+ {
+  "id": "1304",
+  "name": {
+   "zh": "台聚",
+   "en": "USI Corporation"
+  },
+  "market": "TWSE",
+  "ticker": "1304",
+  "country": "TW",
+  "url": "https://www.usife.com.tw"
+ },
+ {
+  "id": "1308",
+  "name": {
+   "zh": "亞聚",
+   "en": "Asia Polymer"
+  },
+  "market": "TWSE",
+  "ticker": "1308",
+  "country": "TW",
+  "url": "https://www.apc.com.tw"
+ },
+ {
+  "id": "LYB",
+  "name": {
+   "zh": "利安德巴塞爾",
+   "en": "LyondellBasell"
+  },
+  "market": "US",
+  "ticker": "LYB",
+  "country": "US",
+  "url": "https://www.lyondellbasell.com"
+ },
+ {
+  "id": "DOW",
+  "name": {
+   "zh": "陶氏",
+   "en": "Dow"
+  },
+  "market": "US",
+  "ticker": "DOW",
+  "country": "US",
+  "url": "https://www.dow.com"
+ },
+ {
+  "id": "1305",
+  "name": {
+   "zh": "華夏",
+   "en": "China General Plastics"
+  },
+  "market": "TWSE",
+  "ticker": "1305",
+  "country": "TW",
+  "url": "https://www.cgpc.com.tw"
+ },
+ {
+  "id": "4063.T",
+  "name": {
+   "zh": "信越化學",
+   "en": "Shin-Etsu Chemical"
+  },
+  "market": "JP",
+  "ticker": "4063",
+  "country": "JP",
+  "url": "https://www.shinetsu.co.jp"
+ },
+ {
+  "id": "WLK",
+  "name": {
+   "zh": "西湖化學",
+   "en": "Westlake"
+  },
+  "market": "US",
+  "ticker": "WLK",
+  "country": "US",
+  "url": "https://www.westlake.com"
+ },
+ {
+  "id": "1309",
+  "name": {
+   "zh": "台達化",
+   "en": "Taita Chemical"
+  },
+  "market": "TWSE",
+  "ticker": "1309",
+  "country": "TW",
+  "url": "https://www.ttc.com.tw"
+ },
+ {
+  "id": "1312",
+  "name": {
+   "zh": "國喬",
+   "en": "Grand Pacific Petrochemical"
+  },
+  "market": "TWSE",
+  "ticker": "1312",
+  "country": "TW",
+  "url": "https://www.gppc.com.tw"
+ },
+ {
+  "id": "1402",
+  "name": {
+   "zh": "遠東新",
+   "en": "Far Eastern New Century"
+  },
+  "market": "TWSE",
+  "ticker": "1402",
+  "country": "TW",
+  "url": "https://www.fenc.com"
+ },
+ {
+  "id": "1409",
+  "name": {
+   "zh": "新纖",
+   "en": "Shinkong Synthetic Fibers"
+  },
+  "market": "TWSE",
+  "ticker": "1409",
+  "country": "TW",
+  "url": "https://www.shinkong.com.tw"
+ },
+ {
+  "id": "2103",
+  "name": {
+   "zh": "台橡",
+   "en": "TSRC"
+  },
+  "market": "TWSE",
+  "ticker": "2103",
+  "country": "TW",
+  "url": "https://www.tsrc.com.tw"
+ },
+ {
+  "id": "2108",
+  "name": {
+   "zh": "南帝",
+   "en": "Nantex Industry"
+  },
+  "market": "TWSE",
+  "ticker": "2108",
+  "country": "TW",
+  "url": "https://www.nantex.com.tw"
+ },
+ {
+  "id": "6582",
+  "name": {
+   "zh": "申豐",
+   "en": "Shin Foong Specialty & Applied Materials"
+  },
+  "market": "TWSE",
+  "ticker": "6582",
+  "country": "TW",
+  "url": "https://www.shinfoong.com.tw"
+ },
+ {
+  "id": "011780.KS",
+  "name": {
+   "zh": "錦湖石化",
+   "en": "Kumho Petrochemical"
+  },
+  "market": "KR",
+  "ticker": "011780",
+  "country": "KR",
+  "url": "https://www.kkpc.com"
+ },
+ {
+  "id": "2104",
+  "name": {
+   "zh": "國際中橡",
+   "en": "International CSRC Investment"
+  },
+  "market": "TWSE",
+  "ticker": "2104",
+  "country": "TW",
+  "url": "https://www.csrcgroup.com"
+ },
+ {
+  "id": "CBT",
+  "name": {
+   "zh": "卡博特",
+   "en": "Cabot"
+  },
+  "market": "US",
+  "ticker": "CBT",
+  "country": "US",
+  "url": "https://www.cabotcorp.com"
+ },
+ {
+  "id": "2105",
+  "name": {
+   "zh": "正新",
+   "en": "Cheng Shin Rubber"
+  },
+  "market": "TWSE",
+  "ticker": "2105",
+  "country": "TW",
+  "url": "https://www.cst.com.tw"
+ },
+ {
+  "id": "2106",
+  "name": {
+   "zh": "建大",
+   "en": "Kenda Rubber"
+  },
+  "market": "TWSE",
+  "ticker": "2106",
+  "country": "TW",
+  "url": "https://www.kendatire.com"
+ },
+ {
+  "id": "2114",
+  "name": {
+   "zh": "鑫永銓",
+   "en": "HYC"
+  },
+  "market": "TWSE",
+  "ticker": "2114",
+  "country": "TW",
+  "url": "https://www.hyc-king.com"
+ },
+ {
+  "id": "5108.T",
+  "name": {
+   "zh": "普利司通",
+   "en": "Bridgestone"
+  },
+  "market": "JP",
+  "ticker": "5108",
+  "country": "JP",
+  "url": "https://www.bridgestone.com"
+ },
+ {
+  "id": "ML.PA",
+  "name": {
+   "zh": "米其林",
+   "en": "Michelin"
+  },
+  "market": "EU",
+  "ticker": "ML",
+  "country": "FR",
+  "url": "https://www.michelin.com"
+ },
+ {
+  "id": "1717",
+  "name": {
+   "zh": "長興",
+   "en": "Eternal Materials"
+  },
+  "market": "TWSE",
+  "ticker": "1717",
+  "country": "TW",
+  "url": "https://www.eternal-group.com"
+ },
+ {
+  "id": "4766",
+  "name": {
+   "zh": "南寶",
+   "en": "Nan Pao Resins"
+  },
+  "market": "TWSE",
+  "ticker": "4766",
+  "country": "TW",
+  "url": "https://www.nanpao.com"
+ },
+ {
+  "id": "4720",
+  "name": {
+   "zh": "德淵",
+   "en": "Tex Year Industries"
+  },
+  "market": "TWSE",
+  "ticker": "4720",
+  "country": "TW",
+  "url": "https://www.texyear.com"
+ },
+ {
+  "id": "1776",
+  "name": {
+   "zh": "展宇",
+   "en": "Headway Advanced Materials"
+  },
+  "market": "TWSE",
+  "ticker": "1776",
+  "country": "TW",
+  "url": "https://www.headway.com.tw"
+ },
+ {
+  "id": "AKE.PA",
+  "name": {
+   "zh": "阿科瑪",
+   "en": "Arkema"
+  },
+  "market": "EU",
+  "ticker": "AKE",
+  "country": "FR",
+  "url": "https://www.arkema.com"
+ },
+ {
+  "id": "1313",
+  "name": {
+   "zh": "聯成",
+   "en": "UPC Technology"
+  },
+  "market": "TWSE",
+  "ticker": "1313",
+  "country": "TW",
+  "url": "https://www.upc.com.tw"
+ },
+ {
+  "id": "1711",
+  "name": {
+   "zh": "永光",
+   "en": "Everlight Chemical"
+  },
+  "market": "TWSE",
+  "ticker": "1711",
+  "country": "TW",
+  "url": "https://www.ecic.com"
+ },
+ {
+  "id": "4631.T",
+  "name": {
+   "zh": "DIC",
+   "en": "DIC"
+  },
+  "market": "JP",
+  "ticker": "4631",
+  "country": "JP",
+  "url": "https://www.dic-global.com"
+ },
+ {
+  "id": "4755",
+  "name": {
+   "zh": "三福化",
+   "en": "San Fu Chemical"
+  },
+  "market": "TWSE",
+  "ticker": "4755",
+  "country": "TW",
+  "url": "https://www.sfchem.com.tw"
+ },
+ {
+  "id": "1773",
+  "name": {
+   "zh": "勝一",
+   "en": "Shiny Chemical"
+  },
+  "market": "TWSE",
+  "ticker": "1773",
+  "country": "TW",
+  "url": "https://www.shinychem.com.tw"
+ },
+ {
+  "id": "4707",
+  "name": {
+   "zh": "磐亞",
+   "en": "Pan Asia Chemical"
+  },
+  "market": "TPEX",
+  "ticker": "4707",
+  "country": "TW",
+  "url": "https://www.pacc.com.tw"
+ },
+ {
+  "id": "1303",
+  "name": {
+   "zh": "南亞",
+   "en": "Nan Ya Plastics"
+  },
+  "market": "TWSE",
+  "ticker": "1303",
+  "country": "TW",
+  "url": "https://www.npc.com.tw"
+ },
+ {
+  "id": "1321",
+  "name": {
+   "zh": "大洋",
+   "en": "Ocean Plastics"
+  },
+  "market": "TWSE",
+  "ticker": "1321",
+  "country": "TW",
+  "url": "https://www.opc.com.tw"
+ },
+ {
+  "id": "1307",
+  "name": {
+   "zh": "三芳",
+   "en": "San Fang Chemical"
+  },
+  "market": "TWSE",
+  "ticker": "1307",
+  "country": "TW",
+  "url": "https://www.sanfang.com"
+ },
+ {
+  "id": "3405.T",
+  "name": {
+   "zh": "可樂麗",
+   "en": "Kuraray"
+  },
+  "market": "JP",
+  "ticker": "3405",
+  "country": "JP",
+  "url": "https://www.kuraray.com"
+ },
+ {
+  "id": "9939",
+  "name": {
+   "zh": "宏全",
+   "en": "Hon Chuan Enterprise"
+  },
+  "market": "TWSE",
+  "ticker": "9939",
+  "country": "TW",
+  "url": "https://www.honchuan.com"
+ },
+ {
+  "id": "1323",
+  "name": {
+   "zh": "永裕",
+   "en": "Yonyu Plastics"
+  },
+  "market": "TWSE",
+  "ticker": "1323",
+  "country": "TW",
+  "url": "https://www.yonyu.com.tw"
+ },
+ {
+  "id": "AMCR",
+  "name": {
+   "zh": "Amcor",
+   "en": "Amcor"
+  },
+  "market": "US",
+  "ticker": "AMCR",
+  "country": "CH",
+  "url": "https://www.amcor.com"
+ },
+ {
+  "id": "1319",
+  "name": {
+   "zh": "東陽",
+   "en": "Tong Yang Industry"
+  },
+  "market": "TWSE",
+  "ticker": "1319",
+  "country": "TW",
+  "url": "https://www.tyg.com.tw"
+ },
+ {
+  "id": "6605",
+  "name": {
+   "zh": "帝寶",
+   "en": "DEPO Auto Parts"
+  },
+  "market": "TWSE",
+  "ticker": "6605",
+  "country": "TW",
+  "url": "https://www.depo.com.tw"
+ },
+ {
+  "id": "6603",
+  "name": {
+   "zh": "富強鑫",
+   "en": "FCS (Fu Chun Shin Machinery)"
+  },
+  "market": "TPEX",
+  "ticker": "6603",
+  "country": "TW",
+  "url": "https://www.fcs.com.tw"
+ },
+ {
+  "id": "4575",
+  "name": {
+   "zh": "銓寶",
+   "en": "Chumpower Machinery"
+  },
+  "market": "ESB",
+  "ticker": "4575",
+  "country": "TW",
+  "url": "https://www.chumpower.com"
+ },
+ {
+  "id": "1882.HK",
+  "name": {
+   "zh": "海天國際",
+   "en": "Haitian International"
+  },
+  "market": "HK",
+  "ticker": "1882",
+  "country": "CN",
+  "url": "https://haitianinter.com"
+ },
+ {
+  "id": "544A.T",
+  "name": {
+   "zh": "GMS 集團",
+   "en": "GMS Group"
+  },
+  "market": "JP",
+  "ticker": "544A",
+  "country": "JP",
+  "url": "https://www.globalmolding-solutions.com"
+ },
+ {
+  "id": "engel",
+  "name": {
+   "zh": "恩格爾",
+   "en": "ENGEL"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "AT",
+  "url": "https://www.engelglobal.com"
+ },
+ {
+  "id": "arburg",
+  "name": {
+   "zh": "阿博格",
+   "en": "ARBURG"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "DE",
+  "url": "https://www.arburg.com"
+ },
+ {
+  "id": "4770",
+  "name": {
+   "zh": "上品",
+   "en": "Allied Supreme"
+  },
+  "market": "TWSE",
+  "ticker": "4770",
+  "country": "TW",
+  "url": "https://www.alliedsupreme.com"
+ },
+ {
+  "id": "SUN.SW",
+  "name": {
+   "zh": "蘇爾壽",
+   "en": "Sulzer"
+  },
+  "market": "EU",
+  "ticker": "SUN",
+  "country": "CH",
+  "url": "https://www.sulzer.com"
+ },
+ {
+  "id": "coperion",
+  "name": {
+   "zh": "科倍隆",
+   "en": "Coperion"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "DE",
+  "url": "https://www.coperion.com"
+ },
+ {
+  "id": "9933",
+  "name": {
+   "zh": "中鼎",
+   "en": "CTCI"
+  },
+  "market": "TWSE",
+  "ticker": "9933",
+  "country": "TW",
+  "url": "https://www.ctci.com"
+ },
+ {
+  "id": "TE.PA",
+  "name": {
+   "zh": "Technip Energies",
+   "en": "Technip Energies"
+  },
+  "market": "EU",
+  "ticker": "TE",
+  "country": "FR",
+  "url": "https://www.ten.com"
+ }
+]

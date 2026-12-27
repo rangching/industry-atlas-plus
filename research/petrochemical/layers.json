@@ -1,0 +1,1486 @@
+{
+ "title": {
+  "zh": "石化塑膠館",
+  "en": "Petrochemicals & Plastics"
+ },
+ "tagline": {
+  "zh": "跟著一顆塑膠粒，從原油走到手上的塑膠盒",
+  "en": "Follow one plastic pellet from crude oil to the box in your hand"
+ },
+ "intro": {
+  "zh": "塑膠盒、寶特瓶、輪胎和接著劑，很多都可以往回追到原油。原油經分餾與裂解得到小分子，聚合成塑膠粒，再由成型機做成製品。本館依序分成六層，說明各層在做什麼、有哪些公司。內容僅供認識產業，不構成任何投資建議。",
+  "en": "Tubs, bottles, tires and adhesives can often be traced back to crude oil. Distillation and cracking yield small molecules, polymerization makes pellets, and molding machines shape products. Six layers show what happens and who does it. Educational only, not investment advice."
+ },
+ "layers": [
+  {
+   "id": "refining",
+   "name": {
+    "zh": "煉油、裂解與中間原料",
+    "en": "Refining, cracking and intermediates"
+   },
+   "summary": {
+    "zh": "旅程從原油開始。煉油廠依沸點把原油分開，其中的石油腦送進裂解爐，在高溫下斷成乙烯、丙烯這類小分子；苯、二甲苯等芳香烴也在這一段取得，再製成各種中間原料。",
+    "en": "The journey starts with crude oil. Refineries separate it by boiling point; naphtha goes to crackers, where heat breaks it into small molecules such as ethylene and propylene. Aromatics such as benzene and xylene are also recovered here and turned into intermediates."
+   },
+   "segments": [
+    {
+     "id": "refinery-cracker",
+     "name": {
+      "zh": "煉油與輕油裂解",
+      "en": "Refining and naphtha cracking"
+     },
+     "note": {
+      "zh": "裂解是把大分子打斷成小分子。得到的乙烯、丙烯、丁二烯，是做塑膠與橡膠的基本原料。",
+      "en": "Cracking breaks large molecules into small ones. The ethylene, propylene and butadiene it yields are the building blocks of plastics and rubber."
+     },
+     "companies": [
+      {
+       "id": "6505",
+       "role": {
+        "zh": "煉油並裂解產乙烯，年產能 293.5 萬噸（2025 年版）",
+        "en": "Refines oil and cracks for ethylene, 2.935 Mt/y (2025 edition)"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "cpc-taiwan",
+       "role": {
+        "zh": "裂解生產乙烯，年產能 107 萬噸（2025 年版）",
+        "en": "Cracks naphtha for ethylene; 1.07 Mt/y capacity (2025 edition)"
+       },
+       "src": [
+        "a2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "intermediate",
+     "name": {
+      "zh": "芳香烴與中間原料",
+      "en": "Aromatics and intermediates"
+     },
+     "note": {
+      "zh": "中間原料是裂解產物與塑膠之間的一站，例如苯乙烯、乙二醇、丙烯腈，再往下才聚合或配製成材料。",
+      "en": "Intermediates sit between cracker output and finished polymers. Styrene, ethylene glycol and acrylonitrile are later polymerized or formulated into materials."
+     },
+     "companies": [
+      {
+       "id": "1326",
+       "role": {
+        "zh": "生產苯、二甲苯、苯乙烯、酚、丙酮與 PTA 等原料",
+        "en": "Makes benzene, xylenes, styrene, phenol, acetone and PTA"
+       },
+       "src": [
+        "a1",
+        "a3"
+       ]
+      },
+      {
+       "id": "1314",
+       "role": {
+        "zh": "生產丙烯腈；2026 年 11 月公告停止小港廠己內醯胺產線",
+        "en": "Makes acrylonitrile; announced closure of its Xiaogang caprolactam line in Nov 2026"
+       },
+       "src": [
+        "a4",
+        "a5"
+       ]
+      },
+      {
+       "id": "1710",
+       "role": {
+        "zh": "把乙烯製成環氧乙烷與乙二醇，供聚酯等用途",
+        "en": "Turns ethylene into ethylene oxide and glycol for polyester and other uses"
+       },
+       "src": [
+        "a6"
+       ]
+      },
+      {
+       "id": "1709",
+       "role": {
+        "zh": "生產烷基苯、壬酚、十二烷酚與氫化石油樹脂",
+        "en": "Makes alkylbenzene, nonylphenol, dodecylphenol and hydrogenated resins"
+       },
+       "src": [
+        "a7"
+       ]
+      },
+      {
+       "id": "1714",
+       "role": {
+        "zh": "生產正烷屬烴與直鏈烷基苯，是清潔劑的原料",
+        "en": "Makes n-paraffins and linear alkylbenzene, raw materials for detergents"
+       },
+       "src": [
+        "a8"
+       ]
+      },
+      {
+       "id": "BAS.DE",
+       "role": {
+        "zh": "化學品事業生產石化產品與中間體，供下游化工使用",
+        "en": "Its chemicals segment makes petrochemicals and intermediates"
+       },
+       "src": [
+        "a9"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resin",
+   "name": {
+    "zh": "塑膠與纖維原料",
+    "en": "Plastics and fiber resins"
+   },
+   "summary": {
+    "zh": "把小分子一個接一個接成長鏈，稱為聚合。反應出來的粉末或熔體再經混合、擠出、切粒，就成了加工廠用的塑膠粒。不同的單體和鏈的排法，決定了軟硬、透明度與耐熱。",
+    "en": "Joining small molecules into long chains is called polymerization. The powder or melt is compounded, extruded and cut into pellets for processors. Monomer choice and chain structure set stiffness, clarity and heat resistance."
+   },
+   "segments": [
+    {
+     "id": "polyolefin",
+     "name": {
+      "zh": "聚乙烯與聚丙烯",
+      "en": "Polyethylene and polypropylene"
+     },
+     "note": {
+      "zh": "聚烯烴常見於袋子、瓶罐、盒蓋。高密度聚乙烯較硬，低密度聚乙烯較軟，聚丙烯較耐熱。",
+      "en": "Polyolefins appear in bags, bottles and lids. HDPE is stiffer, LDPE softer, and polypropylene more heat resistant."
+     },
+     "companies": [
+      {
+       "id": "1301",
+       "role": {
+        "zh": "台灣廠生產高密度、線性低密度聚乙烯與 EVA 塑膠粒",
+        "en": "Its Taiwan plants make HDPE, LLDPE and EVA pellets"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "1304",
+       "role": {
+        "zh": "生產低密度、高密度、線性聚乙烯與 EVA 塑膠粒",
+        "en": "Makes LDPE, HDPE, LLDPE and EVA pellets"
+       },
+       "src": [
+        "a10"
+       ]
+      },
+      {
+       "id": "1308",
+       "role": {
+        "zh": "以低密度聚乙烯與 EVA 塑膠粒為主，供薄膜與發泡",
+        "en": "Mainly LDPE and EVA pellets for film and foam grades"
+       },
+       "src": [
+        "a11"
+       ]
+      },
+      {
+       "id": "LYB",
+       "role": {
+        "zh": "生產聚乙烯、聚丙烯等聚合物，並發展聚烯烴技術",
+        "en": "Produces polymers and develops polyolefin process technology"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "DOW",
+       "role": {
+        "zh": "包裝與特用塑膠事業生產聚乙烯樹脂",
+        "en": "Its packaging and specialty plastics segment makes polyethylene"
+       },
+       "src": [
+        "a13"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pvc",
+     "name": {
+      "zh": "聚氯乙烯（PVC）",
+      "en": "PVC"
+     },
+     "note": {
+      "zh": "PVC 由氯乙烯聚合而成，加塑化劑可由硬變軟，用在水管、膠布、膠皮與電線外皮。",
+      "en": "PVC is polymerized from vinyl chloride. Plasticizers turn it from rigid to flexible, for pipe, sheeting, leatherette and cable jackets."
+     },
+     "companies": [
+      {
+       "id": "1301",
+       "role": {
+        "zh": "生產氯乙烯單體與 PVC 塑膠粉，供下游加工",
+        "en": "Makes vinyl chloride monomer and PVC resin for processors"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "1305",
+       "role": {
+        "zh": "生產 PVC 粉，再自行加工成膠布、膠皮與管材",
+        "en": "Makes PVC resin and processes it into sheeting, leatherette and pipe"
+       },
+       "src": [
+        "a14"
+       ]
+      },
+      {
+       "id": "4063.T",
+       "role": {
+        "zh": "聚氯乙烯樹脂是化學事業的主要產品之一",
+        "en": "PVC resin is one of the main products of its chemical business"
+       },
+       "src": [
+        "a15"
+       ]
+      },
+      {
+       "id": "WLK",
+       "role": {
+        "zh": "在北美生產乙烯基原料，也做 PVC 複合料與管材",
+        "en": "North American vinyls producer that also makes PVC compounds and pipe"
+       },
+       "src": [
+        "a16"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "styrenic",
+     "name": {
+      "zh": "苯乙烯系塑膠",
+      "en": "Styrenic plastics"
+     },
+     "note": {
+      "zh": "以苯乙烯為主要單體，包括聚苯乙烯（PS）、發泡聚苯乙烯（EPS，俗稱保麗龍）與 ABS。",
+      "en": "Styrene-based plastics include polystyrene (PS), expanded polystyrene (EPS) and ABS."
+     },
+     "companies": [
+      {
+       "id": "1326",
+       "role": {
+        "zh": "塑膠部生產聚苯乙烯、ABS 與聚丙烯等塑膠粒",
+        "en": "Its plastics units make PS, ABS and polypropylene pellets"
+       },
+       "src": [
+        "a1",
+        "a3"
+       ]
+      },
+      {
+       "id": "1309",
+       "role": {
+        "zh": "生產發泡級聚苯乙烯、ABS 與通用級聚苯乙烯",
+        "en": "Makes expandable polystyrene, ABS and general-purpose polystyrene"
+       },
+       "src": [
+        "a17"
+       ]
+      },
+      {
+       "id": "1312",
+       "role": {
+        "zh": "生產苯乙烯單體、ABS 樹脂與尼龍 66",
+        "en": "Makes styrene monomer, ABS resin and nylon 66"
+       },
+       "src": [
+        "a18",
+        "a69"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fiber",
+     "name": {
+      "zh": "聚酯與纖維原料",
+      "en": "Polyester and fiber resins"
+     },
+     "note": {
+      "zh": "同樣是聚合物，拉成絲就是纖維，做成粒子可再製瓶子。PET 是最常見的聚酯。",
+      "en": "The same polymer can be spun into fiber or pelletized for bottles. PET is the most common polyester."
+     },
+     "companies": [
+      {
+       "id": "1402",
+       "role": {
+        "zh": "生產 PTA、聚酯粒、聚酯纖維與聚酯瓶胚",
+        "en": "Makes PTA, polyester chips, fibers and PET preforms"
+       },
+       "src": [
+        "a19"
+       ]
+      },
+      {
+       "id": "1409",
+       "role": {
+        "zh": "生產瓶用聚酯粒、聚酯纖維與工程塑膠",
+        "en": "Makes bottle-grade PET chips, polyester fiber and engineering plastics"
+       },
+       "src": [
+        "a20"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rubber",
+   "name": {
+    "zh": "合成橡膠與橡膠製品",
+    "en": "Synthetic rubber and rubber goods"
+   },
+   "summary": {
+    "zh": "橡膠的分子鏈可以拉長再彈回。合成橡膠多以丁二烯、苯乙烯、丙烯腈等石化原料聚合，再與碳黑等配料混合、成型、硫化，變成輪胎、手套或輸送帶。",
+    "en": "Rubber chains stretch and spring back. Synthetic rubbers are polymerized from petrochemicals such as butadiene, styrene and acrylonitrile, then compounded with fillers, shaped and vulcanized into tires, gloves or belts."
+   },
+   "segments": [
+    {
+     "id": "synthetic-rubber",
+     "name": {
+      "zh": "合成橡膠與乳膠",
+      "en": "Synthetic rubber and latex"
+     },
+     "note": {
+      "zh": "塊狀橡膠常用於輪胎與鞋底；乳膠是橡膠微粒分散在水中的液體，可浸漬成手套或做塗層。",
+      "en": "Solid rubber goes into tires and soles. Latex is rubber dispersed in water, used for dipped gloves and coatings."
+     },
+     "companies": [
+      {
+       "id": "2103",
+       "role": {
+        "zh": "生產 SBR、BR、NBR 合成橡膠與 SBS 彈性體",
+        "en": "Makes SBR, BR and NBR rubbers and SBS elastomers"
+       },
+       "src": [
+        "a21"
+       ]
+      },
+      {
+       "id": "2108",
+       "role": {
+        "zh": "生產合成乳膠與丁腈橡膠，乳膠多用於浸漬手套",
+        "en": "Makes synthetic latex and nitrile rubber; latex mainly for dipped gloves"
+       },
+       "src": [
+        "a22"
+       ]
+      },
+      {
+       "id": "6582",
+       "role": {
+        "zh": "生產丁苯、丁腈與水性壓克力等乳膠材料",
+        "en": "Makes SBR, NBR and waterborne acrylic latexes"
+       },
+       "src": [
+        "a23"
+       ]
+      },
+      {
+       "id": "011780.KS",
+       "role": {
+        "zh": "生產 SBR、NBR 等合成橡膠，也做合成樹脂",
+        "en": "Makes synthetic rubbers such as SBR and NBR, plus synthetic resins"
+       },
+       "src": [
+        "a24"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "carbon-black",
+     "name": {
+      "zh": "碳黑",
+      "en": "Carbon black"
+     },
+     "note": {
+      "zh": "碳黑是很細的碳粒子，混進橡膠可增加強度與耐磨，輪胎的黑色主要來自它。",
+      "en": "Carbon black is a very fine carbon powder that reinforces rubber against wear and gives tires their color."
+     },
+     "companies": [
+      {
+       "id": "2104",
+       "role": {
+        "zh": "經營碳黑事業，在台灣、美國、印度等地設廠",
+        "en": "Carbon black maker with plants in Taiwan, the US and India"
+       },
+       "src": [
+        "a25"
+       ]
+      },
+      {
+       "id": "CBT",
+       "role": {
+        "zh": "供應輪胎胎面與工業橡膠用的補強碳黑",
+        "en": "Supplies reinforcing carbon black for tire treads and industrial rubber"
+       },
+       "src": [
+        "a26"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rubber-product",
+     "name": {
+      "zh": "輪胎與橡膠製品",
+      "en": "Tires and rubber goods"
+     },
+     "note": {
+      "zh": "成型後的橡膠要經過硫化，讓分子鏈彼此搭橋，才會固定形狀並保有彈性。",
+      "en": "Shaped rubber is vulcanized, which cross-links the chains so parts keep their shape and stay elastic."
+     },
+     "companies": [
+      {
+       "id": "2105",
+       "role": {
+        "zh": "製造轎車、卡客車、機車與自行車輪胎",
+        "en": "Makes passenger, truck, motorcycle and bicycle tires"
+       },
+       "src": [
+        "a27"
+       ]
+      },
+      {
+       "id": "2106",
+       "role": {
+        "zh": "1962 年以自行車胎起家，也產機車與汽車胎",
+        "en": "Began with bicycle tires in 1962; also makes motorcycle and car tires"
+       },
+       "src": [
+        "a28"
+       ]
+      },
+      {
+       "id": "2114",
+       "role": {
+        "zh": "製造耐熱、耐磨、耐油等工業用橡膠輸送帶",
+        "en": "Makes heat-, wear- and oil-resistant rubber conveyor belts"
+       },
+       "src": [
+        "a29"
+       ]
+      },
+      {
+       "id": "5108.T",
+       "role": {
+        "zh": "製造乘用車、商用車與航空器輪胎",
+        "en": "Makes passenger, commercial and aircraft tires"
+       },
+       "src": [
+        "a30"
+       ]
+      },
+      {
+       "id": "ML.PA",
+       "role": {
+        "zh": "製造輪胎，也發展高分子複合材料業務",
+        "en": "Makes tires and develops polymer composite businesses"
+       },
+       "src": [
+        "a31"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "specialty",
+   "name": {
+    "zh": "特用化學與接著劑",
+    "en": "Specialty chemicals and adhesives"
+   },
+   "summary": {
+    "zh": "這一層的量不像通用塑膠那麼大，重點在配方：讓兩個面黏住、讓材料變軟、上顏色、抵抗日曬，或作為製程中的溶劑與藥液。",
+    "en": "Volumes here are smaller than commodity plastics and the value lies in formulation: bonding surfaces, softening materials, adding color, resisting sunlight, or serving as process solvents and chemicals."
+   },
+   "segments": [
+    {
+     "id": "adhesive-resin",
+     "name": {
+      "zh": "接著劑與塗層樹脂",
+      "en": "Adhesives and coating resins"
+     },
+     "note": {
+      "zh": "熱熔膠加熱熔化、冷卻就固定；PU 與其他樹脂可作塗層、貼合材料。",
+      "en": "Hot melts set as they cool; polyurethane and other resins serve as coatings and laminating layers."
+     },
+     "companies": [
+      {
+       "id": "1717",
+       "role": {
+        "zh": "生產感壓膠、聚氨酯、不飽和聚酯等合成樹脂",
+        "en": "Makes synthetic resins such as pressure-sensitive, PU and polyester grades"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "4766",
+       "role": {
+        "zh": "生產鞋用與熱熔接著劑、塗料及建築化學品",
+        "en": "Makes footwear and hot-melt adhesives, coatings and construction chemicals"
+       },
+       "src": [
+        "a33"
+       ]
+      },
+      {
+       "id": "4720",
+       "role": {
+        "zh": "生產熱熔膠與瞬間膠等接著產品",
+        "en": "Makes hot-melt adhesives and instant glues"
+       },
+       "src": [
+        "a34"
+       ]
+      },
+      {
+       "id": "1776",
+       "role": {
+        "zh": "生產溶劑型、水性、無溶劑 PU 樹脂與 TPU 塑粒",
+        "en": "Makes solvent-based, waterborne and solvent-free PU resins and TPU pellets"
+       },
+       "src": [
+        "a35"
+       ]
+      },
+      {
+       "id": "AKE.PA",
+       "role": {
+        "zh": "特用材料事業中設有接著劑解決方案部門",
+        "en": "Runs an adhesive solutions segment within specialty materials"
+       },
+       "src": [
+        "a36"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "plasticizer-pigment",
+     "name": {
+      "zh": "塑化劑、顏料與添加劑",
+      "en": "Plasticizers, pigments and additives"
+     },
+     "note": {
+      "zh": "添加劑混進塑膠粒裡改變性質：塑化劑使 PVC 變軟，顏料上色，紫外線吸收劑延緩老化。",
+      "en": "Additives change pellet properties: plasticizers soften PVC, pigments color it and UV absorbers slow aging."
+     },
+     "companies": [
+      {
+       "id": "1313",
+       "role": {
+        "zh": "生產苯酐與塑化劑，塑化劑用來讓塑膠變柔軟",
+        "en": "Makes phthalic anhydride and plasticizers that soften plastics"
+       },
+       "src": [
+        "a37"
+       ]
+      },
+      {
+       "id": "1711",
+       "role": {
+        "zh": "生產色料與特用化學品，含紫外線吸收劑",
+        "en": "Makes colorants and specialty chemicals, including UV absorbers"
+       },
+       "src": [
+        "a38"
+       ]
+      },
+      {
+       "id": "4631.T",
+       "role": {
+        "zh": "供應塑膠、塗料與印刷油墨用顏料",
+        "en": "Supplies pigments for plastics, coatings and printing inks"
+       },
+       "src": [
+        "a39"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fine-chemical",
+     "name": {
+      "zh": "溶劑與精密化學品",
+      "en": "Solvents and fine chemicals"
+     },
+     "note": {
+      "zh": "溶劑用來溶解或清洗；界面活性劑讓油和水能混在一起。",
+      "en": "Solvents dissolve and clean; surfactants let oil and water mix."
+     },
+     "companies": [
+      {
+       "id": "4755",
+       "role": {
+        "zh": "生產顯影液、光阻剝離劑與液晶聚合物原料",
+        "en": "Makes developers, photoresist strippers and LCP raw materials"
+       },
+       "src": [
+        "a40"
+       ]
+      },
+      {
+       "id": "1773",
+       "role": {
+        "zh": "生產工業級溶劑，供塗料與油墨等用途",
+        "en": "Makes industrial-grade solvents for coatings and inks"
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "4707",
+       "role": {
+        "zh": "生產非離子界面活性劑、聚乙二醇與合成酯",
+        "en": "Makes nonionic surfactants, polyethylene glycols and synthetic esters"
+       },
+       "src": [
+        "a42"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "converting",
+   "name": {
+    "zh": "塑膠加工與包裝",
+    "en": "Plastics converting and packaging"
+   },
+   "summary": {
+    "zh": "塑膠粒在加熱後變得可以流動，經射出、押出、吹瓶或壓延做成想要的形狀，冷卻後定型。生活中看到的盒子、瓶子、膠皮與汽車飾件，多在這一層完成。",
+    "en": "Heated pellets flow and can be injection molded, extruded, blow molded or calendered, then set on cooling. Boxes, bottles, leatherette and car trim are mostly made at this stage."
+   },
+   "segments": [
+    {
+     "id": "film-leather",
+     "name": {
+      "zh": "膠布、膠皮與合成皮",
+      "en": "Sheeting, leatherette and synthetic leather"
+     },
+     "note": {
+      "zh": "壓延是讓軟化的塑料通過滾輪壓成片；合成皮則把樹脂和基布或纖維層結合。",
+      "en": "Calendering presses softened plastic into sheets between rollers; synthetic leather combines resin with fabric or fiber layers."
+     },
+     "companies": [
+      {
+       "id": "1303",
+       "role": {
+        "zh": "把塑膠原料加工成 PVC 管、膠皮與膠布",
+        "en": "Processes resins into PVC pipe, leatherette and sheeting"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "1321",
+       "role": {
+        "zh": "製造 PVC 膠布、膠皮、管材與 PU 合成皮",
+        "en": "Makes PVC sheeting, leatherette, pipe and PU synthetic leather"
+       },
+       "src": [
+        "a43"
+       ]
+      },
+      {
+       "id": "1307",
+       "role": {
+        "zh": "製造合成皮、薄膜與熱熔膠膜等材料",
+        "en": "Makes synthetic leather, films and hot-melt film"
+       },
+       "src": [
+        "a44"
+       ]
+      },
+      {
+       "id": "3405.T",
+       "role": {
+        "zh": "開發 CLARINO 人工皮革，仿照天然皮革結構",
+        "en": "Makes CLARINO man-made leather modeled on natural leather structure"
+       },
+       "src": [
+        "a45"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bottle-packaging",
+     "name": {
+      "zh": "瓶罐與包裝",
+      "en": "Bottles and packaging"
+     },
+     "note": {
+      "zh": "寶特瓶常分兩步：先做出像試管的瓶胚，再加熱、拉伸並吹成瓶子。",
+      "en": "PET bottles are often made in two steps: a test-tube-shaped preform, then reheating, stretching and blowing."
+     },
+     "companies": [
+      {
+       "id": "9939",
+       "role": {
+        "zh": "製造寶特瓶瓶胚、瓶蓋與標籤，也代工飲料充填",
+        "en": "Makes PET preforms, caps and labels, and co-packs beverages"
+       },
+       "src": [
+        "a46"
+       ]
+      },
+      {
+       "id": "1323",
+       "role": {
+        "zh": "設製瓶、射出、軟管等廠，做塑膠包裝容器",
+        "en": "Runs bottle, injection and tube plants making plastic packaging"
+       },
+       "src": [
+        "a47",
+        "a70"
+       ]
+      },
+      {
+       "id": "AMCR",
+       "role": {
+        "zh": "供應瓶罐、瓶蓋、薄膜與軟袋等包裝",
+        "en": "Supplies bottles, closures, films and pouches"
+       },
+       "src": [
+        "a48"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "injection-parts",
+     "name": {
+      "zh": "射出成型零件",
+      "en": "Injection-molded parts"
+     },
+     "note": {
+      "zh": "射出成型把熔融塑膠高壓打進模具，適合大量生產形狀複雜的零件。",
+      "en": "Injection molding forces melt into a mold, suiting high-volume parts with complex shapes."
+     },
+     "companies": [
+      {
+       "id": "1319",
+       "role": {
+        "zh": "製造汽車塑膠部品，並自行設計與製作模具",
+        "en": "Makes automotive plastic parts and designs its own molds"
+       },
+       "src": [
+        "a49"
+       ]
+      },
+      {
+       "id": "6605",
+       "role": {
+        "zh": "以塑膠射出、表面加工等製程製造汽車車燈",
+        "en": "Makes automotive lamps using injection molding and surface finishing"
+       },
+       "src": [
+        "a50"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "equipment",
+   "name": {
+    "zh": "成型機械與石化工程",
+    "en": "Molding machinery and plant engineering"
+   },
+   "summary": {
+    "zh": "上面每一層都靠設備：石化廠要有塔、爐、反應器與管線，加工廠要有射出機、吹瓶機和模具。這一層負責把廠與機器造出來。",
+    "en": "Every layer above relies on equipment: towers, furnaces, reactors and piping in petrochemical plants; molding machines and molds at processors. This layer builds them."
+   },
+   "segments": [
+    {
+     "id": "molding-machine",
+     "name": {
+      "zh": "成型機",
+      "en": "Molding machines"
+     },
+     "note": {
+      "zh": "射出機分成射出單元與鎖模單元：一邊把塑膠熔化推進去，一邊用很大的力量夾住模具。",
+      "en": "An injection machine has an injection unit that melts and pushes plastic and a clamping unit that holds the mold shut with large force."
+     },
+     "companies": [
+      {
+       "id": "6603",
+       "role": {
+        "zh": "製造塑膠射出成型機，含多色多料機型",
+        "en": "Makes injection molding machines, including multi-color, multi-material models"
+       },
+       "src": [
+        "a51"
+       ]
+      },
+      {
+       "id": "4575",
+       "role": {
+        "zh": "製造 PET 寶特瓶拉伸吹瓶機",
+        "en": "Builds PET stretch blow molding machines"
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "1882.HK",
+       "role": {
+        "zh": "生產伺服油壓與全電式塑膠射出成型機",
+        "en": "Makes servo-hydraulic and all-electric injection molding machines"
+       },
+       "src": [
+        "a53"
+       ]
+      },
+      {
+       "id": "544A.T",
+       "role": {
+        "zh": "旗下日精樹脂工業與 TOYO Innovex 做射出機",
+        "en": "Parent of Nissei Plastic and TOYO Innovex, injection machine makers"
+       },
+       "src": [
+        "a71",
+        "a54"
+       ]
+      },
+      {
+       "id": "engel",
+       "role": {
+        "zh": "奧地利廠商，供應射出成型機與自動化設備",
+        "en": "Austrian supplier of injection molding machines and automation"
+       },
+       "src": [
+        "a55"
+       ]
+      },
+      {
+       "id": "arburg",
+       "role": {
+        "zh": "德國廠商，生產油壓、複合與全電式射出機",
+        "en": "German maker of hydraulic, hybrid and electric injection machines"
+       },
+       "src": [
+        "a56"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "process-equipment",
+     "name": {
+      "zh": "石化製程設備",
+      "en": "Process equipment"
+     },
+     "note": {
+      "zh": "塔內的塔板與填料讓氣體和液體反覆接觸；擠出造粒機把聚合物變成大小一致的粒子。",
+      "en": "Trays and packing inside towers bring vapor and liquid into repeated contact; extruders turn polymer into uniform pellets."
+     },
+     "companies": [
+      {
+       "id": "4770",
+       "role": {
+        "zh": "製造氟素樹脂內襯的儲槽、塔節與管件",
+        "en": "Makes fluoropolymer-lined tanks, column sections and piping"
+       },
+       "src": [
+        "a57"
+       ]
+      },
+      {
+       "id": "SUN.SW",
+       "role": {
+        "zh": "供應蒸餾塔內的塔板、填料等分離元件",
+        "en": "Supplies trays, packing and other distillation column internals"
+       },
+       "src": [
+        "a58"
+       ]
+      },
+      {
+       "id": "coperion",
+       "role": {
+        "zh": "供應聚合物混練擠出機與造粒設備",
+        "en": "Supplies compounding extruders and pelletizers for polymers"
+       },
+       "src": [
+        "a59"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "epc",
+     "name": {
+      "zh": "石化工程統包",
+      "en": "Plant engineering and construction"
+     },
+     "note": {
+      "zh": "統包是由一家公司負責設計、採購到建造，業主最後接收可運轉的工廠。",
+      "en": "In an EPC contract one firm handles design, procurement and construction, delivering an operable plant."
+     },
+     "companies": [
+      {
+       "id": "9933",
+       "role": {
+        "zh": "承攬石化廠統包工程，曾做阿曼的蒸汽裂解裝置",
+        "en": "Delivers petrochemical EPC projects, including a steam cracker in Oman"
+       },
+       "src": [
+        "a60"
+       ]
+      },
+      {
+       "id": "TE.PA",
+       "role": {
+        "zh": "提供乙烯裂解廠的技術、工程設計與建造",
+        "en": "Provides technology, engineering and construction for ethylene plants"
+       },
+       "src": [
+        "a61"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "瓶底的小三角形",
+    "en": "The little triangle on the bottom"
+   },
+   "text": {
+    "zh": "翻到瓶底或盒底，三角形裡的 1 到 7 是樹脂識別碼，例如 1 是 PET、2 是 HDPE、5 是 PP。它用來分辨材質，不代表可以重複使用幾次，也不保證當地會回收。",
+    "en": "Flip a bottle or tub: the number 1 to 7 in the triangle is a resin identification code, such as 1 PET, 2 HDPE, 5 PP. It identifies the material, not reuse count or local recyclability."
+   },
+   "src": [
+    "a62",
+    "a63"
+   ]
+  },
+  {
+   "title": {
+    "zh": "餐盒上的材質與耐熱溫度",
+    "en": "Material and heat rating on food containers"
+   },
+   "text": {
+    "zh": "臺灣規定塑膠食品容器要標示材質名稱與耐熱溫度。找一個保鮮盒和它的蓋子，比較兩者標示是否相同，使用前先看能耐幾度。",
+    "en": "Taiwan requires plastic food containers to state material and heat-resistance temperature. Compare a food box with its lid and check the rating before use."
+   },
+   "src": [
+    "a64"
+   ]
+  },
+  {
+   "title": {
+    "zh": "成型留下的痕跡",
+    "en": "Marks left by the mold"
+   },
+   "text": {
+    "zh": "在塑膠零件背面找一圈一圈的小圓印，那可能是把成品推出模具的頂針留下的；細細一條接縫是模具兩半的合模線；一個小突點或剪痕可能是進膠的澆口。",
+    "en": "On the back of a molded part, small circles may come from ejector pins, a thin seam is the parting line between mold halves, and a small nub or trim mark may be the gate."
+   },
+   "src": [
+    "a65",
+    "a66"
+   ]
+  },
+  {
+   "title": {
+    "zh": "瓶胚變瓶子",
+    "en": "From preform to bottle"
+   },
+   "text": {
+    "zh": "寶特瓶工廠常先做出像試管、帶瓶口螺紋的瓶胚，再吹成大小不同的瓶子。下次喝飲料時，比較不同容量的瓶子是否用同樣的瓶口。",
+    "en": "Bottle plants often start from a test-tube-like preform and blow it into bottles of various sizes. Compare necks across different bottle sizes."
+   },
+   "src": [
+    "a46",
+    "a52"
+   ]
+  },
+  {
+   "title": {
+    "zh": "輪胎裡的石化材料",
+    "en": "Petrochemicals in a tire"
+   },
+   "text": {
+    "zh": "輪胎不只用天然橡膠。丁苯橡膠（SBR）常見於車胎，碳黑則混進胎面膠料提高耐久，也讓輪胎呈黑色。",
+    "en": "Tires are not only natural rubber. SBR is common in car tires, and carbon black in tread compounds improves durability and gives the black color."
+   },
+   "src": [
+    "a67",
+    "a26"
+   ]
+  },
+  {
+   "title": {
+    "zh": "鞋底的發泡材料",
+    "en": "Foam in shoe soles"
+   },
+   "text": {
+    "zh": "運動鞋裡又輕又有彈性的鞋材，常見的一種是 EVA 發泡：在塑膠裡產生大量小氣泡，重量下降，也能緩衝。",
+    "en": "One common light, springy shoe material is EVA foam: many tiny gas cells in the plastic cut weight and add cushioning."
+   },
+   "src": [
+    "a68"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "台塑企業 2025 企業簡介",
+   "publisher": "台塑企業",
+   "url": "https://www.fpg.com.tw/uploads/images/media-center/ebook-top/2025/2025%20intro_CH_0714.pdf",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "2025 中油業務簡介：石化生產",
+   "publisher": "台灣中油",
+   "url": "https://ws.cpc.com.tw/cpcannual/2025/files/basic-html/page19.html",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "依產品類別（台化產品一覽）",
+   "publisher": "台灣化學纖維",
+   "url": "https://www.fcfc.com.tw/product",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "丙烯腈 (AN) 產品介紹",
+   "publisher": "中國石油化學工業開發",
+   "url": "https://www.cpdc.com.tw/tw/product_detail/丙烯腈-AN",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "中石化認列資產減損：頭份廠與小港廠己內醯胺產線停產（2026-12-23）",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612230296.aspx",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "乙二醇事業",
+   "publisher": "東聯化學",
+   "url": "https://www.oucc.com.tw/eg-products",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "和益主要業務",
+   "publisher": "和益化學工業",
+   "url": "https://www.fucc.com.tw/h/about?key=sxgnr&cont=432469",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "和桐化學：公司基本資料（經營項目）",
+   "publisher": "和桐化學",
+   "url": "https://www.htgroup.com.tw/about",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "Chemicals segment: products",
+   "publisher": "BASF",
+   "url": "https://www.basf.com/global/en/products/segments/chemicals",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "台聚公司簡介",
+   "publisher": "台灣聚合化學品",
+   "url": "https://www.usife.com.tw/zh-tw/dirAbout/frmAbout1.aspx",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "亞聚營運介紹",
+   "publisher": "亞洲聚合",
+   "url": "https://www.apc.com.tw/zh-tw/dirAbout/frmAbout5.aspx",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "Our products（聚合物：聚乙烯、聚丙烯等）",
+   "publisher": "LyondellBasell",
+   "url": "https://www.lyondellbasell.com/en/our-solutions/products/",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "Dow 2025 Annual Report",
+   "publisher": "Dow",
+   "url": "https://s23.q4cdn.com/981382065/files/doc_financials/2025/ar/Dow-2025-Annual-Report_final.pdf",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "華夏公司簡介",
+   "publisher": "華夏海灣塑膠",
+   "url": "https://www.cgpc.com.tw/zh-tw/dirAbout/frmAbout1.aspx",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "Company: the Shin-Etsu Group",
+   "publisher": "Shin-Etsu Chemical",
+   "url": "https://www.shinetsu.co.jp/en/company/",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "Business Groups",
+   "publisher": "Westlake",
+   "url": "https://www.westlake.com/business-groups",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "台達化營運介紹",
+   "publisher": "台達化學工業",
+   "url": "https://www.ttc.com.tw/zh-tw/dirAbout/frmAbout5.aspx",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "國喬公司簡介（SM、ABS 與尼龍事業）",
+   "publisher": "國喬石油化學",
+   "url": "https://www.gppc.com.tw/gppc/company.asp",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "Far Eastern New Century 2024 Annual Report (English)",
+   "publisher": "遠東新世紀",
+   "url": "https://www.fenc.com/upload/ir/FENC_AR_2024_EN.pdf",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "新光合纖公司簡介",
+   "publisher": "新光合成纖維",
+   "url": "https://www.shinkong.com.tw/front/about",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "Products & Services",
+   "publisher": "台橡",
+   "url": "https://www.tsrc.com.tw/products-services/",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "南帝合成乳膠",
+   "publisher": "南帝化學工業",
+   "url": "https://www.nantex.com.tw/index.php?option=product&lang=cht",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "申豐特用應材產品與解決方案",
+   "publisher": "申豐特用應材",
+   "url": "https://www.shinfoong.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "Products and business overview",
+   "publisher": "Kumho Petrochemical",
+   "url": "https://www.kkpc.com/eng/",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "國際中橡與土耳其OYAK合作 新廠明年第4季試產（2025-12-03）",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202512030316.aspx",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "Reinforcing Carbon Blacks",
+   "publisher": "Cabot",
+   "url": "https://www.cabotcorp.com/solutions/products-plus/carbon-blacks-for-elastomer-reinforcement/reinforcing",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "正新橡膠公司與產品資訊",
+   "publisher": "正新橡膠工業",
+   "url": "https://www.cst.com.tw/about.php",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "Our Story（建大沿革）",
+   "publisher": "建大工業",
+   "url": "https://www.kendatire.com/en-us/our-story/",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "Rubber conveyor belt products",
+   "publisher": "鑫永銓",
+   "url": "https://www.hyc-king.com/index_en.php",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "Products & Innovation",
+   "publisher": "Bridgestone",
+   "url": "https://www.bridgestone.com/products/",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "The Group",
+   "publisher": "Michelin",
+   "url": "https://www.michelin.com/en/group",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "長興產品類別",
+   "publisher": "長興材料工業",
+   "url": "https://www.eternal-group.com/Product",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "About Nan Pao",
+   "publisher": "南寶樹脂",
+   "url": "https://www.nanpao.com/about.aspx",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "About Tex Year",
+   "publisher": "德淵企業",
+   "url": "https://www.texyear.com/about_us.php",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "展宇公司簡介（主要經營業務）",
+   "publisher": "鉅亨網",
+   "url": "https://www.cnyes.com/twstock/1776/company/profile",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "Arkema group profile",
+   "publisher": "Arkema",
+   "url": "https://www.arkema.com/global/en/arkema-group/profile/",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "UPC company profile",
+   "publisher": "聯成化學科技",
+   "url": "https://www.upc.com.tw/en/StaticPage/company_profile",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "永光化學產品項目",
+   "publisher": "永光化學",
+   "url": "https://www.ecic.com/product/",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "Pigments",
+   "publisher": "DIC",
+   "url": "https://www.dic-global.com/en/products/pigments.html",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "精密化學品與基礎化學品",
+   "publisher": "三福化工",
+   "url": "https://www.sfchem.com.tw/zh-hant/product/list/43",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "勝一化工：產品應用與公司介紹",
+   "publisher": "勝一化工",
+   "url": "https://www.shinychem.com.tw/zh-tw/html/main",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "磐亞產品與技術",
+   "publisher": "磐亞",
+   "url": "https://www.pacc.com.tw/index_tw.php",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "關於大洋",
+   "publisher": "大洋塑膠工業",
+   "url": "https://www.opc.com.tw/zh-tw/a1/關於大洋.html",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "San Fang products",
+   "publisher": "三芳化學工業",
+   "url": "https://www.sanfang.com/en/",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "CLARINO man-made leather",
+   "publisher": "Kuraray",
+   "url": "https://www.kuraray.com/global-en/products/clarino/",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "瓶胚產品",
+   "publisher": "宏全國際",
+   "url": "https://www.honchuan.com/tw/products/pet-preform",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "永裕塑膠：經營理念及展望（廠別）",
+   "publisher": "永裕塑膠",
+   "url": "https://www.yonyu.com.tw/yonyu/about.php?sn=1",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "Product search",
+   "publisher": "Amcor",
+   "url": "https://www.amcor.com/products/search",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "東陽公司簡介",
+   "publisher": "東陽事業集團",
+   "url": "https://www.tyg.com.tw/about-us/corporate-profile/",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "帝寶工業 109 年度年報（業務範圍與產製過程）",
+   "publisher": "帝寶工業",
+   "url": "https://www.depo.com.tw/_i/assets/file/investora/37228a9097bc4922c6075fc48af39cf7.pdf",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "富強鑫法人說明會簡報（2025-04-17）",
+   "publisher": "富強鑫精密工業",
+   "url": "https://www.fcs.com.tw/pdf/6528/1140417%E6%B3%95%E8%AA%AA%E6%9C%83-%E4%B8%AD.pdf",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "銓寶工業產品介紹",
+   "publisher": "銓寶工業",
+   "url": "https://www.chumpower.com/tw/index.html",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "Haitian International: machines and solutions",
+   "publisher": "Haitian International",
+   "url": "https://haitianinter.com/",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "Product information",
+   "publisher": "Nissei Plastic Industrial",
+   "url": "https://www.nisseiplastic.com/en/products/",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "Injection moulding solutions",
+   "publisher": "ENGEL",
+   "url": "https://www.engelglobal.com/en/home",
+   "checked": "2026-12-27"
+  },
+  "a56": {
+   "title": "ARBURG: Company description (facts and figures)",
+   "publisher": "ARBURG",
+   "url": "https://www.arburg.com/en/company/facts-and-figures/",
+   "checked": "2026-12-27"
+  },
+  "a57": {
+   "title": "上品產品總覽",
+   "publisher": "上品綜合工業",
+   "url": "https://www.alliedsupreme.com/tw/product/product",
+   "checked": "2026-12-27"
+  },
+  "a58": {
+   "title": "Separation technology",
+   "publisher": "Sulzer",
+   "url": "https://www.sulzer.com/en/products/separation-technology",
+   "checked": "2026-12-27"
+  },
+  "a59": {
+   "title": "Plastics industry solutions",
+   "publisher": "Coperion",
+   "url": "https://www.coperion.com/en/industries/plastics",
+   "checked": "2026-12-27"
+  },
+  "a60": {
+   "title": "中鼎集團電子報 No.465：阿曼蒸汽裂解裝置統包工程",
+   "publisher": "中鼎集團",
+   "url": "https://www.ctci.com/e-newsletter/CH/465/discover-reliable/",
+   "checked": "2026-12-27"
+  },
+  "a61": {
+   "title": "Ethylene",
+   "publisher": "Technip Energies",
+   "url": "https://www.ten.com/en/markets/ethylene",
+   "checked": "2026-12-27"
+  },
+  "a62": {
+   "title": "New ASTM standard covers the Resin Identification Code",
+   "publisher": "ASTM International",
+   "url": "https://www.astm.org/news/resin-identification-nd10",
+   "checked": "2026-12-27"
+  },
+  "a63": {
+   "title": "Understanding Recycling Resin Identification Codes",
+   "publisher": "University of Illinois Extension",
+   "url": "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2025-09-14-understanding-recycling-resin-identification-codes",
+   "checked": "2026-12-27"
+  },
+  "a64": {
+   "title": "應標示之食品器具、食品容器或包裝品項公告新聞",
+   "publisher": "衛生福利部",
+   "url": "https://www.mohw.gov.tw/fp-16-21947-1.html",
+   "checked": "2026-12-27"
+  },
+  "a65": {
+   "title": "Avoiding common injection molding defects",
+   "publisher": "Protolabs",
+   "url": "https://www.protolabs.com/resources/design-tips/injection-molding-defects-and-how-to-avoid-them/",
+   "checked": "2026-12-27"
+  },
+  "a66": {
+   "title": "Using ejector pins properly on molded parts",
+   "publisher": "Protolabs",
+   "url": "https://www.protolabs.com/resources/design-tips/using-ejector-pins-properly-on-molded-parts/",
+   "checked": "2026-12-27"
+  },
+  "a67": {
+   "title": "TAIPOL SBR",
+   "publisher": "台橡",
+   "url": "https://www.tsrc.com.tw/products-services/sbr/",
+   "checked": "2026-12-27"
+  },
+  "a68": {
+   "title": "EVA 產品資訊與用途",
+   "publisher": "亞洲聚合",
+   "url": "https://www.apc.com.tw/zh-tw/dirProduct/frmProduct2.aspx",
+   "checked": "2026-12-27"
+  },
+  "a69": {
+   "title": "國喬產品介紹：尼龍 6,6",
+   "publisher": "國喬石油化學",
+   "url": "https://www.gppc.com.tw/gppc/product-6.asp",
+   "checked": "2026-12-27"
+  },
+  "a70": {
+   "title": "永裕塑膠：塑膠成形製程",
+   "publisher": "永裕塑膠",
+   "url": "https://www.yonyu.com.tw/yonyu/service.php?sn=4",
+   "checked": "2026-12-27"
+  },
+  "a71": {
+   "title": "新規上場会社概要：GMSグループ（2026-03-02）",
+   "publisher": "日本取引所グループ",
+   "url": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000000og5p-att/04GMSGroup-Outline.pdf",
+   "checked": "2026-12-27"
+  }
+ }
+}

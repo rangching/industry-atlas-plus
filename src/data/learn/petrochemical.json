@@ -1,0 +1,366 @@
+{
+ "slug": "petrochemical",
+ "goals": [
+  {
+   "zh": "說出原油變成塑膠粒要經過哪幾個步驟",
+   "en": "Name the steps that turn crude oil into plastic pellets"
+  },
+  {
+   "zh": "指出料斗、螺桿、模具和鎖模各在做什麼",
+   "en": "Point out what the hopper, screw, mold and clamp each do"
+  },
+  {
+   "zh": "用實驗判斷哪些條件會改變鎖模力和冷卻時間",
+   "en": "Use the lab to find what changes clamp force and cooling time"
+  }
+ ],
+ "life": {
+  "zh": "手邊的塑膠盒和瓶蓋，常是一次次重複做出來的。眼前這台射出成型機，把塑膠粒熔化後打進模具，冷卻後就是成品。",
+  "en": "Many tubs and caps around you are made over and over the same way. This injection molding machine melts pellets, shoots them into a mold and cools the product."
+ },
+ "plain": {
+  "hopper-dryer": {
+   "zh": "機器頭頂的大漏斗，先把塑膠粒裝好、需要時烘乾，再往下送。像磨豆機上面裝豆子的豆槽。",
+   "en": "The big funnel on top holds pellets, dries them if needed and feeds them down, like the bean hopper on a coffee grinder."
+  },
+  "screw": {
+   "zh": "一根會轉也會前進的螺桿：轉的時候把料熔化、往前送，再一推打進模具。像擠花袋加上攪拌棒。",
+   "en": "This rod turns and slides. Turning, it melts and moves plastic; then it pushes it into the mold, like a mixer and a piping bag in one."
+  },
+  "barrel": {
+   "zh": "包著螺桿的厚鐵管，外面一圈圈加熱器讓塑膠變軟到能流動。像熱熔膠槍的加熱管。",
+   "en": "A thick metal tube around the screw, wrapped in heaters that soften plastic until it flows, like the heated barrel of a glue gun."
+  },
+  "nozzle": {
+   "zh": "熔化的塑膠從這個尖嘴進入模具。熱澆道讓路上的塑膠保持熱熱的、不凝固，像保溫的水管。",
+   "en": "Melted plastic enters the mold through this tip. A hot runner keeps it warm along the way so it does not set, like an insulated pipe."
+  },
+  "mold": {
+   "zh": "兩塊合起來中間有空間的鋼塊，空間長什麼樣，做出來就是什麼樣。像做雞蛋糕的鐵模。",
+   "en": "Two steel blocks with a space between them; the shape of that space is the shape you get, like a waffle iron."
+  },
+  "cooling-channel": {
+   "zh": "模具裡藏著水管，讓水把熱帶走，塑膠才會變硬。像把熱湯碗泡在冷水裡降溫。",
+   "en": "Water pipes hidden in the mold carry heat away so the plastic hardens, like standing a hot bowl of soup in cool water."
+  },
+  "toggle-clamp": {
+   "zh": "像手肘一樣的連桿，伸直時能頂住很大的力，把模具壓得緊緊的。像用伸直的手臂頂住門。",
+   "en": "Elbow-like links can hold back a huge force once nearly straight, keeping the mold shut, like bracing a door with a straight arm."
+  },
+  "tie-bar": {
+   "zh": "四根粗鋼柱把幾塊厚鋼板串在一起，承受鎖模的拉力，也當滑軌。像活頁夾的金屬桿。",
+   "en": "Four stout steel posts join thick plates, take the pull of clamping and act as guide rails, like the rods of a binder."
+  },
+  "ejector": {
+   "zh": "模具打開後，幾根小針從後面一推，成品就掉下來。像從製冰盒底部把冰塊頂出來。",
+   "en": "After the mold opens, small pins push from behind and the part drops free, like popping ice cubes out of a tray from below."
+  },
+  "drive-unit": {
+   "zh": "讓螺桿轉動和前進的力氣來源，用油壓或電動馬達。像腳踏車上的雙腿，只是動作要非常準。",
+   "en": "The muscle that turns and pushes the screw, using oil pressure or electric motors, like your legs on a bike but far more precise."
+  },
+  "oil-terminal": {
+   "zh": "油輪把原油送到港口，先存進大圓桶槽，再慢慢送去加工。像家裡的水塔先存水。",
+   "en": "Ships bring crude oil to port, where big round tanks hold it until it is processed, like a rooftop tank storing water."
+  },
+  "distillation": {
+   "zh": "一座很高的塔，把原油加熱後，輕的往上、重的留下。像煮湯時熱氣往上，在鍋蓋凝成水珠。",
+   "en": "A very tall tower: heated crude splits as light parts rise and heavy ones stay, like steam rising from soup and beading on the lid."
+  },
+  "cracker": {
+   "zh": "用很高的熱把大分子切成小分子，好拿來重新組合。像把長串積木拆成一塊一塊。",
+   "en": "Intense heat snaps big molecules into small ones for rebuilding, like pulling a long brick chain into single pieces."
+  },
+  "polymer-reactor": {
+   "zh": "在這裡，小分子手牽手接成很長的鏈，氣體變成固體塑膠。像把迴紋針一個個串成長鏈。",
+   "en": "Here small molecules hook together into very long chains and gas becomes solid plastic, like linking paper clips one by one."
+  },
+  "pelletizing": {
+   "zh": "把塑膠擠成細條再切成小顆，裝進高高的料倉。像把麵團壓成麵條再切成小段。",
+   "en": "Plastic is squeezed into strands, chopped into bits and stored in tall silos, like pressing dough into noodles and snipping them."
+  },
+  "sphere-piperack": {
+   "zh": "大圓球存放加壓的原料，架高的管子把原料送到各工廠。像城市裡的水庫和自來水管。",
+   "en": "Big spheres store pressurized feedstock and raised pipes carry it between plants, like a city’s reservoirs and water mains."
+  },
+  "flare-cooling": {
+   "zh": "燃燒塔把臨時排出的可燃氣體燒掉；水塔幫熱水降溫再利用。像廚房的排風和散熱裝置。",
+   "en": "The flare burns off flammable gas released in a pinch; the towers cool warm water for reuse, like a kitchen’s safety vent and fan."
+  },
+  "molding-shop": {
+   "zh": "放著很多台成型機的工廠，換上不同模具，就做出不同東西。像換模型的餅乾工廠。",
+   "en": "A factory full of molding machines: change the mold and you change the product, like a cookie bakery swapping cutters."
+  }
+ },
+ "basic": [
+  1,
+  2,
+  4
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "每個模穴大小不變，一次從做 2 個改成做 4 個，需要的鎖模力會怎樣？",
+    "en": "Each cavity stays the same size. The mold goes from 2 cavities to 4. What happens to the clamp force needed?"
+   },
+   "options": [
+    {
+     "zh": "大致不變",
+     "en": "No real change"
+    },
+    {
+     "zh": "大約 2 倍",
+     "en": "About 2 times"
+    },
+    {
+     "zh": "大約 4 倍",
+     "en": "About 4 times"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "area": 150,
+    "cav": 2,
+    "wall": 2,
+    "melt": 230,
+    "mold": 40
+   },
+   "to": {
+    "area": 150,
+    "cav": 4,
+    "wall": 2,
+    "melt": 230,
+    "mold": 40
+   },
+   "change": {
+    "zh": "穴數 2 → 4",
+    "en": "Cavities 2 → 4"
+   },
+   "watch": 0,
+   "expect": [
+    1.95,
+    2.05
+   ],
+   "why": {
+    "zh": "熔膠壓力作用的總面積加倍，撐開模具的力也加倍，所以鎖模力約為 2 倍。一次做越多個，需要的機台越大。",
+    "en": "The total area under melt pressure doubles, so the opening force and clamp force double. More cavities per shot calls for a bigger machine."
+   },
+   "seen": {
+    "zh": "鎖模力（F）：107 公噸力（1,050 kN） → 214 公噸力（2,100 kN）",
+    "en": "Clamp force (F): 107 tonnes-force (1,050 kN) → 214 tonnes-force (2,100 kN)"
+   }
+  },
+  {
+   "q": {
+    "zh": "其他條件不變，塑件壁厚從 2 mm 改成 4 mm，冷卻時間會怎樣？",
+    "en": "With everything else unchanged, wall thickness goes from 2 mm to 4 mm. What happens to cooling time?"
+   },
+   "options": [
+    {
+     "zh": "大約 2 倍",
+     "en": "About 2 times"
+    },
+    {
+     "zh": "大致不變",
+     "en": "No real change"
+    },
+    {
+     "zh": "大約 4 倍",
+     "en": "About 4 times"
+    }
+   ],
+   "answer": 2,
+   "from": {
+    "area": 150,
+    "cav": 2,
+    "wall": 2,
+    "melt": 230,
+    "mold": 40
+   },
+   "to": {
+    "area": 150,
+    "cav": 2,
+    "wall": 4,
+    "melt": 230,
+    "mold": 40
+   },
+   "change": {
+    "zh": "壁厚 2 mm → 4 mm",
+    "en": "Wall 2 mm → 4 mm"
+   },
+   "watch": 1,
+   "expect": [
+    3.8,
+    4.2
+   ],
+   "why": {
+    "zh": "熱要從中心傳到模壁，距離加倍、要排出的熱也加倍，兩者相乘約 4 倍。所以塑膠產品常盡量做薄，再靠加強肋撐住。",
+    "en": "Heat must travel twice as far and there is twice as much of it, so the time is about four times. That is why designers keep walls thin and add ribs."
+   },
+   "seen": {
+    "zh": "冷卻時間（t）：6.3 秒 → 25.1 秒",
+    "en": "Cooling time (t): 6.3 s → 25.1 s"
+   }
+  },
+  {
+   "q": {
+    "zh": "模具溫度從 40 °C 降到 20 °C，冷卻時間會怎樣？",
+    "en": "The mold temperature drops from 40 °C to 20 °C. What happens to cooling time?"
+   },
+   "options": [
+    {
+     "zh": "只少一成多",
+     "en": "Just over 10% shorter"
+    },
+    {
+     "zh": "大約少一半",
+     "en": "About half as long"
+    },
+    {
+     "zh": "大約少三分之一",
+     "en": "About a third shorter"
+    }
+   ],
+   "answer": 0,
+   "from": {
+    "area": 150,
+    "cav": 2,
+    "wall": 2,
+    "melt": 230,
+    "mold": 40
+   },
+   "to": {
+    "area": 150,
+    "cav": 2,
+    "wall": 2,
+    "melt": 230,
+    "mold": 20
+   },
+   "change": {
+    "zh": "模溫 40 °C → 20 °C",
+    "en": "Mold 40 °C → 20 °C"
+   },
+   "watch": 1,
+   "expect": [
+    0.83,
+    0.9
+   ],
+   "why": {
+    "zh": "重要的是塑膠和模具的溫差比例，不是模溫本身的倍數。熔膠是 230 °C，模具再低 20 度，影響有限，冷卻時間只少約 13%。",
+    "en": "What counts is the ratio of temperature gaps, not the mold setting by itself. With melt at 230 °C, 20 degrees cooler helps only about 13%."
+   },
+   "seen": {
+    "zh": "冷卻時間（t）：6.3 秒 → 5.4 秒",
+    "en": "Cooling time (t): 6.3 s → 5.4 s"
+   }
+  }
+ ],
+ "review": [
+  "distillation",
+  "cracker",
+  "polymer-reactor",
+  "pelletizing",
+  "hopper-dryer",
+  "screw",
+  "toggle-clamp",
+  "cooling-channel",
+  "ejector",
+  "nozzle"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "鎖模力就是把塑膠打進模具用的力量。",
+    "en": "Clamp force is the force that pushes plastic into the mold."
+   },
+   "fact": {
+    "zh": "鎖模力是把兩半模具壓住的力，用來抵抗熔膠往外撐；推料進去的是螺桿。",
+    "en": "Clamp force holds the mold halves shut against the outward push of the melt; the screw is what pushes plastic in."
+   },
+   "src": [
+    "b9",
+    "b6"
+   ]
+  },
+  {
+   "say": {
+    "zh": "塑膠粒拆袋就能直接用，乾不乾燥沒差。",
+    "en": "Pellets can go straight from the bag into the machine, dry or not."
+   },
+   "fact": {
+    "zh": "有些塑膠會吸水，例如 ABS 料牌 Terluran GP-22 的資料表就列出 80 °C、2–4 小時的乾燥條件。",
+    "en": "Some plastics absorb water; the datasheet for the ABS grade Terluran GP-22 lists drying at 80 °C for 2–4 hours."
+   },
+   "src": [
+    "b5"
+   ]
+  },
+  {
+   "say": {
+    "zh": "燃燒塔冒出火焰，就代表工廠一定出事了。",
+    "en": "A flame on the flare stack means the plant has had an accident."
+   },
+   "fact": {
+    "zh": "燃燒塔是處理可燃廢氣的裝置，主要當安全設備，也用於間歇排放；看到火焰要看官方或公司公告才知道原因。",
+    "en": "A flare treats flammable waste gas, mainly as a safety device and also for intermittent streams; official notices tell why it is burning."
+   },
+   "src": [
+    "b25"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "熱澆道省料，但模具比較複雜。什麼情況下值得用？",
+    "en": "Hot runners save material but make molds more complex. When are they worth it?"
+   },
+   "hint": {
+    "zh": "看「噴嘴與熱澆道」零件，再想一款產品要做一百個和一百萬個時，省下的料差多少。",
+    "en": "Use the nozzle and hot runner part, then compare the material saved on a run of a hundred versus a million parts."
+   },
+   "src": [
+    "b14",
+    "b13"
+   ]
+  },
+  {
+   "q": {
+    "zh": "全電式機台每公斤耗能較低，工廠該馬上汰換舊的油壓機嗎？",
+    "en": "All-electric machines use less energy per kilogram. Should a factory replace its hydraulic ones right away?"
+   },
+   "hint": {
+    "zh": "看「射出與螺桿驅動」的耗能比較，再想新機價格、舊機壽命、產量多寡和製造新機也要耗能。",
+    "en": "Use the energy figures on the drive part, then weigh machine price, remaining life, output and the energy needed to build new machines."
+   },
+   "src": [
+    "b17"
+   ]
+  }
+ ],
+ "recap": [
+  {
+   "zh": "原油經分餾和裂解得到小分子，再聚合成塑膠粒。",
+   "en": "Distillation and cracking give small molecules that polymerize into pellets."
+  },
+  {
+   "zh": "螺桿把塑膠粒熔化推進模具，冷卻後頂出成品。",
+   "en": "The screw melts pellets into the mold; the cooled part is then ejected."
+  },
+  {
+   "zh": "鎖模機構壓住模具，抵抗熔膠往外撐的力量。",
+   "en": "The clamp holds the mold shut against the outward push of the melt."
+  }
+ ],
+ "after": {
+  "zh": "走完後再點開「模具冷卻水路」和「噴嘴與熱澆道」，想想哪一個能讓生產更快、哪一個能省料。",
+  "en": "Then open the cooling channel and nozzle parts, and discuss which one speeds production and which one saves material."
+ },
+ "words": [
+  "裂解",
+  "聚合",
+  "塑膠粒",
+  "鎖模力",
+  "模穴"
+ ]
+}

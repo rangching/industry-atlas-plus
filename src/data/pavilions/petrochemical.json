@@ -1,0 +1,3265 @@
+{
+ "slug": "petrochemical",
+ "title": {
+  "zh": "石化塑膠館",
+  "en": "Petrochemicals & Plastics"
+ },
+ "tagline": {
+  "zh": "跟著一顆塑膠粒，從原油走到手上的塑膠杯",
+  "en": "Follow one plastic pellet from crude oil to the cup in your hand"
+ },
+ "intro": {
+  "zh": "塑膠盒、寶特瓶、輪胎和接著劑，很多都可以往回追到原油。原油經分餾與裂解得到小分子，聚合成塑膠粒，再由成型機做成製品。本館依序分成六層，說明各層在做什麼、有哪些公司。內容僅供認識產業，不構成任何投資建議。",
+  "en": "Tubs, bottles, tires and adhesives can often be traced back to crude oil. Distillation and cracking yield small molecules, polymerization makes pellets, and molding machines shape products. Six layers show what happens and who does it. Educational only, not investment advice."
+ },
+ "layers": [
+  {
+   "id": "refining",
+   "name": {
+    "zh": "煉油、裂解與中間原料",
+    "en": "Refining, cracking and intermediates"
+   },
+   "summary": {
+    "zh": "旅程從原油開始。煉油廠依沸點把原油分開，其中的石油腦送進裂解爐，在高溫下斷成乙烯、丙烯這類小分子；苯、二甲苯等芳香烴也在這一段取得，再製成各種中間原料。",
+    "en": "The journey starts with crude oil. Refineries separate it by boiling point; naphtha goes to crackers, where heat breaks it into small molecules such as ethylene and propylene. Aromatics such as benzene and xylene are also recovered here and turned into intermediates."
+   },
+   "segments": [
+    {
+     "id": "refinery-cracker",
+     "name": {
+      "zh": "煉油與輕油裂解",
+      "en": "Refining and naphtha cracking"
+     },
+     "note": {
+      "zh": "裂解是把大分子打斷成小分子。得到的乙烯、丙烯、丁二烯，是做塑膠與橡膠的基本原料。",
+      "en": "Cracking breaks large molecules into small ones. The ethylene, propylene and butadiene it yields are the building blocks of plastics and rubber."
+     },
+     "companies": [
+      {
+       "id": "6505",
+       "role": {
+        "zh": "煉油並裂解產乙烯，年產能 293.5 萬噸（2025 年版）",
+        "en": "Refines oil and cracks for ethylene, 2.935 Mt/y (2025 edition)"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "cpc-taiwan",
+       "role": {
+        "zh": "裂解生產乙烯，年產能 107 萬噸（2025 年版）",
+        "en": "Cracks naphtha for ethylene; 1.07 Mt/y capacity (2025 edition)"
+       },
+       "src": [
+        "a2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "intermediate",
+     "name": {
+      "zh": "芳香烴與中間原料",
+      "en": "Aromatics and intermediates"
+     },
+     "note": {
+      "zh": "中間原料是裂解產物與塑膠之間的一站，例如苯乙烯、乙二醇、丙烯腈，再往下才聚合或配製成材料。",
+      "en": "Intermediates sit between cracker output and finished polymers. Styrene, ethylene glycol and acrylonitrile are later polymerized or formulated into materials."
+     },
+     "companies": [
+      {
+       "id": "1326",
+       "role": {
+        "zh": "生產苯、二甲苯、苯乙烯、酚、丙酮與 PTA 等原料",
+        "en": "Makes benzene, xylenes, styrene, phenol, acetone and PTA"
+       },
+       "src": [
+        "a1",
+        "a3"
+       ]
+      },
+      {
+       "id": "1314",
+       "role": {
+        "zh": "生產丙烯腈；2026 年 11 月公告停止小港廠己內醯胺產線",
+        "en": "Makes acrylonitrile; announced closure of its Xiaogang caprolactam line in Nov 2026"
+       },
+       "src": [
+        "a4",
+        "a5"
+       ]
+      },
+      {
+       "id": "1710",
+       "role": {
+        "zh": "把乙烯製成環氧乙烷與乙二醇，供聚酯等用途",
+        "en": "Turns ethylene into ethylene oxide and glycol for polyester and other uses"
+       },
+       "src": [
+        "a6"
+       ]
+      },
+      {
+       "id": "1709",
+       "role": {
+        "zh": "生產烷基苯、壬酚、十二烷酚與氫化石油樹脂",
+        "en": "Makes alkylbenzene, nonylphenol, dodecylphenol and hydrogenated resins"
+       },
+       "src": [
+        "a7"
+       ]
+      },
+      {
+       "id": "1714",
+       "role": {
+        "zh": "生產正烷屬烴與直鏈烷基苯，是清潔劑的原料",
+        "en": "Makes n-paraffins and linear alkylbenzene, raw materials for detergents"
+       },
+       "src": [
+        "a8"
+       ]
+      },
+      {
+       "id": "BAS.DE",
+       "role": {
+        "zh": "化學品事業生產石化產品與中間體，供下游化工使用",
+        "en": "Its chemicals segment makes petrochemicals and intermediates"
+       },
+       "src": [
+        "a9"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resin",
+   "name": {
+    "zh": "塑膠與纖維原料",
+    "en": "Plastics and fiber resins"
+   },
+   "summary": {
+    "zh": "把小分子一個接一個接成長鏈，稱為聚合。反應出來的粉末或熔體再經混合、擠出、切粒，就成了加工廠用的塑膠粒。不同的單體和鏈的排法，決定了軟硬、透明度與耐熱。",
+    "en": "Joining small molecules into long chains is called polymerization. The powder or melt is compounded, extruded and cut into pellets for processors. Monomer choice and chain structure set stiffness, clarity and heat resistance."
+   },
+   "segments": [
+    {
+     "id": "polyolefin",
+     "name": {
+      "zh": "聚乙烯與聚丙烯",
+      "en": "Polyethylene and polypropylene"
+     },
+     "note": {
+      "zh": "聚烯烴常見於袋子、瓶罐、盒蓋。高密度聚乙烯較硬，低密度聚乙烯較軟，聚丙烯較耐熱。",
+      "en": "Polyolefins appear in bags, bottles and lids. HDPE is stiffer, LDPE softer, and polypropylene more heat resistant."
+     },
+     "companies": [
+      {
+       "id": "1301",
+       "role": {
+        "zh": "台灣廠生產高密度、線性低密度聚乙烯與 EVA 塑膠粒",
+        "en": "Its Taiwan plants make HDPE, LLDPE and EVA pellets"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "1304",
+       "role": {
+        "zh": "生產低密度、高密度、線性聚乙烯與 EVA 塑膠粒",
+        "en": "Makes LDPE, HDPE, LLDPE and EVA pellets"
+       },
+       "src": [
+        "a10"
+       ]
+      },
+      {
+       "id": "1308",
+       "role": {
+        "zh": "以低密度聚乙烯與 EVA 塑膠粒為主，供薄膜與發泡",
+        "en": "Mainly LDPE and EVA pellets for film and foam grades"
+       },
+       "src": [
+        "a11"
+       ]
+      },
+      {
+       "id": "LYB",
+       "role": {
+        "zh": "生產聚乙烯、聚丙烯等聚合物，並發展聚烯烴技術",
+        "en": "Produces polymers and develops polyolefin process technology"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "DOW",
+       "role": {
+        "zh": "包裝與特用塑膠事業生產聚乙烯樹脂",
+        "en": "Its packaging and specialty plastics segment makes polyethylene"
+       },
+       "src": [
+        "a13"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pvc",
+     "name": {
+      "zh": "聚氯乙烯（PVC）",
+      "en": "PVC"
+     },
+     "note": {
+      "zh": "PVC 由氯乙烯聚合而成，加塑化劑可由硬變軟，用在水管、膠布、膠皮與電線外皮。",
+      "en": "PVC is polymerized from vinyl chloride. Plasticizers turn it from rigid to flexible, for pipe, sheeting, leatherette and cable jackets."
+     },
+     "companies": [
+      {
+       "id": "1301",
+       "role": {
+        "zh": "生產氯乙烯單體與 PVC 塑膠粉，供下游加工",
+        "en": "Makes vinyl chloride monomer and PVC resin for processors"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "1305",
+       "role": {
+        "zh": "生產 PVC 粉，再自行加工成膠布、膠皮與管材",
+        "en": "Makes PVC resin and processes it into sheeting, leatherette and pipe"
+       },
+       "src": [
+        "a14"
+       ]
+      },
+      {
+       "id": "4063.T",
+       "role": {
+        "zh": "聚氯乙烯樹脂是化學事業的主要產品之一",
+        "en": "PVC resin is one of the main products of its chemical business"
+       },
+       "src": [
+        "a15"
+       ]
+      },
+      {
+       "id": "WLK",
+       "role": {
+        "zh": "在北美生產乙烯基原料，也做 PVC 複合料與管材",
+        "en": "North American vinyls producer that also makes PVC compounds and pipe"
+       },
+       "src": [
+        "a16"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "styrenic",
+     "name": {
+      "zh": "苯乙烯系塑膠",
+      "en": "Styrenic plastics"
+     },
+     "note": {
+      "zh": "以苯乙烯為主要單體，包括聚苯乙烯（PS）、發泡聚苯乙烯（EPS，俗稱保麗龍）與 ABS。",
+      "en": "Styrene-based plastics include polystyrene (PS), expanded polystyrene (EPS) and ABS."
+     },
+     "companies": [
+      {
+       "id": "1326",
+       "role": {
+        "zh": "塑膠部生產聚苯乙烯、ABS 與聚丙烯等塑膠粒",
+        "en": "Its plastics units make PS, ABS and polypropylene pellets"
+       },
+       "src": [
+        "a1",
+        "a3"
+       ]
+      },
+      {
+       "id": "1309",
+       "role": {
+        "zh": "生產發泡級聚苯乙烯、ABS 與通用級聚苯乙烯",
+        "en": "Makes expandable polystyrene, ABS and general-purpose polystyrene"
+       },
+       "src": [
+        "a17"
+       ]
+      },
+      {
+       "id": "1312",
+       "role": {
+        "zh": "生產苯乙烯單體、ABS 樹脂與尼龍 66",
+        "en": "Makes styrene monomer, ABS resin and nylon 66"
+       },
+       "src": [
+        "a18",
+        "a69"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fiber",
+     "name": {
+      "zh": "聚酯與纖維原料",
+      "en": "Polyester and fiber resins"
+     },
+     "note": {
+      "zh": "同樣是聚合物，拉成絲就是纖維，做成粒子可再製瓶子。PET 是最常見的聚酯。",
+      "en": "The same polymer can be spun into fiber or pelletized for bottles. PET is the most common polyester."
+     },
+     "companies": [
+      {
+       "id": "1402",
+       "role": {
+        "zh": "生產 PTA、聚酯粒、聚酯纖維與聚酯瓶胚",
+        "en": "Makes PTA, polyester chips, fibers and PET preforms"
+       },
+       "src": [
+        "a19"
+       ]
+      },
+      {
+       "id": "1409",
+       "role": {
+        "zh": "生產瓶用聚酯粒、聚酯纖維與工程塑膠",
+        "en": "Makes bottle-grade PET chips, polyester fiber and engineering plastics"
+       },
+       "src": [
+        "a20"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rubber",
+   "name": {
+    "zh": "合成橡膠與橡膠製品",
+    "en": "Synthetic rubber and rubber goods"
+   },
+   "summary": {
+    "zh": "橡膠的分子鏈可以拉長再彈回。合成橡膠多以丁二烯、苯乙烯、丙烯腈等石化原料聚合，再與碳黑等配料混合、成型、硫化，變成輪胎、手套或輸送帶。",
+    "en": "Rubber chains stretch and spring back. Synthetic rubbers are polymerized from petrochemicals such as butadiene, styrene and acrylonitrile, then compounded with fillers, shaped and vulcanized into tires, gloves or belts."
+   },
+   "segments": [
+    {
+     "id": "synthetic-rubber",
+     "name": {
+      "zh": "合成橡膠與乳膠",
+      "en": "Synthetic rubber and latex"
+     },
+     "note": {
+      "zh": "塊狀橡膠常用於輪胎與鞋底；乳膠是橡膠微粒分散在水中的液體，可浸漬成手套或做塗層。",
+      "en": "Solid rubber goes into tires and soles. Latex is rubber dispersed in water, used for dipped gloves and coatings."
+     },
+     "companies": [
+      {
+       "id": "2103",
+       "role": {
+        "zh": "生產 SBR、BR、NBR 合成橡膠與 SBS 彈性體",
+        "en": "Makes SBR, BR and NBR rubbers and SBS elastomers"
+       },
+       "src": [
+        "a21"
+       ]
+      },
+      {
+       "id": "2108",
+       "role": {
+        "zh": "生產合成乳膠與丁腈橡膠，乳膠多用於浸漬手套",
+        "en": "Makes synthetic latex and nitrile rubber; latex mainly for dipped gloves"
+       },
+       "src": [
+        "a22"
+       ]
+      },
+      {
+       "id": "6582",
+       "role": {
+        "zh": "生產丁苯、丁腈與水性壓克力等乳膠材料",
+        "en": "Makes SBR, NBR and waterborne acrylic latexes"
+       },
+       "src": [
+        "a23"
+       ]
+      },
+      {
+       "id": "011780.KS",
+       "role": {
+        "zh": "生產 SBR、NBR 等合成橡膠，也做合成樹脂",
+        "en": "Makes synthetic rubbers such as SBR and NBR, plus synthetic resins"
+       },
+       "src": [
+        "a24"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "carbon-black",
+     "name": {
+      "zh": "碳黑",
+      "en": "Carbon black"
+     },
+     "note": {
+      "zh": "碳黑是很細的碳粒子，混進橡膠可增加強度與耐磨，輪胎的黑色主要來自它。",
+      "en": "Carbon black is a very fine carbon powder that reinforces rubber against wear and gives tires their color."
+     },
+     "companies": [
+      {
+       "id": "2104",
+       "role": {
+        "zh": "經營碳黑事業，在台灣、美國、印度等地設廠",
+        "en": "Carbon black maker with plants in Taiwan, the US and India"
+       },
+       "src": [
+        "a25"
+       ]
+      },
+      {
+       "id": "CBT",
+       "role": {
+        "zh": "供應輪胎胎面與工業橡膠用的補強碳黑",
+        "en": "Supplies reinforcing carbon black for tire treads and industrial rubber"
+       },
+       "src": [
+        "a26"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rubber-product",
+     "name": {
+      "zh": "輪胎與橡膠製品",
+      "en": "Tires and rubber goods"
+     },
+     "note": {
+      "zh": "成型後的橡膠要經過硫化，讓分子鏈彼此搭橋，才會固定形狀並保有彈性。",
+      "en": "Shaped rubber is vulcanized, which cross-links the chains so parts keep their shape and stay elastic."
+     },
+     "companies": [
+      {
+       "id": "2105",
+       "role": {
+        "zh": "製造轎車、卡客車、機車與自行車輪胎",
+        "en": "Makes passenger, truck, motorcycle and bicycle tires"
+       },
+       "src": [
+        "a27"
+       ]
+      },
+      {
+       "id": "2106",
+       "role": {
+        "zh": "1962 年以自行車胎起家，也產機車與汽車胎",
+        "en": "Began with bicycle tires in 1962; also makes motorcycle and car tires"
+       },
+       "src": [
+        "a28"
+       ]
+      },
+      {
+       "id": "2114",
+       "role": {
+        "zh": "製造耐熱、耐磨、耐油等工業用橡膠輸送帶",
+        "en": "Makes heat-, wear- and oil-resistant rubber conveyor belts"
+       },
+       "src": [
+        "a29"
+       ]
+      },
+      {
+       "id": "5108.T",
+       "role": {
+        "zh": "製造乘用車、商用車與航空器輪胎",
+        "en": "Makes passenger, commercial and aircraft tires"
+       },
+       "src": [
+        "a30"
+       ]
+      },
+      {
+       "id": "ML.PA",
+       "role": {
+        "zh": "製造輪胎，也發展高分子複合材料業務",
+        "en": "Makes tires and develops polymer composite businesses"
+       },
+       "src": [
+        "a31"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "specialty",
+   "name": {
+    "zh": "特用化學與接著劑",
+    "en": "Specialty chemicals and adhesives"
+   },
+   "summary": {
+    "zh": "這一層的量不像通用塑膠那麼大，重點在配方：讓兩個面黏住、讓材料變軟、上顏色、抵抗日曬，或作為製程中的溶劑與藥液。",
+    "en": "Volumes here are smaller than commodity plastics and the value lies in formulation: bonding surfaces, softening materials, adding color, resisting sunlight, or serving as process solvents and chemicals."
+   },
+   "segments": [
+    {
+     "id": "adhesive-resin",
+     "name": {
+      "zh": "接著劑與塗層樹脂",
+      "en": "Adhesives and coating resins"
+     },
+     "note": {
+      "zh": "熱熔膠加熱熔化、冷卻就固定；PU 與其他樹脂可作塗層、貼合材料。",
+      "en": "Hot melts set as they cool; polyurethane and other resins serve as coatings and laminating layers."
+     },
+     "companies": [
+      {
+       "id": "1717",
+       "role": {
+        "zh": "生產感壓膠、聚氨酯、不飽和聚酯等合成樹脂",
+        "en": "Makes synthetic resins such as pressure-sensitive, PU and polyester grades"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "4766",
+       "role": {
+        "zh": "生產鞋用與熱熔接著劑、塗料及建築化學品",
+        "en": "Makes footwear and hot-melt adhesives, coatings and construction chemicals"
+       },
+       "src": [
+        "a33"
+       ]
+      },
+      {
+       "id": "4720",
+       "role": {
+        "zh": "生產熱熔膠與瞬間膠等接著產品",
+        "en": "Makes hot-melt adhesives and instant glues"
+       },
+       "src": [
+        "a34"
+       ]
+      },
+      {
+       "id": "1776",
+       "role": {
+        "zh": "生產溶劑型、水性、無溶劑 PU 樹脂與 TPU 塑粒",
+        "en": "Makes solvent-based, waterborne and solvent-free PU resins and TPU pellets"
+       },
+       "src": [
+        "a35"
+       ]
+      },
+      {
+       "id": "AKE.PA",
+       "role": {
+        "zh": "特用材料事業中設有接著劑解決方案部門",
+        "en": "Runs an adhesive solutions segment within specialty materials"
+       },
+       "src": [
+        "a36"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "plasticizer-pigment",
+     "name": {
+      "zh": "塑化劑、顏料與添加劑",
+      "en": "Plasticizers, pigments and additives"
+     },
+     "note": {
+      "zh": "添加劑混進塑膠粒裡改變性質：塑化劑使 PVC 變軟，顏料上色，紫外線吸收劑延緩老化。",
+      "en": "Additives change pellet properties: plasticizers soften PVC, pigments color it and UV absorbers slow aging."
+     },
+     "companies": [
+      {
+       "id": "1313",
+       "role": {
+        "zh": "生產苯酐與塑化劑，塑化劑用來讓塑膠變柔軟",
+        "en": "Makes phthalic anhydride and plasticizers that soften plastics"
+       },
+       "src": [
+        "a37"
+       ]
+      },
+      {
+       "id": "1711",
+       "role": {
+        "zh": "生產色料與特用化學品，含紫外線吸收劑",
+        "en": "Makes colorants and specialty chemicals, including UV absorbers"
+       },
+       "src": [
+        "a38"
+       ]
+      },
+      {
+       "id": "4631.T",
+       "role": {
+        "zh": "供應塑膠、塗料與印刷油墨用顏料",
+        "en": "Supplies pigments for plastics, coatings and printing inks"
+       },
+       "src": [
+        "a39"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fine-chemical",
+     "name": {
+      "zh": "溶劑與精密化學品",
+      "en": "Solvents and fine chemicals"
+     },
+     "note": {
+      "zh": "溶劑用來溶解或清洗；界面活性劑讓油和水能混在一起。",
+      "en": "Solvents dissolve and clean; surfactants let oil and water mix."
+     },
+     "companies": [
+      {
+       "id": "4755",
+       "role": {
+        "zh": "生產顯影液、光阻剝離劑與液晶聚合物原料",
+        "en": "Makes developers, photoresist strippers and LCP raw materials"
+       },
+       "src": [
+        "a40"
+       ]
+      },
+      {
+       "id": "1773",
+       "role": {
+        "zh": "生產工業級溶劑，供塗料與油墨等用途",
+        "en": "Makes industrial-grade solvents for coatings and inks"
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "4707",
+       "role": {
+        "zh": "生產非離子界面活性劑、聚乙二醇與合成酯",
+        "en": "Makes nonionic surfactants, polyethylene glycols and synthetic esters"
+       },
+       "src": [
+        "a42"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "converting",
+   "name": {
+    "zh": "塑膠加工與包裝",
+    "en": "Plastics converting and packaging"
+   },
+   "summary": {
+    "zh": "塑膠粒在加熱後變得可以流動，經射出、押出、吹瓶或壓延做成想要的形狀，冷卻後定型。生活中看到的盒子、瓶子、膠皮與汽車飾件，多在這一層完成。",
+    "en": "Heated pellets flow and can be injection molded, extruded, blow molded or calendered, then set on cooling. Boxes, bottles, leatherette and car trim are mostly made at this stage."
+   },
+   "segments": [
+    {
+     "id": "film-leather",
+     "name": {
+      "zh": "膠布、膠皮與合成皮",
+      "en": "Sheeting, leatherette and synthetic leather"
+     },
+     "note": {
+      "zh": "壓延是讓軟化的塑料通過滾輪壓成片；合成皮則把樹脂和基布或纖維層結合。",
+      "en": "Calendering presses softened plastic into sheets between rollers; synthetic leather combines resin with fabric or fiber layers."
+     },
+     "companies": [
+      {
+       "id": "1303",
+       "role": {
+        "zh": "把塑膠原料加工成 PVC 管、膠皮與膠布",
+        "en": "Processes resins into PVC pipe, leatherette and sheeting"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "1321",
+       "role": {
+        "zh": "製造 PVC 膠布、膠皮、管材與 PU 合成皮",
+        "en": "Makes PVC sheeting, leatherette, pipe and PU synthetic leather"
+       },
+       "src": [
+        "a43"
+       ]
+      },
+      {
+       "id": "1307",
+       "role": {
+        "zh": "製造合成皮、薄膜與熱熔膠膜等材料",
+        "en": "Makes synthetic leather, films and hot-melt film"
+       },
+       "src": [
+        "a44"
+       ]
+      },
+      {
+       "id": "3405.T",
+       "role": {
+        "zh": "開發 CLARINO 人工皮革，仿照天然皮革結構",
+        "en": "Makes CLARINO man-made leather modeled on natural leather structure"
+       },
+       "src": [
+        "a45"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bottle-packaging",
+     "name": {
+      "zh": "瓶罐與包裝",
+      "en": "Bottles and packaging"
+     },
+     "note": {
+      "zh": "寶特瓶常分兩步：先做出像試管的瓶胚，再加熱、拉伸並吹成瓶子。",
+      "en": "PET bottles are often made in two steps: a test-tube-shaped preform, then reheating, stretching and blowing."
+     },
+     "companies": [
+      {
+       "id": "9939",
+       "role": {
+        "zh": "製造寶特瓶瓶胚、瓶蓋與標籤，也代工飲料充填",
+        "en": "Makes PET preforms, caps and labels, and co-packs beverages"
+       },
+       "src": [
+        "a46"
+       ]
+      },
+      {
+       "id": "1323",
+       "role": {
+        "zh": "設製瓶、射出、軟管等廠，做塑膠包裝容器",
+        "en": "Runs bottle, injection and tube plants making plastic packaging"
+       },
+       "src": [
+        "a47",
+        "a70"
+       ]
+      },
+      {
+       "id": "AMCR",
+       "role": {
+        "zh": "供應瓶罐、瓶蓋、薄膜與軟袋等包裝",
+        "en": "Supplies bottles, closures, films and pouches"
+       },
+       "src": [
+        "a48"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "injection-parts",
+     "name": {
+      "zh": "射出成型零件",
+      "en": "Injection-molded parts"
+     },
+     "note": {
+      "zh": "射出成型把熔融塑膠高壓打進模具，適合大量生產形狀複雜的零件。",
+      "en": "Injection molding forces melt into a mold, suiting high-volume parts with complex shapes."
+     },
+     "companies": [
+      {
+       "id": "1319",
+       "role": {
+        "zh": "製造汽車塑膠部品，並自行設計與製作模具",
+        "en": "Makes automotive plastic parts and designs its own molds"
+       },
+       "src": [
+        "a49"
+       ]
+      },
+      {
+       "id": "6605",
+       "role": {
+        "zh": "以塑膠射出、表面加工等製程製造汽車車燈",
+        "en": "Makes automotive lamps using injection molding and surface finishing"
+       },
+       "src": [
+        "a50"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "equipment",
+   "name": {
+    "zh": "成型機械與石化工程",
+    "en": "Molding machinery and plant engineering"
+   },
+   "summary": {
+    "zh": "上面每一層都靠設備：石化廠要有塔、爐、反應器與管線，加工廠要有射出機、吹瓶機和模具。這一層負責把廠與機器造出來。",
+    "en": "Every layer above relies on equipment: towers, furnaces, reactors and piping in petrochemical plants; molding machines and molds at processors. This layer builds them."
+   },
+   "segments": [
+    {
+     "id": "molding-machine",
+     "name": {
+      "zh": "成型機",
+      "en": "Molding machines"
+     },
+     "note": {
+      "zh": "射出機分成射出單元與鎖模單元：一邊把塑膠熔化推進去，一邊用很大的力量夾住模具。",
+      "en": "An injection machine has an injection unit that melts and pushes plastic and a clamping unit that holds the mold shut with large force."
+     },
+     "companies": [
+      {
+       "id": "6603",
+       "role": {
+        "zh": "製造塑膠射出成型機，含多色多料機型",
+        "en": "Makes injection molding machines, including multi-color, multi-material models"
+       },
+       "src": [
+        "a51"
+       ]
+      },
+      {
+       "id": "4575",
+       "role": {
+        "zh": "製造 PET 寶特瓶拉伸吹瓶機",
+        "en": "Builds PET stretch blow molding machines"
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "1882.HK",
+       "role": {
+        "zh": "生產伺服油壓與全電式塑膠射出成型機",
+        "en": "Makes servo-hydraulic and all-electric injection molding machines"
+       },
+       "src": [
+        "a53"
+       ]
+      },
+      {
+       "id": "544A.T",
+       "role": {
+        "zh": "旗下日精樹脂工業與 TOYO Innovex 做射出機",
+        "en": "Parent of Nissei Plastic and TOYO Innovex, injection machine makers"
+       },
+       "src": [
+        "a71",
+        "a54"
+       ]
+      },
+      {
+       "id": "engel",
+       "role": {
+        "zh": "奧地利廠商，供應射出成型機與自動化設備",
+        "en": "Austrian supplier of injection molding machines and automation"
+       },
+       "src": [
+        "a55"
+       ]
+      },
+      {
+       "id": "arburg",
+       "role": {
+        "zh": "德國廠商，生產油壓、複合與全電式射出機",
+        "en": "German maker of hydraulic, hybrid and electric injection machines"
+       },
+       "src": [
+        "a56"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "process-equipment",
+     "name": {
+      "zh": "石化製程設備",
+      "en": "Process equipment"
+     },
+     "note": {
+      "zh": "塔內的塔板與填料讓氣體和液體反覆接觸；擠出造粒機把聚合物變成大小一致的粒子。",
+      "en": "Trays and packing inside towers bring vapor and liquid into repeated contact; extruders turn polymer into uniform pellets."
+     },
+     "companies": [
+      {
+       "id": "4770",
+       "role": {
+        "zh": "製造氟素樹脂內襯的儲槽、塔節與管件",
+        "en": "Makes fluoropolymer-lined tanks, column sections and piping"
+       },
+       "src": [
+        "a57"
+       ]
+      },
+      {
+       "id": "SUN.SW",
+       "role": {
+        "zh": "供應蒸餾塔內的塔板、填料等分離元件",
+        "en": "Supplies trays, packing and other distillation column internals"
+       },
+       "src": [
+        "a58"
+       ]
+      },
+      {
+       "id": "coperion",
+       "role": {
+        "zh": "供應聚合物混練擠出機與造粒設備",
+        "en": "Supplies compounding extruders and pelletizers for polymers"
+       },
+       "src": [
+        "a59"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "epc",
+     "name": {
+      "zh": "石化工程統包",
+      "en": "Plant engineering and construction"
+     },
+     "note": {
+      "zh": "統包是由一家公司負責設計、採購到建造，業主最後接收可運轉的工廠。",
+      "en": "In an EPC contract one firm handles design, procurement and construction, delivering an operable plant."
+     },
+     "companies": [
+      {
+       "id": "9933",
+       "role": {
+        "zh": "承攬石化廠統包工程，曾做阿曼的蒸汽裂解裝置",
+        "en": "Delivers petrochemical EPC projects, including a steam cracker in Oman"
+       },
+       "src": [
+        "a60"
+       ]
+      },
+      {
+       "id": "TE.PA",
+       "role": {
+        "zh": "提供乙烯裂解廠的技術、工程設計與建造",
+        "en": "Provides technology, engineering and construction for ethylene plants"
+       },
+       "src": [
+        "a61"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "id": "hopper-dryer",
+   "view": "machine",
+   "name": {
+    "zh": "料斗與乾燥機",
+    "en": "Hopper and dryer"
+   },
+   "what": {
+    "zh": "料斗裝著塑膠粒，靠重力把料送進螺桿。前面常接一台乾燥機，用熱風把塑膠粒表面或內部的水氣趕走，再讓料落下去。",
+    "en": "The hopper holds pellets and lets gravity feed them to the screw. A dryer often sits ahead of it, blowing hot air to drive moisture off or out of the pellets."
+   },
+   "why": {
+    "zh": "有些塑膠會吸收空氣中的水氣。帶著水氣熔化，成品容易出現銀色條紋或氣泡，也可能變脆，所以要先烘乾。",
+    "en": "Some plastics soak up moisture from the air. Melting them wet can leave silver streaks or bubbles and may weaken parts, so they are dried first."
+   },
+   "layer": "equipment",
+   "segments": [
+    "molding-machine"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "Terluran GP-22（ABS）乾燥條件",
+      "en": "Terluran GP-22 (ABS) drying"
+     },
+     "value": {
+      "zh": "80 °C、2–4 小時",
+      "en": "80 °C for 2–4 hours"
+     },
+     "src": [
+      "b5"
+     ]
+    },
+    {
+     "label": {
+      "zh": "料斗的工作",
+      "en": "Job of the hopper"
+     },
+     "value": {
+      "zh": "暫存塑膠粒並餵給螺桿",
+      "en": "Holds pellets and feeds them to the screw"
+     },
+     "src": [
+      "b12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "screw",
+   "view": "machine",
+   "name": {
+    "zh": "往復式螺桿與止逆環",
+    "en": "Reciprocating screw and check ring"
+   },
+   "what": {
+    "zh": "料管裡的長螺桿。旋轉時把塑膠粒往前送、邊送邊熔化；存夠料後整支往前推，像活塞把熔膠壓進模具。前端套著止逆環。",
+    "en": "A long screw inside the barrel. Turning, it conveys and melts pellets; once enough melt collects, it drives forward like a plunger. A check ring sits at its tip."
+   },
+   "why": {
+    "zh": "同一支螺桿兼做熔化和注射。止逆環在旋轉時讓熔膠流到前端，射出時擋住回流，每一次打進模具的量才穩定。",
+    "en": "One screw both melts and injects. The check ring lets melt pass forward while turning and blocks backflow during injection, so each shot stays consistent."
+   },
+   "layer": "equipment",
+   "segments": [
+    "molding-machine"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "螺桿的兩種動作",
+      "en": "Two motions of the screw"
+     },
+     "value": {
+      "zh": "在料管內旋轉備料，再往前推料",
+      "en": "Rotates to prepare material, then pushes it forward"
+     },
+     "src": [
+      "b6"
+     ]
+    },
+    {
+     "label": {
+      "zh": "止逆環的作用",
+      "en": "Job of the check ring"
+     },
+     "value": {
+      "zh": "讓熔膠往前，射出時阻止倒流",
+      "en": "Lets melt go forward and stops backflow on injection"
+     },
+     "src": [
+      "b7"
+     ]
+    },
+    {
+     "label": {
+      "zh": "常見弱點",
+      "en": "Common weak point"
+     },
+     "value": {
+      "zh": "易磨耗，漏料會讓射出壓力下降",
+      "en": "Wears easily; leakage lowers injection pressure"
+     },
+     "src": [
+      "b7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barrel",
+   "view": "machine",
+   "name": {
+    "zh": "料管與加熱圈",
+    "en": "Barrel and heater bands"
+   },
+   "what": {
+    "zh": "包住螺桿的厚鋼管，外面套著一圈圈加熱圈，分段控制溫度。熱量一部分來自加熱圈，一部分來自螺桿攪動塑膠時的摩擦。模型把管壁和螺桿畫得比較粗，方便看清楚。",
+    "en": "A thick steel tube around the screw, ringed with heater bands controlled zone by zone. Heat comes partly from the bands and partly from the screw working the plastic. The model exaggerates the wall and screw so you can see them."
+   },
+   "why": {
+    "zh": "塑膠導熱很慢，要邊攪邊加熱才能熔得均勻。太冷流不動，太熱或停留太久又會變質、變色，所以每段溫度都要看著。",
+    "en": "Plastic conducts heat slowly, so it must be stirred while heated to melt evenly. Too cold and it will not flow; too hot for too long and it degrades and discolors."
+   },
+   "layer": "equipment",
+   "segments": [
+    "molding-machine"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "熔化塑膠所需熱量",
+      "en": "Heat needed to melt plastic"
+     },
+     "value": {
+      "zh": "每公斤約 0.1–0.7 MJ",
+      "en": "About 0.1–0.7 MJ per kilogram"
+     },
+     "src": [
+      "b1"
+     ],
+     "like": {
+      "zh": "熔 1 公斤塑膠的熱，約能把 0.3–2 公升常溫水燒開",
+      "en": "the heat to melt 1 kg could bring about 0.3–2 liters of room-temperature water to a boil"
+     }
+    },
+    {
+     "label": {
+      "zh": "Terluran GP-22（ABS）熔膠溫度",
+      "en": "Terluran GP-22 (ABS) melt temperature"
+     },
+     "value": {
+      "zh": "220–260 °C",
+      "en": "220–260 °C"
+     },
+     "src": [
+      "b5"
+     ]
+    },
+    {
+     "label": {
+      "zh": "熱塑性塑膠的熱擴散率（概略）",
+      "en": "Thermal diffusivity of thermoplastics (rough)"
+     },
+     "value": {
+      "zh": "約 0.12 mm²/s",
+      "en": "About 0.12 mm²/s"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nozzle",
+   "view": "machine",
+   "name": {
+    "zh": "噴嘴與熱澆道",
+    "en": "Nozzle and hot runner"
+   },
+   "what": {
+    "zh": "噴嘴是料管最前端，頂住模具把熔膠打進去。熱澆道是模具裡自帶加熱器的流道，把熔膠分送到各個模穴的入口。",
+    "en": "The nozzle is the tip of the barrel, pressed against the mold to deliver melt. A hot runner is a heated channel system inside the mold that shares melt among the cavities."
+   },
+   "why": {
+    "zh": "沒有加熱的流道會跟成品一起凝固，每次都多出一截料要剪掉或回收。熱澆道讓流道裡保持熔融，省料也省冷卻時間。",
+    "en": "Unheated runners freeze with the parts, leaving extra plastic to trim or recycle every cycle. Hot runners stay molten, saving material and cooling time."
+   },
+   "layer": "equipment",
+   "segments": [
+    "molding-machine"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "熱澆道噴嘴數",
+      "en": "Hot runner nozzle count"
+     },
+     "value": {
+      "zh": "一套模具可從 1 個到超過 192 個",
+      "en": "From 1 to more than 192 per mold"
+     },
+     "src": [
+      "b13"
+     ]
+    },
+    {
+     "label": {
+      "zh": "冷流道的缺點",
+      "en": "Drawback of cold runners"
+     },
+     "value": {
+      "zh": "凝固的流道要另外切除與處理",
+      "en": "Solidified runners must be removed and handled"
+     },
+     "src": [
+      "b14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mold",
+   "view": "machine",
+   "name": {
+    "zh": "定模與動模",
+    "en": "Fixed and moving mold halves"
+   },
+   "what": {
+    "zh": "兩塊精密加工的鋼塊，一塊固定、一塊前後移動。合起來時中間的空腔叫模穴，形狀就是成品；分開後塑件才拿得出來。這副模具一次做一個塑膠杯。",
+    "en": "Two precisely machined steel blocks, one fixed and one sliding. Closed, the space between them is the cavity, shaped like the product; opened, the part comes out. This mold makes one plastic cup per shot."
+   },
+   "why": {
+    "zh": "模穴要扛住熔膠的壓力，尺寸還要預留塑膠冷卻後的收縮量。澆口一凝固就補不進料，保壓要在那之前完成。",
+    "en": "The cavity must withstand melt pressure and allow for shrinkage on cooling. Once the gate freezes no more plastic can be added, so packing must finish first."
+   },
+   "layer": "equipment",
+   "segments": [
+    "molding-machine"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "模穴內壓力（概略範圍）",
+      "en": "Cavity pressure (rough range)"
+     },
+     "value": {
+      "zh": "約 300–500 kgf/cm²（約 29–49 MPa）",
+      "en": "About 300–500 kgf/cm² (about 29–49 MPa)"
+     },
+     "src": [
+      "b4"
+     ],
+     "like": {
+      "zh": "指甲大小（約 1 cm²）的面積上，像站了 5–8 個大人",
+      "en": "like 5–8 adults standing on a fingernail-sized 1 cm²"
+     }
+    },
+    {
+     "label": {
+      "zh": "Terluran GP-22（ABS）模具收縮率",
+      "en": "Terluran GP-22 (ABS) mold shrinkage"
+     },
+     "value": {
+      "zh": "0.4–0.7%（ISO 294-4）",
+      "en": "0.4–0.7% (ISO 294-4)"
+     },
+     "src": [
+      "b5"
+     ]
+    },
+    {
+     "label": {
+      "zh": "澆口凍結",
+      "en": "Gate freeze"
+     },
+     "value": {
+      "zh": "澆口凝固後，模穴無法再補料",
+      "en": "Once the gate solidifies, no more melt can be packed in"
+     },
+     "src": [
+      "b27"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cooling-channel",
+   "view": "machine",
+   "name": {
+    "zh": "模具冷卻水路",
+    "en": "Mold cooling channels"
+   },
+   "what": {
+    "zh": "模具裡鑽出的管路，讓水流過模穴周圍，把塑膠放出的熱帶走。水溫由模溫機控制，讓模具維持在固定溫度。模型把一次循環縮短到約 10 秒，實際等冷卻的時間常更長。",
+    "en": "Passages drilled through the mold carry water around the cavity to remove heat from the plastic. A temperature controller keeps the mold at a set level. The model shortens a cycle to about 10 seconds; real cooling often takes longer."
+   },
+   "why": {
+    "zh": "冷卻常占一次循環的大半，壁越厚等越久。水路排得均勻、離模穴近，塑件降溫一致，比較不會翹曲。",
+    "en": "Cooling often takes most of the cycle, and thicker walls wait longer. Evenly spaced channels close to the cavity cool the part uniformly and reduce warping."
+   },
+   "layer": "equipment",
+   "segments": [
+    "molding-machine"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "模具材料導熱率比較",
+      "en": "Mold material conductivity"
+     },
+     "value": {
+      "zh": "P20 模具鋼 29、銅合金 250 W/(m·K)",
+      "en": "P20 mold steel 29, copper alloy 250 W/(m·K)"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "週期中的冷卻",
+      "en": "Cooling within the cycle"
+     },
+     "value": {
+      "zh": "冷卻時間通常占最大部分",
+      "en": "Cooling time generally dominates the cycle"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "Terluran GP-22（ABS）模具溫度",
+      "en": "Terluran GP-22 (ABS) mold temperature"
+     },
+     "value": {
+      "zh": "30–80 °C",
+      "en": "30–80 °C"
+     },
+     "src": [
+      "b5"
+     ]
+    },
+    {
+     "label": {
+      "zh": "壁厚與冷卻時間（平板估算式）",
+      "en": "Wall thickness and cooling time (plate estimate)"
+     },
+     "value": {
+      "zh": "冷卻時間與壁厚的平方成正比",
+      "en": "Cooling time is proportional to wall thickness squared"
+     },
+     "src": [
+      "b28",
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toggle-clamp",
+   "view": "machine",
+   "name": {
+    "zh": "曲肘鎖模",
+    "en": "Toggle clamp"
+   },
+   "what": {
+    "zh": "用幾節連桿組成的機構推動動模。連桿像手肘一樣，快伸直時能用較小的推力，換得很大的壓緊力，把兩半模具鎖住。",
+    "en": "A set of links drives the moving mold half. Like an elbow, as the links near straight a modest push becomes a very large force that holds the mold shut."
+   },
+   "why": {
+    "zh": "熔膠灌進模穴時會往外撐開模具。鎖模力不夠，塑膠會從分模面擠出薄邊，叫毛邊；力量太大則浪費能源、磨耗模具。",
+    "en": "Melt entering the cavity pushes the mold apart. Too little clamp force lets plastic squeeze out as thin flash; too much wastes energy and wears the mold."
+   },
+   "layer": "equipment",
+   "segments": [
+    "molding-machine"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "Milacron N-Series 鎖模噸數",
+      "en": "Milacron N-Series clamp tonnage"
+     },
+     "value": {
+      "zh": "25–220 噸級，曲肘機構",
+      "en": "25–220 ton class with toggle mechanism"
+     },
+     "src": [
+      "b15"
+     ],
+     "like": {
+      "zh": "最大機型的 220 噸，約等於 150 輛小客車的重量",
+      "en": "the largest 220 tons is about the weight of 150 cars"
+     }
+    },
+    {
+     "label": {
+      "zh": "Milacron N-Series 連桿配置",
+      "en": "Milacron N-Series linkage"
+     },
+     "value": {
+      "zh": "小機型單曲肘，大機型雙曲肘",
+      "en": "Mono toggle on small models, double toggle on larger ones"
+     },
+     "src": [
+      "b15"
+     ]
+    },
+    {
+     "label": {
+      "zh": "鎖模力怎麼估",
+      "en": "Estimating clamp force"
+     },
+     "value": {
+      "zh": "模穴壓力乘上模穴與流道的投影面積",
+      "en": "Cavity pressure times the projected area of cavities and runners"
+     },
+     "src": [
+      "b1",
+      "b4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tie-bar",
+   "view": "machine",
+   "name": {
+    "zh": "拉桿與模板",
+    "en": "Tie bars and platens"
+   },
+   "what": {
+    "zh": "三塊厚鋼板叫模板，兩塊裝模具、一塊撐住曲肘；四支粗拉桿把它們串起來，也引導動模板直直地前後移動。",
+    "en": "Thick steel plates called platens carry the mold halves and back the toggle. Four stout tie bars link them and guide the moving platen in a straight line."
+   },
+   "why": {
+    "zh": "鎖模時，拉桿其實被拉長了一點點，像繃緊的彈簧。量它伸長多少就能推算鎖模力，四支受力不均還會傷模具。",
+    "en": "During clamping the tie bars stretch very slightly, like stiff springs. Measuring that stretch reveals clamp force; uneven loading among the four can damage molds."
+   },
+   "layer": "equipment",
+   "segments": [
+    "molding-machine"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "Milacron N-Series 150 拉桿內距",
+      "en": "Milacron N-Series 150 tie bar spacing"
+     },
+     "value": {
+      "zh": "510 × 510 mm",
+      "en": "510 × 510 mm"
+     },
+     "src": [
+      "b15"
+     ]
+    },
+    {
+     "label": {
+      "zh": "量測鎖模力",
+      "en": "Measuring clamp force"
+     },
+     "value": {
+      "zh": "在拉桿上裝應變計式量測器",
+      "en": "Strain gauge instruments mounted on the tie bars"
+     },
+     "src": [
+      "b16"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ejector",
+   "view": "machine",
+   "name": {
+    "zh": "頂出機構",
+    "en": "Ejector mechanism"
+   },
+   "what": {
+    "zh": "藏在動模後方的一組頂針和推板。開模後，頂針往前伸，把黏在模仁上的塑件推落，再縮回去等下一次合模。",
+    "en": "Pins and a plate behind the moving mold half. After the mold opens, the pins advance to push the part off the core, then retract before the mold closes again."
+   },
+   "why": {
+    "zh": "塑件要先冷到夠硬才能頂，不然會變形或留下凹痕。模穴側壁做一點斜度叫脫模斜度，拿出來才不會卡住或刮傷。",
+    "en": "The part must be stiff enough before ejection or it bends and dents. A slight taper on the side walls, called draft, lets it slide out without sticking or scratching."
+   },
+   "layer": "equipment",
+   "segments": [
+    "molding-machine"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "研究採用的建議頂出溫度",
+      "en": "Recommended ejection temperatures used in a study"
+     },
+     "value": {
+      "zh": "Lustran ABS LGA 86 °C；Marlex 9004（HDPE）80 °C",
+      "en": "Lustran ABS LGA 86 °C; Marlex 9004 HDPE 80 °C"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "脫模斜度",
+      "en": "Draft angle"
+     },
+     "value": {
+      "zh": "有些情況 1/4° 的小角度就夠",
+      "en": "Angles as small as 1/4° will do in some cases"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "頂針",
+      "en": "Ejector pins"
+     },
+     "value": {
+      "zh": "開模時把塑件推出模具",
+      "en": "Push the part out when the clamp opens"
+     },
+     "src": [
+      "b10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drive-unit",
+   "view": "machine",
+   "name": {
+    "zh": "射出與螺桿驅動",
+    "en": "Injection and screw drive"
+   },
+   "what": {
+    "zh": "讓螺桿旋轉和前進的動力部分，可以用油壓缸、伺服馬達或兩者混合。控制器依設定管理速度、壓力和每次的料量。",
+    "en": "The power behind turning and advancing the screw, using hydraulics, servo motors or a mix. A controller manages speed, pressure and shot size to the settings."
+   },
+   "why": {
+    "zh": "驅動方式影響用電。油壓機的油泵待機時也在耗能，全電式用馬達直接推動，閒置損耗較小，重複動作也容易控制。",
+    "en": "The drive type affects power use. Hydraulic pumps draw energy even while waiting; all-electric motors drive directly, idle with little loss and repeat precisely."
+   },
+   "layer": "equipment",
+   "segments": [
+    "molding-machine"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "2006 年 MIT 研究的每公斤耗能",
+      "en": "Energy per kilogram, 2006 MIT study"
+     },
+     "value": {
+      "zh": "油壓 19.0、混合 13.2、全電 12.6 MJ/kg（含輔助設備、配料與發電損失）",
+      "en": "Hydraulic 19.0, hybrid 13.2, all-electric 12.6 MJ/kg (incl. auxiliaries, compounding and grid losses)"
+     },
+     "src": [
+      "b17"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oil-terminal",
+   "view": "campus",
+   "name": {
+    "zh": "原油碼頭與儲槽",
+    "en": "Crude oil terminal and tanks"
+   },
+   "what": {
+    "zh": "油輪靠岸後，原油經管線打進大型儲槽暫存，再送往煉油廠。儲槽多為扁圓柱形，外圍築有防止外洩擴散的矮牆。",
+    "en": "Tankers unload crude through pipelines into large tanks, which then feed the refinery. The tanks are squat cylinders surrounded by low walls that contain spills."
+   },
+   "why": {
+    "zh": "臺灣的石化原料高度仰賴進口原油。儲槽像緩衝池，即使船期延後幾天，煉油廠也能持續運轉。",
+    "en": "Taiwan relies heavily on imported crude for petrochemicals. Tanks act as a buffer, so the refinery keeps running even if a ship arrives a few days late."
+   },
+   "layer": "refining",
+   "segments": [
+    "refinery-cracker"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "麥寮工業港水深",
+      "en": "Mailiao industrial port depth"
+     },
+     "value": {
+      "zh": "中潮位 24 公尺，可供 30 萬噸級船舶進出",
+      "en": "24 m at mean tide, for ships of 300,000 tons"
+     },
+     "src": [
+      "a1"
+     ],
+     "like": {
+      "zh": "水深約有 8 層樓高",
+      "en": "about as deep as an 8-story building is tall"
+     }
+    },
+    {
+     "label": {
+      "zh": "麥寮港年吞吐量",
+      "en": "Mailiao port yearly throughput"
+     },
+     "value": {
+      "zh": "可達 7,000 萬公噸",
+      "en": "Up to 70 million metric tons"
+     },
+     "src": [
+      "a1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "distillation",
+   "view": "campus",
+   "name": {
+    "zh": "分餾塔",
+    "en": "Distillation tower"
+   },
+   "what": {
+    "zh": "高高的直立塔，裡面有一層層塔板。加熱後的原油進塔，蒸氣往上、液體往下，輕的成分在高處凝結收集，重的留在底部。",
+    "en": "A tall column filled with trays. Heated crude enters, vapor rises and liquid falls; lighter components condense and are drawn off high up, heavy ones stay below."
+   },
+   "why": {
+    "zh": "原油是很多碳氫化合物的混合物。分餾利用沸點不同把它分組，其中的石油腦是做塑膠的重要原料。",
+    "en": "Crude is a mixture of many hydrocarbons. Distillation sorts them by boiling point, and one of the groups, naphtha, is a key raw material for plastics."
+   },
+   "layer": "refining",
+   "segments": [
+    "refinery-cracker"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "台塑石化麥寮煉油廠產能",
+      "en": "Formosa Petrochemical Mailiao refinery"
+     },
+     "value": {
+      "zh": "每日 54 萬桶原油（2025 年版簡介）",
+      "en": "540,000 barrels of crude per day (2025 profile)"
+     },
+     "src": [
+      "a1"
+     ],
+     "like": {
+      "zh": "一天煉的油約可裝滿 34 座奧運游泳池",
+      "en": "one day of crude would fill about 34 Olympic pools"
+     }
+    },
+    {
+     "label": {
+      "zh": "塔內的高低順序",
+      "en": "Order up the tower"
+     },
+     "value": {
+      "zh": "最輕的升到頂部，最重的沉在底部",
+      "en": "Lightest rise to the top, heaviest settle at the bottom"
+     },
+     "src": [
+      "b19"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cracker",
+   "view": "campus",
+   "name": {
+    "zh": "裂解爐",
+    "en": "Cracking furnace"
+   },
+   "what": {
+    "zh": "爐膛裡排著長長的爐管，石油腦和蒸汽在管內快速通過並受高溫加熱，大分子斷成乙烯、丙烯等小分子，出爐後立刻降溫。",
+    "en": "Long coils run through a furnace. Naphtha mixed with steam races through them, and intense heat breaks large molecules into ethylene, propylene and others, then quenched."
+   },
+   "why": {
+    "zh": "原油裡現成的小分子不夠用。裂解把長鏈剪短，做出容易互相連接的乙烯和丙烯，它們是許多塑膠的起點。",
+    "en": "Crude holds too few ready-made small molecules. Cracking cuts long chains into ethylene and propylene, which link readily and start many plastics."
+   },
+   "layer": "refining",
+   "segments": [
+    "refinery-cracker",
+    "intermediate"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "麥寮三座輕油裂解廠乙烯產能",
+      "en": "Ethylene capacity of three Mailiao crackers"
+     },
+     "value": {
+      "zh": "合計每年 293.5 萬公噸（2025 年版簡介）",
+      "en": "2.935 million metric tons a year (2025 profile)"
+     },
+     "src": [
+      "a1"
+     ],
+     "like": {
+      "zh": "換算平均每秒約 93 公斤",
+      "en": "an average of about 93 kg every second"
+     }
+    },
+    {
+     "label": {
+      "zh": "裂解產物",
+      "en": "Cracker products"
+     },
+     "value": {
+      "zh": "乙烯、丙烯、丁二烯等",
+      "en": "Ethylene, propylene, butadiene and more"
+     },
+     "src": [
+      "a1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "polymer-reactor",
+   "view": "campus",
+   "name": {
+    "zh": "聚合反應器",
+    "en": "Polymerization reactor"
+   },
+   "what": {
+    "zh": "大型密閉容器或環形管路。乙烯、丙烯這類單體在催化劑幫助下，一個接一個連成很長的分子鏈，也就是聚合物。",
+    "en": "A large closed vessel or loop of pipe. With the help of a catalyst, monomers such as ethylene or propylene join one after another into very long chains: polymers."
+   },
+   "why": {
+    "zh": "小分子多半是氣體，接成長鏈後才成為能做盒子、瓶蓋的固體材料。鏈的長短和排法，會影響軟硬與耐熱。",
+    "en": "The small molecules are mostly gases; only as long chains do they become solids fit for tubs and caps. Chain length and arrangement affect stiffness and heat resistance."
+   },
+   "layer": "resin",
+   "segments": [
+    "polyolefin",
+    "pvc",
+    "styrenic"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "聚乙烯一條鏈的單體數",
+      "en": "Monomers in one polyethylene chain"
+     },
+     "value": {
+      "zh": "通常是數千個",
+      "en": "Usually in the thousands"
+     },
+     "src": [
+      "b20"
+     ]
+    },
+    {
+     "label": {
+      "zh": "反應器裡發生的事",
+      "en": "What happens inside"
+     },
+     "value": {
+      "zh": "單體連接成長聚合物鏈",
+      "en": "Monomers link into long polymer chains"
+     },
+     "src": [
+      "b21"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pelletizing",
+   "view": "campus",
+   "name": {
+    "zh": "造粒與粒料倉",
+    "en": "Pelletizing and pellet silos"
+   },
+   "what": {
+    "zh": "聚合得到的粉末或熔體加入添加劑後，經擠出機壓出細條、切成小粒並冷卻乾燥，再用氣流送進高高的料倉等待出貨。",
+    "en": "Powder or melt from the reactor is blended with additives, extruded, cut into small pieces, cooled and dried, then blown into tall silos to await shipment."
+   },
+   "why": {
+    "zh": "大小一致的顆粒好運送、好計量，也能順利流進成型機的料斗。掉落的塑膠粒很難回收乾淨，裝卸時要防止外洩。",
+    "en": "Uniform pellets are easy to ship and meter, and flow smoothly into molding hoppers. Spilled pellets are hard to recover, so handling must prevent losses."
+   },
+   "layer": "resin",
+   "segments": [
+    "polyolefin",
+    "styrenic"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "塑膠粒常見直徑",
+      "en": "Typical pellet diameter"
+     },
+     "value": {
+      "zh": "約 2–5 mm",
+      "en": "About 2–5 mm"
+     },
+     "src": [
+      "b22"
+     ],
+     "like": {
+      "zh": "和一顆綠豆差不多大",
+      "en": "about the size of a mung bean"
+     }
+    },
+    {
+     "label": {
+      "zh": "歐盟 2025/2365 塑膠粒規章適用門檻",
+      "en": "Threshold of EU pellet rules (2025/2365)"
+     },
+     "value": {
+      "zh": "每年處理 5 公噸以上塑膠粒的業者",
+      "en": "Operators handling 5 metric tons or more of pellets a year"
+     },
+     "src": [
+      "b23"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sphere-piperack",
+   "view": "campus",
+   "name": {
+    "zh": "球形槽與管廊",
+    "en": "Spherical tanks and pipe racks"
+   },
+   "what": {
+    "zh": "圓球形的儲槽存放加壓後成為液體的氣體原料；架高的管廊把許多管線整齊排在一起，在各工廠之間輸送原料、蒸汽和水。",
+    "en": "Spheres store gases held as liquids under pressure. Raised pipe racks carry many lines side by side, moving feedstocks, steam and water between plants."
+   },
+   "why": {
+    "zh": "球形在各方向受力均勻，耐壓上較有利。石化園區靠管線把上下游接起來，前一廠的產品直接成為下一廠的原料。",
+    "en": "A sphere shares pressure evenly in all directions, which suits pressure storage. Pipes link plants so one unit’s product becomes the next one’s feed."
+   },
+   "layer": "equipment",
+   "segments": [
+    "process-equipment",
+    "epc"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "球形與圓筒的受力比較",
+      "en": "Sphere versus cylinder stress"
+     },
+     "value": {
+      "zh": "同半徑、壁厚與壓力下，球壁應力是圓筒環向應力的一半",
+      "en": "For equal radius, wall and pressure, a sphere carries half a cylinder’s hoop stress"
+     },
+     "src": [
+      "b24"
+     ]
+    },
+    {
+     "label": {
+      "zh": "麥寮六輕廠區配管長度",
+      "en": "Piping inside the Mailiao complex"
+     },
+     "value": {
+      "zh": "3,000 餘公里",
+      "en": "More than 3,000 km"
+     },
+     "src": [
+      "a1"
+     ],
+     "like": {
+      "zh": "超過臺灣南北長度（約 394 公里）的 7 倍",
+      "en": "over 7 times the length of Taiwan, about 394 km"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flare-cooling",
+   "view": "campus",
+   "name": {
+    "zh": "燃燒塔與冷卻水塔",
+    "en": "Flare stack and cooling towers"
+   },
+   "what": {
+    "zh": "燃燒塔是頂端有火焰的高管，用來燒掉異常或緊急時排出的可燃氣體。冷卻水塔讓熱水淋下、接觸空氣，降溫後送回工廠重複使用。平常多半只留小火苗，模型畫成大火是為了好認。",
+    "en": "A flare is a tall pipe with a flame on top that burns gas released during upsets or emergencies. Cooling towers shower warm water through air and return it cooler. Usually only a small pilot flame burns; the model shows a large one so you can spot it."
+   },
+   "why": {
+    "zh": "直接把可燃氣體排放出去既危險又污染，燒掉能降低危害。冷卻水塔冒出的白煙，多半是水蒸氣遇冷形成的小水滴。",
+    "en": "Venting flammable gas is dangerous and polluting; burning it reduces the hazard. The white plume above a cooling tower is mostly water vapor condensing into droplets."
+   },
+   "layer": "equipment",
+   "segments": [
+    "process-equipment",
+    "epc"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "正常操作的燃燒塔破壞效率",
+      "en": "Destruction efficiency of a properly run flare"
+     },
+     "value": {
+      "zh": "氣體熱值足夠時可達 98% 以上",
+      "en": "98% or more when the gas has enough heating value"
+     },
+     "src": [
+      "b25"
+     ]
+    },
+    {
+     "label": {
+      "zh": "冷卻水塔散熱方式",
+      "en": "How a cooling tower sheds heat"
+     },
+     "value": {
+      "zh": "靠部分水蒸發把熱帶走",
+      "en": "By evaporating part of the water"
+     },
+     "src": [
+      "b26"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "molding-shop",
+   "view": "campus",
+   "name": {
+    "zh": "成型工廠",
+    "en": "Molding shop"
+   },
+   "what": {
+    "zh": "一排排射出成型機的廠房。塑膠粒從料倉送到各台機器，模具決定做什麼產品，成品由輸送帶或機械手臂取出、檢查、裝箱。",
+    "en": "A hall of injection molding machines. Pellets are fed from storage to each one, the mold decides the product, and conveyors or robots carry parts to inspection and boxing."
+   },
+   "why": {
+    "zh": "同一台機器換一副模具，就能改做另一種東西。模具很貴，但一旦做好，可以穩定重複生產大量一樣的零件。",
+    "en": "Swap the mold and the same machine makes something else. Molds are expensive, but once made they turn out large numbers of identical parts reliably."
+   },
+   "layer": "converting",
+   "segments": [
+    "injection-parts",
+    "bottle-packaging"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "一次循環包含",
+      "en": "What one cycle includes"
+     },
+     "value": {
+      "zh": "充填、保壓、冷卻、開模等時間",
+      "en": "Filling, packing, cooling and mold-open time"
+     },
+     "src": [
+      "b8"
+     ]
+    },
+    {
+     "label": {
+      "zh": "美國射出成型年耗能（2006 年研究）",
+      "en": "U.S. injection molding energy (2006 study)"
+     },
+     "value": {
+      "zh": "約 2.06 億 GJ，不含塑膠原料生產",
+      "en": "About 206 million GJ a year, excluding resin production"
+     },
+     "src": [
+      "b17"
+     ]
+    }
+   ]
+  }
+ ],
+ "tour": [
+  {
+   "part": "distillation",
+   "text": {
+    "zh": "主角是一顆聚丙烯塑膠粒，它的旅程從黑黑的原油開始。原油加熱後進分餾塔，依沸點高低分開。我們跟著石油腦這一組往下走。",
+    "en": "Our hero is a polypropylene pellet, and its journey starts as dark crude oil. Heated crude enters the tower and separates by boiling point. We follow the naphtha."
+   }
+  },
+  {
+   "part": "cracker",
+   "text": {
+    "zh": "石油腦的分子還太大。它們在裂解爐的爐管裡受高溫，斷成乙烯、丙烯等小分子。我們的主角，接下來要跟著丙烯走。",
+    "en": "Naphtha molecules are still too big. In the furnace coils, heat breaks them into small ones such as ethylene and propylene. Our hero now travels with the propylene."
+   }
+  },
+  {
+   "part": "polymer-reactor",
+   "text": {
+    "zh": "一個個丙烯單體在反應器裡接成長長的鏈，這就是聚合。原本是氣體的小分子，變成了固體的聚丙烯。",
+    "en": "In the reactor, propylene monomers join into long chains: polymerization. Small molecules that were a gas become solid polypropylene."
+   }
+  },
+  {
+   "part": "pelletizing",
+   "text": {
+    "zh": "聚丙烯加入添加劑，熔融擠出、切成小顆，主角終於有了形狀。它和同伴被氣流送進料倉，再運到成型工廠。",
+    "en": "The polypropylene is blended with additives, melted, extruded and cut: our pellet finally takes shape. It is blown into a silo and shipped to a molding shop."
+   }
+  },
+  {
+   "part": "hopper-dryer",
+   "text": {
+    "zh": "到了射出成型機，塑膠粒先倒進料斗。需要的話先用熱風乾燥，趕走水氣，再靠重力一顆顆落向螺桿。",
+    "en": "At the molding machine, pellets go into the hopper. If needed, hot air dries off moisture first; then gravity drops them down to the screw."
+   }
+  },
+  {
+   "part": "screw",
+   "text": {
+    "zh": "螺桿一邊轉，一邊把主角往前送，加熱圈和摩擦讓它熔化。前端存夠熔膠後，螺桿往前一推，把熔膠射出去。",
+    "en": "The turning screw carries our pellet forward while heater bands and friction melt it. When enough melt collects, the screw lunges forward and injects it."
+   }
+  },
+  {
+   "part": "mold",
+   "text": {
+    "zh": "熔膠穿過噴嘴和流道，衝進模穴。螺桿再保持一段壓力，補上冷卻收縮的量。主角已經變成杯子的一部分。",
+    "en": "The melt rushes through nozzle and runner into the cavity. The screw holds pressure to make up for shrinkage. Our pellet is now part of a cup."
+   }
+  },
+  {
+   "part": "toggle-clamp",
+   "text": {
+    "zh": "熔膠在模穴裡往外撐，曲肘機構要用很大的鎖模力把兩半模具壓緊。冷卻水帶走熱，塑膠慢慢變硬。",
+    "en": "The melt pushes outward inside the cavity, so the toggle holds both halves shut with great clamp force. Cooling water removes heat and the plastic stiffens."
+   }
+  },
+  {
+   "part": "ejector",
+   "text": {
+    "zh": "模具打開，頂針把杯子推出來，旅程暫告一段落。同時螺桿已備好下一份料，合模後又是一輪。",
+    "en": "The mold opens and pins push the cup out, ending this leg of the journey. Meanwhile the screw has readied the next shot, and the cycle begins again."
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "zh": "分餾塔靠什麼把原油分成不同的組？",
+    "en": "What lets the distillation tower sort crude oil into groups?"
+   },
+   "options": [
+    {
+     "zh": "各成分的顏色深淺",
+     "en": "Differences in color"
+    },
+    {
+     "zh": "各成分的導電能力",
+     "en": "Differences in conductivity"
+    },
+    {
+     "zh": "各成分的沸點高低",
+     "en": "Differences in boiling point"
+    },
+    {
+     "zh": "各成分的磁性強弱",
+     "en": "Differences in magnetism"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "沸點低的成分升到高處才凝結，沸點高的留在下面。最容易誤選顏色：分出來的液體顏色雖然不同，但那是結果，不是分開的方法。",
+    "en": "Low-boiling parts rise before condensing; high-boiling ones stay low. Color is the tempting choice, but color differences are a result of separating, not the method."
+   }
+  },
+  {
+   "q": {
+    "zh": "裂解爐對石油腦做了什麼？",
+    "en": "What does the cracking furnace do to naphtha?"
+   },
+   "options": [
+    {
+     "zh": "把大分子斷成小分子",
+     "en": "Breaks big molecules apart"
+    },
+    {
+     "zh": "把小分子接成長鏈",
+     "en": "Joins small ones into chains"
+    },
+    {
+     "zh": "把液體冷凍成固體",
+     "en": "Freezes liquid into solid"
+    },
+    {
+     "zh": "把雜質沉到爐子底部",
+     "en": "Settles dirt to the bottom"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "裂解是用高溫把大分子剪短，得到乙烯、丙烯。最容易誤選接成長鏈：那是下一步聚合反應器做的事，方向剛好相反。",
+    "en": "Cracking uses heat to cut big molecules into ethylene and propylene. Joining into chains is the tempting mistake; that is polymerization, the reverse, which comes next."
+   }
+  },
+  {
+   "q": {
+    "zh": "「聚合」指的是哪一件事？",
+    "en": "What does polymerization mean?"
+   },
+   "options": [
+    {
+     "zh": "許多塑膠粒熔成一大塊",
+     "en": "Pellets fusing into one lump"
+    },
+    {
+     "zh": "不同油品倒在一起攪拌",
+     "en": "Stirring different oils together"
+    },
+    {
+     "zh": "氣體加壓後裝進球形槽",
+     "en": "Pressing gas into a sphere"
+    },
+    {
+     "zh": "許多小分子連成長分子",
+     "en": "Small molecules linking up"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "聚合是單體彼此連成長鏈，性質也跟著改變。最容易誤選塑膠粒熔在一起：那只是把固體熔化，分子鏈並沒有變長。",
+    "en": "Monomers bond into long chains and the material changes. Fusing pellets is the tempting mistake, but that only melts solids; the chains get no longer."
+   }
+  },
+  {
+   "q": {
+    "zh": "塑膠原料為什麼常做成小顆粒出貨？",
+    "en": "Why is plastic often shipped as small pellets?"
+   },
+   "options": [
+    {
+     "zh": "顆粒比整塊料更能耐熱",
+     "en": "Pellets resist heat better"
+    },
+    {
+     "zh": "方便輸送、計量與加料",
+     "en": "Easy to move, meter and feed"
+    },
+    {
+     "zh": "切粒後分子鏈才會形成",
+     "en": "Chains form only when cut"
+    },
+    {
+     "zh": "顆粒形狀就是成品雛形",
+     "en": "Pellets preshape the product"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "大小一致的顆粒可以用氣流輸送、穩定落進料斗。最容易誤選分子鏈在切粒時形成：鏈在聚合反應器裡就接好了。",
+    "en": "Uniform pellets can be blown through pipes and feed hoppers evenly. Thinking chains form at cutting is tempting, but they were built in the reactor."
+   }
+  },
+  {
+   "q": {
+    "zh": "會吸水的塑膠，成型前為什麼要先烘乾？",
+    "en": "Why are moisture-absorbing plastics dried before molding?"
+   },
+   "options": [
+    {
+     "zh": "免得水氣在成品留下瑕疵",
+     "en": "Water would cause flaws"
+    },
+    {
+     "zh": "好讓塑膠粒的重量變輕",
+     "en": "To make the pellets lighter"
+    },
+    {
+     "zh": "好讓模具不需要再通水",
+     "en": "So the mold needs no water"
+    },
+    {
+     "zh": "免得塑膠粒在料斗熔化",
+     "en": "To stop melting in the hopper"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "帶水氣的料熔化時，成品容易出現銀紋、氣泡或變脆。最容易誤選讓料變輕：重量略減只是附帶結果，重點是品質。",
+    "en": "Wet material can give streaks, bubbles or weak parts when melted. Lighter weight is the tempting choice, but it is only a side effect; quality is the point."
+   }
+  },
+  {
+   "q": {
+    "zh": "螺桿往前射出時，止逆環的作用是什麼？",
+    "en": "During injection, what does the check ring do?"
+   },
+   "options": [
+    {
+     "zh": "切斷多餘的流道廢料",
+     "en": "Trims off extra runner"
+    },
+    {
+     "zh": "量出模穴裡的溫度",
+     "en": "Measures cavity heat"
+    },
+    {
+     "zh": "擋住熔膠往後倒流",
+     "en": "Stops melt flowing back"
+    },
+    {
+     "zh": "推動模具前後開合",
+     "en": "Opens and shuts the mold"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "止逆環關上後，螺桿才能像活塞一樣把熔膠推進模具。最容易誤選推動開合：開合模具靠的是曲肘機構。",
+    "en": "With the ring closed, the screw acts as a plunger and pushes melt into the mold. Opening the mold is the tempting mix-up; that is the toggle’s job."
+   }
+  },
+  {
+   "q": {
+    "zh": "射出時，曲肘機構為什麼要用力壓住模具？",
+    "en": "Why must the toggle press the mold shut during injection?"
+   },
+   "options": [
+    {
+     "zh": "讓模具裡的塑膠更快升溫",
+     "en": "To heat the plastic faster"
+    },
+    {
+     "zh": "熔膠的壓力會把模具撐開",
+     "en": "Melt pressure pushes it open"
+    },
+    {
+     "zh": "讓螺桿轉得比較省力些",
+     "en": "To help the screw turn"
+    },
+    {
+     "zh": "模具本身重量容易往下掉",
+     "en": "The mold might fall down"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "熔膠在模穴裡往各方向推，壓不住就從分模面溢出毛邊。最容易誤選加熱塑膠：鎖模只是抵抗撐開的力，不負責加熱。",
+    "en": "Melt pushes in every direction, and a loose mold leaks flash at the seam. Heating is the tempting mistake, but clamping only resists the opening force."
+   }
+  },
+  {
+   "q": {
+    "zh": "模具裡為什麼要有冷卻水路？",
+    "en": "Why does the mold have water channels?"
+   },
+   "options": [
+    {
+     "zh": "沖掉黏在模穴裡的塑膠",
+     "en": "To rinse out stuck plastic"
+    },
+    {
+     "zh": "增加熔膠射入時的壓力",
+     "en": "To raise injection pressure"
+    },
+    {
+     "zh": "讓塑膠粒保持乾燥狀態",
+     "en": "To keep the pellets dry"
+    },
+    {
+     "zh": "帶走熱量讓塑件快點變硬",
+     "en": "To remove heat and harden"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "水把塑膠放出的熱帶走，塑件才能硬到可以取出。最容易誤選沖洗模穴：水在封閉管路裡流，碰不到塑膠。",
+    "en": "Water carries off the plastic’s heat so the part can stiffen. Rinsing is the tempting mistake, but water stays in sealed channels and never touches the plastic."
+   }
+  },
+  {
+   "q": {
+    "zh": "塑件為什麼要冷卻到夠硬才能頂出？",
+    "en": "Why wait for the part to stiffen before ejecting it?"
+   },
+   "options": [
+    {
+     "zh": "太早頂出，顏色會跑掉",
+     "en": "Early ejection shifts color"
+    },
+    {
+     "zh": "太早頂出，分子鏈會斷",
+     "en": "Early ejection cuts chains"
+    },
+    {
+     "zh": "太軟時頂出，容易變形",
+     "en": "A soft part would deform"
+    },
+    {
+     "zh": "太熱的塑件頂針吸不住",
+     "en": "Pins cannot grip hot parts"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "還軟的塑件被頂針一推就彎曲或凹陷。最容易誤選吸不住：頂針是用推的，不是吸住或夾住塑件。",
+    "en": "Pins would bend or dent a soft part. The idea that pins cannot grip is tempting but wrong: ejector pins push the part; they do not grab it."
+   }
+  },
+  {
+   "q": {
+    "zh": "和冷流道相比，熱澆道的好處是什麼？",
+    "en": "What is the advantage of a hot runner over a cold runner?"
+   },
+   "options": [
+    {
+     "zh": "模具構造更簡單也便宜",
+     "en": "Simpler, cheaper molds"
+    },
+    {
+     "zh": "流道不凝固，廢料較少",
+     "en": "Less waste from runners"
+    },
+    {
+     "zh": "不必鎖模也能射出成型",
+     "en": "No clamping is needed"
+    },
+    {
+     "zh": "塑件本身不用再冷卻",
+     "en": "Parts need no cooling"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "熱澆道讓流道內保持熔融，不會每次多出一截料。最容易誤選模具較便宜：加熱與控溫元件反而讓模具更複雜。",
+    "en": "A hot runner keeps the channel molten, so no extra stub forms each cycle. Cheaper molds is the tempting choice, but heaters and controls add complexity."
+   }
+  }
+ ],
+ "glossary": [
+  {
+   "term": {
+    "zh": "原油",
+    "en": "Crude oil"
+   },
+   "def": {
+    "zh": "從地下開採、還沒煉製的油，是許多碳氫化合物的混合物。",
+    "en": "Unrefined oil from underground, a mixture of many hydrocarbons."
+   }
+  },
+  {
+   "term": {
+    "zh": "分餾",
+    "en": "Fractional distillation"
+   },
+   "def": {
+    "zh": "利用沸點不同，把混合液體分成幾組的方法。",
+    "en": "Separating a liquid mixture into groups by boiling point."
+   },
+   "alias": [
+    "分餾塔",
+    "distillation"
+   ]
+  },
+  {
+   "term": {
+    "zh": "石油腦",
+    "en": "Naphtha"
+   },
+   "def": {
+    "zh": "分餾得到的一種較輕油料，是裂解的常見原料。",
+    "en": "A light oil fraction commonly fed to crackers."
+   },
+   "alias": [
+    "輕油"
+   ]
+  },
+  {
+   "term": {
+    "zh": "裂解",
+    "en": "Cracking"
+   },
+   "def": {
+    "zh": "用高溫把大分子打斷成小分子的製程。",
+    "en": "Using heat to break large molecules into smaller ones."
+   },
+   "alias": [
+    "裂解爐",
+    "cracker"
+   ]
+  },
+  {
+   "term": {
+    "zh": "乙烯",
+    "en": "Ethylene"
+   },
+   "def": {
+    "zh": "含兩個碳的小分子氣體，用來做聚乙烯等材料。",
+    "en": "A two-carbon gas used to make polyethylene and more."
+   },
+   "alias": [
+    "ethene"
+   ]
+  },
+  {
+   "term": {
+    "zh": "丙烯",
+    "en": "Propylene"
+   },
+   "def": {
+    "zh": "含三個碳的小分子氣體，是聚丙烯的原料。",
+    "en": "A three-carbon gas, the raw material of polypropylene."
+   },
+   "alias": [
+    "propene"
+   ]
+  },
+  {
+   "term": {
+    "zh": "單體",
+    "en": "Monomer"
+   },
+   "def": {
+    "zh": "能彼此連接、組成長鏈的小分子。",
+    "en": "A small molecule that can link with others into a chain."
+   }
+  },
+  {
+   "term": {
+    "zh": "聚合",
+    "en": "Polymerization"
+   },
+   "def": {
+    "zh": "許多單體連接成長鏈分子的反應。",
+    "en": "The reaction that links many monomers into long chains."
+   },
+   "alias": [
+    "聚合反應",
+    "polymerize"
+   ]
+  },
+  {
+   "term": {
+    "zh": "聚丙烯",
+    "en": "PP (polypropylene)"
+   },
+   "def": {
+    "zh": "由丙烯聚合成的常見塑膠，常見於盒子和瓶蓋。",
+    "en": "A common plastic made from propylene, used in tubs and caps."
+   },
+   "alias": [
+    "polypropylene"
+   ]
+  },
+  {
+   "term": {
+    "zh": "塑膠粒",
+    "en": "Plastic pellet"
+   },
+   "def": {
+    "zh": "切成小顆的塑膠原料，加工廠熔化後成型。",
+    "en": "Small pieces of raw plastic that processors melt and shape."
+   },
+   "alias": [
+    "粒料",
+    "pellet"
+   ]
+  },
+  {
+   "term": {
+    "zh": "造粒",
+    "en": "Pelletizing"
+   },
+   "def": {
+    "zh": "把樹脂熔融擠出後切成小顆粒的步驟。",
+    "en": "Extruding melted resin and cutting it into pellets."
+   },
+   "alias": [
+    "切粒"
+   ]
+  },
+  {
+   "term": {
+    "zh": "射出成型",
+    "en": "Injection molding"
+   },
+   "def": {
+    "zh": "把熔化的塑膠高壓打進模具，冷卻後取出的製法。",
+    "en": "Forcing melted plastic into a mold and removing the cooled part."
+   }
+  },
+  {
+   "term": {
+    "zh": "料斗",
+    "en": "Hopper"
+   },
+   "def": {
+    "zh": "成型機上方盛裝塑膠粒、往下餵料的漏斗。",
+    "en": "The funnel atop the machine that holds and feeds pellets."
+   }
+  },
+  {
+   "term": {
+    "zh": "螺桿",
+    "en": "Screw"
+   },
+   "def": {
+    "zh": "料管內帶螺紋的長軸，負責熔化和推送塑膠。",
+    "en": "The threaded shaft in the barrel that melts and pushes plastic."
+   }
+  },
+  {
+   "term": {
+    "zh": "止逆環",
+    "en": "Check ring"
+   },
+   "def": {
+    "zh": "螺桿前端的活動環，防止熔膠往後流。",
+    "en": "A sliding ring at the screw tip that stops backflow."
+   },
+   "alias": [
+    "non-return valve"
+   ]
+  },
+  {
+   "term": {
+    "zh": "料管",
+    "en": "Barrel"
+   },
+   "def": {
+    "zh": "包住螺桿、外面有加熱圈的厚鋼管。",
+    "en": "The thick heated steel tube that encloses the screw."
+   }
+  },
+  {
+   "term": {
+    "zh": "熔膠",
+    "en": "Melt"
+   },
+   "def": {
+    "zh": "受熱熔化、可以流動的塑膠。",
+    "en": "Plastic heated until it flows."
+   }
+  },
+  {
+   "term": {
+    "zh": "熱澆道",
+    "en": "Hot runner"
+   },
+   "def": {
+    "zh": "模具內保持加熱的流道，讓塑膠不在途中凝固。",
+    "en": "Heated channels in a mold that keep plastic from freezing on the way."
+   }
+  },
+  {
+   "term": {
+    "zh": "模穴",
+    "en": "Cavity"
+   },
+   "def": {
+    "zh": "模具合起來後形成成品形狀的空間。",
+    "en": "The space in a closed mold that shapes the product."
+   }
+  },
+  {
+   "term": {
+    "zh": "投影面積",
+    "en": "Projected area"
+   },
+   "def": {
+    "zh": "從開模方向看過去，塑件與流道占的面積。",
+    "en": "The area of the part and runners seen along the mold opening direction."
+   }
+  },
+  {
+   "term": {
+    "zh": "鎖模力",
+    "en": "Clamp force"
+   },
+   "def": {
+    "zh": "成型時把兩半模具壓緊、不讓它撐開的力。",
+    "en": "The force holding the mold halves shut during molding."
+   },
+   "alias": [
+    "clamping force"
+   ]
+  },
+  {
+   "term": {
+    "zh": "曲肘",
+    "en": "Toggle"
+   },
+   "def": {
+    "zh": "像手肘伸直那樣放大推力的連桿機構。",
+    "en": "A linkage that multiplies force as it straightens, like an elbow."
+   },
+   "alias": [
+    "曲肘機構",
+    "toggle clamp"
+   ]
+  },
+  {
+   "term": {
+    "zh": "熱擴散率",
+    "en": "Thermal diffusivity"
+   },
+   "def": {
+    "zh": "材料內部溫度變化傳開的快慢。",
+    "en": "How quickly a temperature change spreads through a material."
+   }
+  },
+  {
+   "term": {
+    "zh": "週期時間",
+    "en": "Cycle time"
+   },
+   "def": {
+    "zh": "做完一次成型所需的全部時間。",
+    "en": "The total time needed to complete one molding cycle."
+   },
+   "alias": [
+    "一次循環"
+   ]
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "瓶底的小三角形",
+    "en": "The little triangle on the bottom"
+   },
+   "text": {
+    "zh": "翻到瓶底或盒底，三角形裡的 1 到 7 是樹脂識別碼，例如 1 是 PET、2 是 HDPE、5 是 PP。它用來分辨材質，不代表可以重複使用幾次，也不保證當地會回收。",
+    "en": "Flip a bottle or tub: the number 1 to 7 in the triangle is a resin identification code, such as 1 PET, 2 HDPE, 5 PP. It identifies the material, not reuse count or local recyclability."
+   },
+   "src": [
+    "a62",
+    "a63"
+   ]
+  },
+  {
+   "title": {
+    "zh": "餐盒上的材質與耐熱溫度",
+    "en": "Material and heat rating on food containers"
+   },
+   "text": {
+    "zh": "臺灣規定塑膠食品容器要標示材質名稱與耐熱溫度。找一個保鮮盒和它的蓋子，比較兩者標示是否相同，使用前先看能耐幾度。",
+    "en": "Taiwan requires plastic food containers to state material and heat-resistance temperature. Compare a food box with its lid and check the rating before use."
+   },
+   "src": [
+    "a64"
+   ]
+  },
+  {
+   "title": {
+    "zh": "成型留下的痕跡",
+    "en": "Marks left by the mold"
+   },
+   "text": {
+    "zh": "在塑膠零件背面找一圈一圈的小圓印，那可能是把成品推出模具的頂針留下的；細細一條接縫是模具兩半的合模線；一個小突點或剪痕可能是進膠的澆口。",
+    "en": "On the back of a molded part, small circles may come from ejector pins, a thin seam is the parting line between mold halves, and a small nub or trim mark may be the gate."
+   },
+   "src": [
+    "a65",
+    "a66"
+   ]
+  },
+  {
+   "title": {
+    "zh": "瓶胚變瓶子",
+    "en": "From preform to bottle"
+   },
+   "text": {
+    "zh": "寶特瓶工廠常先做出像試管、帶瓶口螺紋的瓶胚，再吹成大小不同的瓶子。下次喝飲料時，比較不同容量的瓶子是否用同樣的瓶口。",
+    "en": "Bottle plants often start from a test-tube-like preform and blow it into bottles of various sizes. Compare necks across different bottle sizes."
+   },
+   "src": [
+    "a46",
+    "a52"
+   ]
+  },
+  {
+   "title": {
+    "zh": "輪胎裡的石化材料",
+    "en": "Petrochemicals in a tire"
+   },
+   "text": {
+    "zh": "輪胎不只用天然橡膠。丁苯橡膠（SBR）常見於車胎，碳黑則混進胎面膠料提高耐久，也讓輪胎呈黑色。",
+    "en": "Tires are not only natural rubber. SBR is common in car tires, and carbon black in tread compounds improves durability and gives the black color."
+   },
+   "src": [
+    "a67",
+    "a26"
+   ]
+  },
+  {
+   "title": {
+    "zh": "鞋底的發泡材料",
+    "en": "Foam in shoe soles"
+   },
+   "text": {
+    "zh": "運動鞋裡又輕又有彈性的鞋材，常見的一種是 EVA 發泡：在塑膠裡產生大量小氣泡，重量下降，也能緩衝。",
+    "en": "One common light, springy shoe material is EVA foam: many tiny gas cells in the plastic cut weight and add cushioning."
+   },
+   "src": [
+    "a68"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "台塑企業 2025 企業簡介",
+   "publisher": "台塑企業",
+   "url": "https://www.fpg.com.tw/uploads/images/media-center/ebook-top/2025/2025%20intro_CH_0714.pdf",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "2025 中油業務簡介：石化生產",
+   "publisher": "台灣中油",
+   "url": "https://ws.cpc.com.tw/cpcannual/2025/files/basic-html/page19.html",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "依產品類別（台化產品一覽）",
+   "publisher": "台灣化學纖維",
+   "url": "https://www.fcfc.com.tw/product",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "丙烯腈 (AN) 產品介紹",
+   "publisher": "中國石油化學工業開發",
+   "url": "https://www.cpdc.com.tw/tw/product_detail/丙烯腈-AN",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "中石化認列資產減損：頭份廠與小港廠己內醯胺產線停產（2026-12-23）",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612230296.aspx",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "乙二醇事業",
+   "publisher": "東聯化學",
+   "url": "https://www.oucc.com.tw/eg-products",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "和益主要業務",
+   "publisher": "和益化學工業",
+   "url": "https://www.fucc.com.tw/h/about?key=sxgnr&cont=432469",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "和桐化學：公司基本資料（經營項目）",
+   "publisher": "和桐化學",
+   "url": "https://www.htgroup.com.tw/about",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "Chemicals segment: products",
+   "publisher": "BASF",
+   "url": "https://www.basf.com/global/en/products/segments/chemicals",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "台聚公司簡介",
+   "publisher": "台灣聚合化學品",
+   "url": "https://www.usife.com.tw/zh-tw/dirAbout/frmAbout1.aspx",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "亞聚營運介紹",
+   "publisher": "亞洲聚合",
+   "url": "https://www.apc.com.tw/zh-tw/dirAbout/frmAbout5.aspx",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "Our products（聚合物：聚乙烯、聚丙烯等）",
+   "publisher": "LyondellBasell",
+   "url": "https://www.lyondellbasell.com/en/our-solutions/products/",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "Dow 2025 Annual Report",
+   "publisher": "Dow",
+   "url": "https://s23.q4cdn.com/981382065/files/doc_financials/2025/ar/Dow-2025-Annual-Report_final.pdf",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "華夏公司簡介",
+   "publisher": "華夏海灣塑膠",
+   "url": "https://www.cgpc.com.tw/zh-tw/dirAbout/frmAbout1.aspx",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "Company: the Shin-Etsu Group",
+   "publisher": "Shin-Etsu Chemical",
+   "url": "https://www.shinetsu.co.jp/en/company/",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "Business Groups",
+   "publisher": "Westlake",
+   "url": "https://www.westlake.com/business-groups",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "台達化營運介紹",
+   "publisher": "台達化學工業",
+   "url": "https://www.ttc.com.tw/zh-tw/dirAbout/frmAbout5.aspx",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "國喬公司簡介（SM、ABS 與尼龍事業）",
+   "publisher": "國喬石油化學",
+   "url": "https://www.gppc.com.tw/gppc/company.asp",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "Far Eastern New Century 2024 Annual Report (English)",
+   "publisher": "遠東新世紀",
+   "url": "https://www.fenc.com/upload/ir/FENC_AR_2024_EN.pdf",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "新光合纖公司簡介",
+   "publisher": "新光合成纖維",
+   "url": "https://www.shinkong.com.tw/front/about",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "Products & Services",
+   "publisher": "台橡",
+   "url": "https://www.tsrc.com.tw/products-services/",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "南帝合成乳膠",
+   "publisher": "南帝化學工業",
+   "url": "https://www.nantex.com.tw/index.php?option=product&lang=cht",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "申豐特用應材產品與解決方案",
+   "publisher": "申豐特用應材",
+   "url": "https://www.shinfoong.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "Products and business overview",
+   "publisher": "Kumho Petrochemical",
+   "url": "https://www.kkpc.com/eng/",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "國際中橡與土耳其OYAK合作 新廠明年第4季試產（2025-12-03）",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202512030316.aspx",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "Reinforcing Carbon Blacks",
+   "publisher": "Cabot",
+   "url": "https://www.cabotcorp.com/solutions/products-plus/carbon-blacks-for-elastomer-reinforcement/reinforcing",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "正新橡膠公司與產品資訊",
+   "publisher": "正新橡膠工業",
+   "url": "https://www.cst.com.tw/about.php",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "Our Story（建大沿革）",
+   "publisher": "建大工業",
+   "url": "https://www.kendatire.com/en-us/our-story/",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "Rubber conveyor belt products",
+   "publisher": "鑫永銓",
+   "url": "https://www.hyc-king.com/index_en.php",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "Products & Innovation",
+   "publisher": "Bridgestone",
+   "url": "https://www.bridgestone.com/products/",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "The Group",
+   "publisher": "Michelin",
+   "url": "https://www.michelin.com/en/group",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "長興產品類別",
+   "publisher": "長興材料工業",
+   "url": "https://www.eternal-group.com/Product",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "About Nan Pao",
+   "publisher": "南寶樹脂",
+   "url": "https://www.nanpao.com/about.aspx",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "About Tex Year",
+   "publisher": "德淵企業",
+   "url": "https://www.texyear.com/about_us.php",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "展宇公司簡介（主要經營業務）",
+   "publisher": "鉅亨網",
+   "url": "https://www.cnyes.com/twstock/1776/company/profile",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "Arkema group profile",
+   "publisher": "Arkema",
+   "url": "https://www.arkema.com/global/en/arkema-group/profile/",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "UPC company profile",
+   "publisher": "聯成化學科技",
+   "url": "https://www.upc.com.tw/en/StaticPage/company_profile",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "永光化學產品項目",
+   "publisher": "永光化學",
+   "url": "https://www.ecic.com/product/",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "Pigments",
+   "publisher": "DIC",
+   "url": "https://www.dic-global.com/en/products/pigments.html",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "精密化學品與基礎化學品",
+   "publisher": "三福化工",
+   "url": "https://www.sfchem.com.tw/zh-hant/product/list/43",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "勝一化工：產品應用與公司介紹",
+   "publisher": "勝一化工",
+   "url": "https://www.shinychem.com.tw/zh-tw/html/main",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "磐亞產品與技術",
+   "publisher": "磐亞",
+   "url": "https://www.pacc.com.tw/index_tw.php",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "關於大洋",
+   "publisher": "大洋塑膠工業",
+   "url": "https://www.opc.com.tw/zh-tw/a1/關於大洋.html",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "San Fang products",
+   "publisher": "三芳化學工業",
+   "url": "https://www.sanfang.com/en/",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "CLARINO man-made leather",
+   "publisher": "Kuraray",
+   "url": "https://www.kuraray.com/global-en/products/clarino/",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "瓶胚產品",
+   "publisher": "宏全國際",
+   "url": "https://www.honchuan.com/tw/products/pet-preform",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "永裕塑膠：經營理念及展望（廠別）",
+   "publisher": "永裕塑膠",
+   "url": "https://www.yonyu.com.tw/yonyu/about.php?sn=1",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "Product search",
+   "publisher": "Amcor",
+   "url": "https://www.amcor.com/products/search",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "東陽公司簡介",
+   "publisher": "東陽事業集團",
+   "url": "https://www.tyg.com.tw/about-us/corporate-profile/",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "帝寶工業 109 年度年報（業務範圍與產製過程）",
+   "publisher": "帝寶工業",
+   "url": "https://www.depo.com.tw/_i/assets/file/investora/37228a9097bc4922c6075fc48af39cf7.pdf",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "富強鑫法人說明會簡報（2025-04-17）",
+   "publisher": "富強鑫精密工業",
+   "url": "https://www.fcs.com.tw/pdf/6528/1140417%E6%B3%95%E8%AA%AA%E6%9C%83-%E4%B8%AD.pdf",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "銓寶工業產品介紹",
+   "publisher": "銓寶工業",
+   "url": "https://www.chumpower.com/tw/index.html",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "Haitian International: machines and solutions",
+   "publisher": "Haitian International",
+   "url": "https://haitianinter.com/",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "Product information",
+   "publisher": "Nissei Plastic Industrial",
+   "url": "https://www.nisseiplastic.com/en/products/",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "Injection moulding solutions",
+   "publisher": "ENGEL",
+   "url": "https://www.engelglobal.com/en/home",
+   "checked": "2026-12-27"
+  },
+  "a56": {
+   "title": "ARBURG: Company description (facts and figures)",
+   "publisher": "ARBURG",
+   "url": "https://www.arburg.com/en/company/facts-and-figures/",
+   "checked": "2026-12-27"
+  },
+  "a57": {
+   "title": "上品產品總覽",
+   "publisher": "上品綜合工業",
+   "url": "https://www.alliedsupreme.com/tw/product/product",
+   "checked": "2026-12-27"
+  },
+  "a58": {
+   "title": "Separation technology",
+   "publisher": "Sulzer",
+   "url": "https://www.sulzer.com/en/products/separation-technology",
+   "checked": "2026-12-27"
+  },
+  "a59": {
+   "title": "Plastics industry solutions",
+   "publisher": "Coperion",
+   "url": "https://www.coperion.com/en/industries/plastics",
+   "checked": "2026-12-27"
+  },
+  "a60": {
+   "title": "中鼎集團電子報 No.465：阿曼蒸汽裂解裝置統包工程",
+   "publisher": "中鼎集團",
+   "url": "https://www.ctci.com/e-newsletter/CH/465/discover-reliable/",
+   "checked": "2026-12-27"
+  },
+  "a61": {
+   "title": "Ethylene",
+   "publisher": "Technip Energies",
+   "url": "https://www.ten.com/en/markets/ethylene",
+   "checked": "2026-12-27"
+  },
+  "a62": {
+   "title": "New ASTM standard covers the Resin Identification Code",
+   "publisher": "ASTM International",
+   "url": "https://www.astm.org/news/resin-identification-nd10",
+   "checked": "2026-12-27"
+  },
+  "a63": {
+   "title": "Understanding Recycling Resin Identification Codes",
+   "publisher": "University of Illinois Extension",
+   "url": "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2025-09-14-understanding-recycling-resin-identification-codes",
+   "checked": "2026-12-27"
+  },
+  "a64": {
+   "title": "應標示之食品器具、食品容器或包裝品項公告新聞",
+   "publisher": "衛生福利部",
+   "url": "https://www.mohw.gov.tw/fp-16-21947-1.html",
+   "checked": "2026-12-27"
+  },
+  "a65": {
+   "title": "Avoiding common injection molding defects",
+   "publisher": "Protolabs",
+   "url": "https://www.protolabs.com/resources/design-tips/injection-molding-defects-and-how-to-avoid-them/",
+   "checked": "2026-12-27"
+  },
+  "a66": {
+   "title": "Using ejector pins properly on molded parts",
+   "publisher": "Protolabs",
+   "url": "https://www.protolabs.com/resources/design-tips/using-ejector-pins-properly-on-molded-parts/",
+   "checked": "2026-12-27"
+  },
+  "a67": {
+   "title": "TAIPOL SBR",
+   "publisher": "台橡",
+   "url": "https://www.tsrc.com.tw/products-services/sbr/",
+   "checked": "2026-12-27"
+  },
+  "a68": {
+   "title": "EVA 產品資訊與用途",
+   "publisher": "亞洲聚合",
+   "url": "https://www.apc.com.tw/zh-tw/dirProduct/frmProduct2.aspx",
+   "checked": "2026-12-27"
+  },
+  "a69": {
+   "title": "國喬產品介紹：尼龍 6,6",
+   "publisher": "國喬石油化學",
+   "url": "https://www.gppc.com.tw/gppc/product-6.asp",
+   "checked": "2026-12-27"
+  },
+  "a70": {
+   "title": "永裕塑膠：塑膠成形製程",
+   "publisher": "永裕塑膠",
+   "url": "https://www.yonyu.com.tw/yonyu/service.php?sn=4",
+   "checked": "2026-12-27"
+  },
+  "a71": {
+   "title": "新規上場会社概要：GMSグループ（2026-03-02）",
+   "publisher": "日本取引所グループ",
+   "url": "https://www.jpx.co.jp/listing/stocks/new/t13vrt000000og5p-att/04GMSGroup-Outline.pdf",
+   "checked": "2026-12-27"
+  },
+  "b1": {
+   "title": "2.810 Lecture 8: Injection Molding (2019)",
+   "publisher": "Massachusetts Institute of Technology",
+   "url": "https://web.mit.edu/course/2/2.810/www/files/lectures/lec8-injection-molding-2019.pdf",
+   "checked": "2026-12-27"
+  },
+  "b2": {
+   "title": "Influence of the Mold Material on the Injection Molding Cycle Time and Warpage Depending on the Polymer Processed",
+   "publisher": "Polymers 13(18), MDPI (via PubMed Central)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8472572/",
+   "checked": "2026-12-27"
+  },
+  "b4": {
+   "title": "Injection Molding Formulas",
+   "publisher": "KEYENCE",
+   "url": "https://www.keyence.com/ss/products/measure-sys/machining/formula/injection-molding.jsp",
+   "checked": "2026-12-27"
+  },
+  "b5": {
+   "title": "Terluran GP-22 (ABS) Technical Datasheet",
+   "publisher": "INEOS Styrolution (copy hosted by Quickparts)",
+   "url": "https://quickparts.com/wp-content/uploads/2023/04/Terluran-GP-22.pdf",
+   "checked": "2026-12-27"
+  },
+  "b6": {
+   "title": "Glossary: Screw",
+   "publisher": "Autodesk",
+   "url": "https://help.autodesk.com/cloudhelp/2015/ENU/Inventor-Help/files/GUID-7972792E-75F1-465B-B96D-C6B8C7F04CD1.htm",
+   "checked": "2026-12-27"
+  },
+  "b7": {
+   "title": "Glossary: Check ring",
+   "publisher": "Autodesk",
+   "url": "https://help.autodesk.com/cloudhelp/2014/ENU/MoldflowComm/files/GUID-7C035F7E-5575-494D-92B7-90F5216B1016.htm",
+   "checked": "2026-12-27"
+  },
+  "b8": {
+   "title": "Glossary: Cycle time",
+   "publisher": "Autodesk",
+   "url": "https://help.autodesk.com/cloudhelp/2015/ENU/Inventor-Help/files/GUID-8AADB0EB-006A-4C0E-9C06-6F2428CAA22F.htm",
+   "checked": "2026-12-27"
+  },
+  "b9": {
+   "title": "Glossary: Clamp force",
+   "publisher": "Autodesk",
+   "url": "https://help.autodesk.com/cloudhelp/2015/ENU/Inventor-Help/files/GUID-74A2A18D-7B0B-4518-A8A6-249595AA1B5A.htm",
+   "checked": "2026-12-27"
+  },
+  "b10": {
+   "title": "Glossary: Ejector pins",
+   "publisher": "Autodesk",
+   "url": "https://help.autodesk.com/cloudhelp/2015/ENU/Inventor-Help/files/GUID-38C1A227-332D-4991-BC46-49B399DAE027.htm",
+   "checked": "2026-12-27"
+  },
+  "b12": {
+   "title": "Glossary: Hopper",
+   "publisher": "Autodesk",
+   "url": "https://help.autodesk.com/cloudhelp/2015/ENU/Inventor-Help/files/GUID-D4E5022B-A16A-406A-B568-1607DF003EA9.htm",
+   "checked": "2026-12-27"
+  },
+  "b13": {
+   "title": "What is a hot runner?",
+   "publisher": "Mold-Masters",
+   "url": "https://www.moldmasters.com/blog/what-is-a-hot-runner",
+   "checked": "2026-12-27"
+  },
+  "b14": {
+   "title": "Hot runner fundamentals",
+   "publisher": "Husky Technologies",
+   "url": "https://www.husky.co/en/resources/blog/hot-runner-fundamentals/",
+   "checked": "2026-12-27"
+  },
+  "b15": {
+   "title": "N-Series injection molding machines (25–220 ton) brochure",
+   "publisher": "Milacron",
+   "url": "https://www.milacron.com/wp-content/uploads/2025/08/N-Series-MI040925-compressed.pdf",
+   "checked": "2026-12-27"
+  },
+  "b16": {
+   "title": "Tie bar gage UX032",
+   "publisher": "MinebeaMitsumi",
+   "url": "https://product.minebeamitsumi.com/en/product/category/mcd/tie_bar/parts/Tie-bar-gage-UX032.html",
+   "checked": "2026-12-27"
+  },
+  "b17": {
+   "title": "An environmental analysis of injection molding (S.M. thesis, A. Thiriez, 2006)",
+   "publisher": "MIT DSpace",
+   "url": "https://dspace.mit.edu/handle/1721.1/35646",
+   "checked": "2026-12-27"
+  },
+  "b19": {
+   "title": "Refining crude oil: the refining process",
+   "publisher": "U.S. Energy Information Administration",
+   "url": "https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil-the-refining-process.php",
+   "checked": "2026-12-27"
+  },
+  "b20": {
+   "title": "What is a polymer: chemical structure",
+   "publisher": "Carnegie Mellon University, Leonard Gelfand Center",
+   "url": "https://www.cmu.edu/gelfand/k12-educational-resources/polymers/what-is-polymer/chemical-structure.html",
+   "checked": "2026-12-27"
+  },
+  "b21": {
+   "title": "How plastics are made",
+   "publisher": "Plastics Europe",
+   "url": "https://plasticseurope.org/plastics-explained/how-plastics-are-made/",
+   "checked": "2026-12-27"
+  },
+  "b22": {
+   "title": "Pellet loss prevention",
+   "publisher": "Plastics Europe",
+   "url": "https://plasticseurope.org/sustainability/circularity/waste-management-prevention/pellet-loss-prevention/",
+   "checked": "2026-12-27"
+  },
+  "b23": {
+   "title": "Microplastics",
+   "publisher": "European Commission",
+   "url": "https://environment.ec.europa.eu/topics/plastics/microplastics_en",
+   "checked": "2026-12-27"
+  },
+  "b24": {
+   "title": "Pressure Vessels (module for 3.11 Mechanics of Materials, D. Roylance)",
+   "publisher": "Massachusetts Institute of Technology",
+   "url": "https://web.mit.edu/course/3/3.11/www/modules/pv.pdf",
+   "checked": "2026-12-27"
+  },
+  "b25": {
+   "title": "Air Pollution Control Technology Fact Sheet: Flare (EPA-452/F-03-019)",
+   "publisher": "U.S. Environmental Protection Agency",
+   "url": "https://www.epa.gov/sites/default/files/2020-08/documents/fflare.pdf",
+   "checked": "2026-12-27"
+  },
+  "b26": {
+   "title": "Best Management Practice #10: Cooling Tower Management",
+   "publisher": "U.S. Department of Energy, FEMP",
+   "url": "https://www.energy.gov/cmei/femp/best-management-practice-10-cooling-tower-management",
+   "checked": "2026-12-27"
+  },
+  "b27": {
+   "title": "Glossary: Gate freeze",
+   "publisher": "Autodesk",
+   "url": "https://help.autodesk.com/cloudhelp/2015/ENU/Inventor-Help/files/GUID-5B1B34BB-0259-4FA2-9767-13E56B87201F.htm",
+   "checked": "2026-12-27"
+  },
+  "b28": {
+   "title": "Estimating cooling times in injection molding (Technical Information)",
+   "publisher": "BASF",
+   "url": "https://download.basf.com/p1/8a8082587fd4b608017fd634c46521c7/en/Estimating_Cooling_Times_in_Injection_Molding_Technical_Information_Englisch.pdf",
+   "checked": "2026-12-27"
+  }
+ }
+}
