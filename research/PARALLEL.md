@@ -11,7 +11,9 @@
 
 第 2–5 批已全部上線；目前進行中的是第 6、7 批，兩批都要讀 `NEW-PAVILION.md`。
 
-- **埠**：不改 `vite.config.ts`，用參數：`npm run dev -- --port 5284`、`npm run preview -- --port 5285`；檢查腳本用 `--base=http://localhost:5285/industry-atlas`；`near.mjs`、`shot.mjs` 的最後一個參數是網址。只停自己啟動的伺服器。
+**第 6、7 批只上「產業解剖館 Plus」（2026-12-27 使用者決定）**：推到 `rangching/industry-atlas-plus` 的 main，不可推到原網站 `rangching/industry-atlas`。兩批的 worktree 仍在 `74.產業園區3D館` 底下，那裡的遠端名稱是 `plus`，所以本檔與 `NEW-PAVILION.md` 寫的 `origin/main` 一律讀成 `plus/main`，推送用 `git push plus HEAD:main`。
+
+- **埠**：不改 `vite.config.ts`，用參數：`npm run dev -- --port 5284`、`npm run preview -- --port 5285`；檢查腳本用 `--base=http://localhost:5285/industry-atlas-plus`；`near.mjs`、`shot.mjs` 的最後一個參數是網址。只停自己啟動的伺服器。
 - **只寫自己的檔案**：`src/data/pavilions/<slug>.json`、`research/<slug>/`、`src/three/pavilions/<slug>/`、`src/data/learn/<slug>.json`、`public/figures/` 中自己館的圖，以及兩個 registry 中自己館的那一行。
 - **共用引擎**（`src/three/kit/`、`Stage.tsx`、`Post.tsx`、`style.css`、`features/`、`scripts/`、`SPEC.md`）預設不改。真的有錯要修時，獨立成一個小 commit 先推上 main，並在回報中寫明；新元件放自己館的資料夾。
 - **產生檔**：`src/data/companies.json`、`src/data/index.json` 由 `scripts/build_index.mjs` 產生。衝突時不手動合併，rebase 後重跑。同一家公司的英文名以 main 上已有的為準。

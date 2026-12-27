@@ -1,7 +1,9 @@
-# 產業解剖館 Industry Atlas
+# 產業解剖館 Plus Industry Atlas Plus
 
 拆開機器看懂產業鏈：可以旋轉、拆解、走進去的 3D 產業館，每家公司的定位都附來源。
-線上版：https://rangching.github.io/industry-atlas/
+線上版：https://rangching.github.io/industry-atlas-plus/
+
+本站是[產業解剖館](https://github.com/rangching/industry-atlas)的擴充版：原本十館，加上製作中的石化塑膠、鋼鐵、耐震建築、食品飲料與電動車。
 
 ## 給一般讀者和老師
 
@@ -19,7 +21,7 @@
 
 ```bash
 npm install
-npm run dev          # http://localhost:5274/industry-atlas/
+npm run dev          # http://localhost:5274/industry-atlas-plus/
 npm test             # 行情解析、實驗公式
 npm run check:data   # 資料結構、斷鏈、台股代號、教學包、學習路徑；加 -- --links 檢查來源網址（可再加 --part=1/3 分批）
 npm run build && npx vite preview

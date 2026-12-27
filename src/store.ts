@@ -32,7 +32,7 @@ export const usePrefs = create<Prefs>()(persist(set => ({
   guessed: (slug, i) => set(s => { const d = s.done[slug] ?? NONE; return d.guess.includes(i) ? s : { done: { ...s.done, [slug]: { ...d, guess: [...d.guess, i] } } } }),
   walk: (path, stop) => set(s => ({ paths: { ...s.paths, [path]: Math.max(stop, s.paths[path] ?? 0) } })),
   clearProgress: () => set({ best: {}, done: {}, paths: {} }),
-}), { name: 'atlas' }))
+}), { name: 'atlas-plus' }))
 export const doneOf = (d: Record<string, Done>, slug: string) => d[slug] ?? NONE
 
 export type Jump = { slug: string; part?: string; segment?: string; company?: string | null; mode?: Mode }

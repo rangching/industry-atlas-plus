@@ -4,7 +4,7 @@ import { predict } from './predict.mjs'
 import { AsyncLocalStorage } from 'node:async_hooks'
 import { readFileSync } from 'node:fs'
 const J = f => JSON.parse(readFileSync(new URL('../src/data/' + f, import.meta.url)))
-const args = process.argv.slice(2), base = (args.find(a => a.startsWith('--base='))?.slice(7) ?? 'http://localhost:5275/industry-atlas').replace(/\/$/, '')
+const args = process.argv.slice(2), base = (args.find(a => a.startsWith('--base='))?.slice(7) ?? 'http://localhost:5275/industry-atlas-plus').replace(/\/$/, '')
 const ready = [...readFileSync(new URL('../src/data/pavilions/registry.ts', import.meta.url), 'utf8').matchAll(/slug: '([\w-]+)', ready: true/g)].map(m => m[1])
 const slugs = args.filter(a => !a.startsWith('-')).length ? args.filter(a => !a.startsWith('-')) : ready
 for (const s of slugs) if (!ready.includes(s)) { console.log(`錯誤 沒有「${s}」這個館；館名要分開傳`); process.exit(2) }

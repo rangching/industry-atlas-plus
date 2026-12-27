@@ -23,7 +23,7 @@ export async function predict(p, slug) {
   return { bad, out, seen }
 }
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const args = process.argv.slice(2), base = (args.find(a => a.startsWith('--base='))?.slice(7) ?? 'http://127.0.0.1:5375/industry-atlas').replace(/\/$/, ''), b = await launch(); let bad = 0
+  const args = process.argv.slice(2), base = (args.find(a => a.startsWith('--base='))?.slice(7) ?? 'http://127.0.0.1:5375/industry-atlas-plus').replace(/\/$/, ''), b = await launch(); let bad = 0
   const later = []
   await Promise.all(args.filter(a => !a.startsWith('-')).map(async s => {
     const got = {}

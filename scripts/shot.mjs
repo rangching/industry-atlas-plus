@@ -2,7 +2,7 @@
 // 工作：[{path,w,h,theme?,js?}]；同一個瀏覽器分 4 頁並行，最後拼成一張縮圖總覽
 import { launch } from './browser.mjs'
 import { readFileSync } from 'node:fs'
-const [, , file, out, base = 'http://localhost:5274/industry-atlas'] = process.argv
+const [, , file, out, base = 'http://localhost:5274/industry-atlas-plus'] = process.argv
 const jobs = JSON.parse(readFileSync(file)), b = await launch(), shots = []
 let i = 0
 await Promise.all(Array.from({ length: 4 }, async () => {

@@ -2,7 +2,7 @@
 // npm run build && npx vite preview --port 5275，另開一窗 node scripts/figures.mjs [slug…] [--base=網址]
 import { launch } from './browser.mjs'
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
-const R = new URL('..', import.meta.url), args = process.argv.slice(2), base = (args.find(a => a.startsWith('--base='))?.slice(7) ?? 'http://localhost:5275/industry-atlas').replace(/\/$/, '')
+const R = new URL('..', import.meta.url), args = process.argv.slice(2), base = (args.find(a => a.startsWith('--base='))?.slice(7) ?? 'http://localhost:5275/industry-atlas-plus').replace(/\/$/, '')
 const reg = readFileSync(new URL('src/data/pavilions/registry.ts', R), 'utf8'), only = args.filter(a => !a.startsWith('-')), slugs = only.length ? only : [...reg.matchAll(/slug: '([\w-]+)', ready: true/g)].map(m => m[1])
 const F = new URL('src/data/figures.json', R), out = JSON.parse(readFileSync(F)), b = await launch(), jobs = slugs.flatMap(s => ['machine', 'campus'].map((v, m) => [s, v, m])); let i = 0
 mkdirSync(new URL('public/figures/', R), { recursive: true })

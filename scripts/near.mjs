@@ -2,7 +2,7 @@
 // 工作：[{path, js, theme, w, h, wait, full}]；js 用 "@零件id" 代表點選該零件；full＝整頁，省略則只截 3D 區
 import { launch } from './browser.mjs'
 import { mkdirSync, readFileSync } from 'node:fs'
-const [, , out, cols, f, base = 'http://localhost:5274/industry-atlas'] = process.argv, jobs = JSON.parse(readFileSync(f)), b = await launch(), im = []
+const [, , out, cols, f, base = 'http://localhost:5274/industry-atlas-plus'] = process.argv, jobs = JSON.parse(readFileSync(f)), b = await launch(), im = []
 mkdirSync('.shots', { recursive: true }); let n = 0
 await Promise.all([0, 1, 2, 3].map(async () => { while (n < jobs.length) {
   const i = n++, j = jobs[i], w = j.w ?? 1400, h = j.h ?? 860, p = await b.newPage({ viewport: { width: w, height: h }, colorScheme: j.theme ?? 'light' })

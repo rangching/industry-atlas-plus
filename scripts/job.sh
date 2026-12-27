@@ -1,7 +1,7 @@
 #!/bin/bash
 # 在目前資料夾建置、開預覽、執行一項工作（本機與遠端共用）。用法：job.sh <埠> near <輸出名> <欄數> <工作.json> ｜ job.sh <埠> check [slug…]
 export PATH="$HOME/.local/bin:$PATH:/opt/homebrew/bin:/usr/local/bin"
-P=$1; T=$2; shift 2; L=.shots/log-$P; mkdir -p .shots; U=http://localhost:$P/industry-atlas; rc=0
+P=$1; T=$2; shift 2; L=.shots/log-$P; mkdir -p .shots; U=http://localhost:$P/industry-atlas-plus; rc=0
 show() { echo "✗ $1"; tail -n 8 "$2"; }
 if [ "$T" = check ]; then
   npm test > $L-test.txt 2>&1 & a=$!; npx tsc --noEmit > $L-tsc.txt 2>&1 & b=$!; npm run check:data > $L-data.txt 2>&1 & c=$!

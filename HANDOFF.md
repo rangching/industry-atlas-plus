@@ -1,7 +1,15 @@
-# 交接（2026-12-27）
+# 交接：產業解剖館 Plus（2026-12-27）
 
 狀態：十館全部上線（半導體、AI 伺服器、光通訊、重電電網、人形機器人、低軌衛星、無人機、量子計算、軍工國防、生技醫療），並完成一輪多視角審查、修正、複查與五項教育功能。紀錄：`research/REVIEW-1.md`。
-線上：https://rangching.github.io/industry-atlas/　repo：rangching/industry-atlas（commit 用 noreply 信箱）
+線上：https://rangching.github.io/industry-atlas-plus/　repo：rangching/industry-atlas-plus（commit 用 noreply 信箱）
+
+## 兩個網站的關係（使用者 2026-12-27 決定）
+- **原網站**「產業解剖館」：`74.產業園區3D館`，repo `rangching/industry-atlas`，固定十館，不放第 6、7 批，也不連到本站。
+- **本站**「產業解剖館 Plus」：`75.產業園區3D館Plus`，十館＋第 6、7 批五館。
+- **十館內容與共用程式以原網站為準**：先改原網站，再到本資料夾 `git fetch upstream && git merge upstream/main`（`upstream` 就是原網站）。站名、網址、`atlas-plus` 儲存鍵與五館登錄若衝突，保留本站版本；合併後重跑 `build_index` 與全套檢查。
+- 原網站「移除第 6、7 批」那個 commit 已用 `-s ours` 標記為合併過，不會把本站的五館刪掉。
+- 第 6、7 批若修到共用程式的錯誤，獨立成小 commit，推上本站後再 `cherry-pick` 回原網站。只補錯誤修正，不帶新館內容。
+- 兩站在同一個網域，瀏覽器紀錄用不同的鍵（`atlas`、`atlas-plus`），不可改成相同。
 
 ## 接下來
 - **下一批新館**：使用者 2026-12-27 選定 5 館，評比見 `research/NEXT-PAVILIONS.md`。第 6 批（石化塑膠 → 鋼鐵 → 耐震建築）規格 `research/BATCH-6.md`，第 7 批（食品飲料 → 電動車）規格 `research/BATCH-7.md`，兩批同時進行；完成清單 `research/NEW-PAVILION.md`。首頁已預留位置，標示「製作中」。
@@ -47,7 +55,7 @@
 - 全套檢查：`bash scripts/remote.sh check <slug…>`，十館分成 3＋3＋2＋2 同時送，約一分鐘（zsh 不會拆開變數，館名要直接寫，不要用 `$g`）。要看每組耗時加 `TRACE=1`。規則見 `research/PARALLEL.md`。
 - 來源連結：`npm run check:data -- --links --part=1/3`（三份同時跑）。只有 404／410 算失效；403 是網站擋自動讀取、逾時會重試三次，兩者只列出供人工確認。
 - 公式與實驗結論各有手算測試；新功能的檢查在 `scripts/check_site.mjs`。
-- 上線：fetch → rebase `origin/main` → 重跑 `build_index` → 全套檢查 → 推 main（不可 force push）→ 部署後 `node scripts/check_site.mjs --base=https://rangching.github.io/industry-atlas`。
+- 上線：fetch → rebase `origin/main` → 重跑 `build_index` → 全套檢查 → 推本站 main（不可 force push）→ 部署後 `node scripts/check_site.mjs --base=https://rangching.github.io/industry-atlas-plus`。
 
 ## 已知事項
 - **待確認（12/28 週一 18:30 後）**：行情排程第一次自動執行。手動觸發成功，但當時行情沒有變動，所以「自動提交＋重新部署」這段還沒實際跑過。查 `gh run list -w quotes.yml` 與 github-actions[bot] 的 commit。

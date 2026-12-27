@@ -1,1 +1,1 @@
-{"version":"0.0.1","configurations":[{"name":"industry-atlas","runtimeExecutable":"npm","runtimeArgs":["run","dev"],"port":5274}]}
+{"version":"0.0.1","configurations":[{"name":"industry-atlas-plus","runtimeExecutable":"npm","runtimeArgs":["run","dev"],"port":5274}]}

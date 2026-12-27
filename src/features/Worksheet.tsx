@@ -6,7 +6,7 @@ import { Link, go, useQuery } from '../router'
 import { useT } from '../store'
 import { Figure } from './Figure'
 
-const URL_ = 'rangching.github.io/industry-atlas'
+const URL_ = 'rangching.github.io/industry-atlas-plus'
 /** 固定順序的打散，學生版與教師版每次都一樣 */
 const mix = <T,>(a: T[]) => a.map((x, i) => [((i + 1) * 7919) % 101, x] as const).sort((p, q) => p[0] - q[0]).map(x => x[1])
 export default function Worksheet({ entry }: { entry: PavilionEntry }) {
