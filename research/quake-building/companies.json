@@ -1,0 +1,728 @@
+[
+ {
+  "id": "1101",
+  "name": {
+   "zh": "台泥",
+   "en": "Taiwan Cement"
+  },
+  "market": "TWSE",
+  "ticker": "1101",
+  "country": "TW",
+  "url": "https://www.tccgroupholdings.com"
+ },
+ {
+  "id": "1102",
+  "name": {
+   "zh": "亞泥",
+   "en": "Asia Cement"
+  },
+  "market": "TWSE",
+  "ticker": "1102",
+  "country": "TW",
+  "url": "https://www.acc.com.tw"
+ },
+ {
+  "id": "1104",
+  "name": {
+   "zh": "環泥",
+   "en": "Universal Cement"
+  },
+  "market": "TWSE",
+  "ticker": "1104",
+  "country": "TW",
+  "url": "http://www.ucctw.com"
+ },
+ {
+  "id": "1108",
+  "name": {
+   "zh": "幸福",
+   "en": "Lucky Cement"
+  },
+  "market": "TWSE",
+  "ticker": "1108",
+  "country": "TW",
+  "url": "https://www.luckygrp.com.tw"
+ },
+ {
+  "id": "1109",
+  "name": {
+   "zh": "信大",
+   "en": "Hsing Ta Cement"
+  },
+  "market": "TWSE",
+  "ticker": "1109",
+  "country": "TW",
+  "url": "https://www.hsingta.com.tw"
+ },
+ {
+  "id": "2504",
+  "name": {
+   "zh": "國產",
+   "en": "Goldsun Building Materials"
+  },
+  "market": "TWSE",
+  "ticker": "2504",
+  "country": "TW",
+  "url": "https://www.gdc.com.tw"
+ },
+ {
+  "id": "5520",
+  "name": {
+   "zh": "力泰",
+   "en": "Lih Tai Construction Enterprise"
+  },
+  "market": "TPEX",
+  "ticker": "5520",
+  "country": "TW",
+  "url": "https://www.lihtai.com"
+ },
+ {
+  "id": "8463",
+  "name": {
+   "zh": "潤泰材",
+   "en": "Ruentex Materials"
+  },
+  "market": "TWSE",
+  "ticker": "8463",
+  "country": "TW",
+  "url": "https://www.rtm.com.tw"
+ },
+ {
+  "id": "SIKA.SW",
+  "name": {
+   "zh": "Sika",
+   "en": "Sika"
+  },
+  "market": "EU",
+  "ticker": "SIKA.SW",
+  "country": "CH",
+  "url": "https://www.sika.com"
+ },
+ {
+  "id": "2597",
+  "name": {
+   "zh": "潤弘",
+   "en": "Ruentex Engineering & Construction"
+  },
+  "market": "TWSE",
+  "ticker": "2597",
+  "country": "TW",
+  "url": "https://www.rtc.com.tw"
+ },
+ {
+  "id": "tung-kang-construction",
+  "name": {
+   "zh": "東鋼營造",
+   "en": "Tung Kang Construction & Engineering"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.tunghosteel.com/about/relation"
+ },
+ {
+  "id": "2002",
+  "name": {
+   "zh": "中鋼",
+   "en": "China Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2002",
+  "country": "TW",
+  "url": "https://www.csc.com.tw"
+ },
+ {
+  "id": "2006",
+  "name": {
+   "zh": "東和鋼鐵",
+   "en": "Tung Ho Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2006",
+  "country": "TW",
+  "url": "https://www.tunghosteel.com"
+ },
+ {
+  "id": "2015",
+  "name": {
+   "zh": "豐興",
+   "en": "Feng Hsin Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2015",
+  "country": "TW",
+  "url": "https://www.fenghsin.com.tw"
+ },
+ {
+  "id": "2038",
+  "name": {
+   "zh": "海光",
+   "en": "Hai Kwang Enterprise"
+  },
+  "market": "TWSE",
+  "ticker": "2038",
+  "country": "TW",
+  "url": "https://www.haikwang.com.tw"
+ },
+ {
+  "id": "2028",
+  "name": {
+   "zh": "威致",
+   "en": "Wei Chih Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2028",
+  "country": "TW",
+  "url": "http://www.weichih.com.tw"
+ },
+ {
+  "id": "dragon-steel",
+  "name": {
+   "zh": "中龍鋼鐵",
+   "en": "Dragon Steel"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.dragonsteel.com.tw"
+ },
+ {
+  "id": "5401.T",
+  "name": {
+   "zh": "日本製鐵",
+   "en": "Nippon Steel"
+  },
+  "market": "JP",
+  "ticker": "5401.T",
+  "country": "JP",
+  "url": "https://www.nipponsteel.com"
+ },
+ {
+  "id": "5411.T",
+  "name": {
+   "zh": "JFE 控股",
+   "en": "JFE Holdings"
+  },
+  "market": "JP",
+  "ticker": "5411.T",
+  "country": "JP",
+  "url": "https://www.jfe-steel.co.jp"
+ },
+ {
+  "id": "2012",
+  "name": {
+   "zh": "春雨",
+   "en": "Chun Yu Works"
+  },
+  "market": "TWSE",
+  "ticker": "2012",
+  "country": "TW",
+  "url": "https://www.chunyu.com.tw"
+ },
+ {
+  "id": "ns-bolten",
+  "name": {
+   "zh": "日鐵 Bolten",
+   "en": "Nippon Steel Bolten"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "JP",
+  "url": "https://www.bolten.nipponsteel.com"
+ },
+ {
+  "id": "2013",
+  "name": {
+   "zh": "中鋼構",
+   "en": "China Steel Structure"
+  },
+  "market": "TWSE",
+  "ticker": "2013",
+  "country": "TW",
+  "url": "https://www.cssc.com.tw"
+ },
+ {
+  "id": "2211",
+  "name": {
+   "zh": "長榮鋼",
+   "en": "Evergreen Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2211",
+  "country": "TW",
+  "url": "https://www.evergreennet.com"
+ },
+ {
+  "id": "9958",
+  "name": {
+   "zh": "世紀鋼",
+   "en": "Century Iron and Steel"
+  },
+  "market": "TWSE",
+  "ticker": "9958",
+  "country": "TW",
+  "url": "https://www.century.com.tw"
+ },
+ {
+  "id": "2010",
+  "name": {
+   "zh": "春源",
+   "en": "Chun Yuan Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2010",
+  "country": "TW",
+  "url": "https://www.cysco.com.tw"
+ },
+ {
+  "id": "2031",
+  "name": {
+   "zh": "新光鋼",
+   "en": "Hsin Kuang Steel"
+  },
+  "market": "TWSE",
+  "ticker": "2031",
+  "country": "TW",
+  "url": "https://www.hkssteel.com.tw"
+ },
+ {
+  "id": "tung-kang-steel-structure",
+  "name": {
+   "zh": "東鋼鋼結構",
+   "en": "Tung Kang Steel Structure"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.tunghosteel.com/about/relation"
+ },
+ {
+  "id": "5915.T",
+  "name": {
+   "zh": "駒井 Haltec",
+   "en": "Komaihaltec"
+  },
+  "market": "JP",
+  "ticker": "5915.T",
+  "country": "JP",
+  "url": "https://www.komaihaltec.co.jp"
+ },
+ {
+  "id": "2023",
+  "name": {
+   "zh": "燁輝",
+   "en": "Yieh Phui Enterprise"
+  },
+  "market": "TWSE",
+  "ticker": "2023",
+  "country": "TW",
+  "url": "https://www.yiehphui.com.tw"
+ },
+ {
+  "id": "ns-kenzai",
+  "name": {
+   "zh": "日鐵建材",
+   "en": "Nippon Steel Metal Products"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "JP",
+  "url": "https://www.ns-kenzai.co.jp"
+ },
+ {
+  "id": "welllink",
+  "name": {
+   "zh": "劦承精密",
+   "en": "Well-Link Industry"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.welllink.com.tw"
+ },
+ {
+  "id": "lien-foo",
+  "name": {
+   "zh": "連福橡膠",
+   "en": "Lien Foo Rubber Products"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "http://www.lienfoo.com"
+ },
+ {
+  "id": "pillar-taiwan",
+  "name": {
+   "zh": "皮拉台灣",
+   "en": "Pillar Taiwan"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.taiwanpillar.com.tw"
+ },
+ {
+  "id": "5108.T",
+  "name": {
+   "zh": "普利司通",
+   "en": "Bridgestone"
+  },
+  "market": "JP",
+  "ticker": "5108.T",
+  "country": "JP",
+  "url": "https://www.bridgestone.com"
+ },
+ {
+  "id": "6282.T",
+  "name": {
+   "zh": "Oiles 工業",
+   "en": "Oiles"
+  },
+  "market": "JP",
+  "ticker": "6282.T",
+  "country": "JP",
+  "url": "https://oiles.co.jp"
+ },
+ {
+  "id": "nippon-steel-engineering",
+  "name": {
+   "zh": "日鐵工程",
+   "en": "Nippon Steel Engineering"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "JP",
+  "url": "https://www.eng.nipponsteel.com"
+ },
+ {
+  "id": "dynamic-isolation-systems",
+  "name": {
+   "zh": "Dynamic Isolation Systems",
+   "en": "Dynamic Isolation Systems"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "US",
+  "url": "https://dis-inc.com"
+ },
+ {
+  "id": "ashun",
+  "name": {
+   "zh": "油順精密",
+   "en": "ASHUN Fluid Power"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.ashun.com"
+ },
+ {
+  "id": "TAYD",
+  "name": {
+   "zh": "Taylor Devices",
+   "en": "Taylor Devices"
+  },
+  "market": "US",
+  "ticker": "TAYD",
+  "country": "US",
+  "url": "https://www.taylordevices.com"
+ },
+ {
+  "id": "sumitomo-riko",
+  "name": {
+   "zh": "住友理工",
+   "en": "Sumitomo Riko"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "JP",
+  "url": "https://www.sumitomoriko.co.jp"
+ },
+ {
+  "id": "corebrace",
+  "name": {
+   "zh": "CoreBrace",
+   "en": "CoreBrace"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "US",
+  "url": "https://corebrace.com"
+ },
+ {
+  "id": "2546",
+  "name": {
+   "zh": "根基",
+   "en": "Kedge Construction"
+  },
+  "market": "TWSE",
+  "ticker": "2546",
+  "country": "TW",
+  "url": "https://www.kedge.com.tw"
+ },
+ {
+  "id": "2535",
+  "name": {
+   "zh": "達欣工",
+   "en": "Da-Cin Construction"
+  },
+  "market": "TWSE",
+  "ticker": "2535",
+  "country": "TW",
+  "url": "https://www.dacin.com.tw"
+ },
+ {
+  "id": "3703",
+  "name": {
+   "zh": "欣陸",
+   "en": "Continental Holdings"
+  },
+  "market": "TWSE",
+  "ticker": "3703",
+  "country": "TW",
+  "url": "https://www.continental-engineering.com"
+ },
+ {
+  "id": "2515",
+  "name": {
+   "zh": "中工",
+   "en": "BES Engineering"
+  },
+  "market": "TWSE",
+  "ticker": "2515",
+  "country": "TW",
+  "url": "https://www.bes.com.tw"
+ },
+ {
+  "id": "5515",
+  "name": {
+   "zh": "建國",
+   "en": "Chien Kuo Construction"
+  },
+  "market": "TWSE",
+  "ticker": "5515",
+  "country": "TW",
+  "url": "https://www.ckgroup.com.tw"
+ },
+ {
+  "id": "1812.T",
+  "name": {
+   "zh": "鹿島建設",
+   "en": "Kajima"
+  },
+  "market": "JP",
+  "ticker": "1812.T",
+  "country": "JP",
+  "url": "https://www.kajima.co.jp"
+ },
+ {
+  "id": "1802.T",
+  "name": {
+   "zh": "大林組",
+   "en": "Obayashi"
+  },
+  "market": "JP",
+  "ticker": "1802.T",
+  "country": "JP",
+  "url": "https://www.obayashi.co.jp"
+ },
+ {
+  "id": "KLR.L",
+  "name": {
+   "zh": "Keller",
+   "en": "Keller Group"
+  },
+  "market": "OTHER",
+  "ticker": "KLR.L",
+  "country": "GB",
+  "url": "https://www.keller.com"
+ },
+ {
+  "id": "1802",
+  "name": {
+   "zh": "台玻",
+   "en": "Taiwan Glass"
+  },
+  "market": "TWSE",
+  "ticker": "1802",
+  "country": "TW",
+  "url": "https://www.taiwanglass.com"
+ },
+ {
+  "id": "1806",
+  "name": {
+   "zh": "冠軍",
+   "en": "Champion Building Materials"
+  },
+  "market": "TWSE",
+  "ticker": "1806",
+  "country": "TW",
+  "url": "https://www.champion.com.tw"
+ },
+ {
+  "id": "5201.T",
+  "name": {
+   "zh": "AGC",
+   "en": "AGC"
+  },
+  "market": "JP",
+  "ticker": "5201.T",
+  "country": "JP",
+  "url": "https://www.agc.com"
+ },
+ {
+  "id": "ykk-ap",
+  "name": {
+   "zh": "YKK AP",
+   "en": "YKK AP"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "JP",
+  "url": "https://www.ykkapglobal.com"
+ },
+ {
+  "id": "sanunity",
+  "name": {
+   "zh": "漢宗",
+   "en": "Sanunity"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.sanunity.com.tw"
+ },
+ {
+  "id": "4506",
+  "name": {
+   "zh": "崇友",
+   "en": "GFC (Golden Friends)"
+  },
+  "market": "TPEX",
+  "ticker": "4506",
+  "country": "TW",
+  "url": "https://www.gfc.com.tw"
+ },
+ {
+  "id": "6503.T",
+  "name": {
+   "zh": "三菱電機",
+   "en": "Mitsubishi Electric"
+  },
+  "market": "JP",
+  "ticker": "6503.T",
+  "country": "JP",
+  "url": "https://www.mitsubishielectric.com"
+ },
+ {
+  "id": "6501.T",
+  "name": {
+   "zh": "日立",
+   "en": "Hitachi"
+  },
+  "market": "JP",
+  "ticker": "6501.T",
+  "country": "JP",
+  "url": "https://www.hitachi.com"
+ },
+ {
+  "id": "SCHN.SW",
+  "name": {
+   "zh": "迅達",
+   "en": "Schindler"
+  },
+  "market": "EU",
+  "ticker": "SCHN.SW",
+  "country": "CH",
+  "url": "https://group.schindler.com"
+ },
+ {
+  "id": "1503",
+  "name": {
+   "zh": "士電",
+   "en": "Shihlin Electric"
+  },
+  "market": "TWSE",
+  "ticker": "1503",
+  "country": "TW",
+  "url": "https://www.seec.com.tw"
+ },
+ {
+  "id": "1504",
+  "name": {
+   "zh": "東元",
+   "en": "TECO"
+  },
+  "market": "TWSE",
+  "ticker": "1504",
+  "country": "TW",
+  "url": "https://www.teco.com.tw"
+ },
+ {
+  "id": "1514",
+  "name": {
+   "zh": "亞力",
+   "en": "Allis Electric"
+  },
+  "market": "TWSE",
+  "ticker": "1514",
+  "country": "TW",
+  "url": "https://www.allis.com.tw"
+ },
+ {
+  "id": "5493",
+  "name": {
+   "zh": "三聯",
+   "en": "Sanlien Technology"
+  },
+  "market": "TPEX",
+  "ticker": "5493",
+  "country": "TW",
+  "url": "https://sanlien.com"
+ },
+ {
+  "id": "kinemetrics",
+  "name": {
+   "zh": "Kinemetrics",
+   "en": "Kinemetrics"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "US",
+  "url": "https://kinemetrics.com"
+ },
+ {
+  "id": "ncree",
+  "name": {
+   "zh": "國震中心",
+   "en": "NCREE"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.ncree.niar.org.tw"
+ },
+ {
+  "id": "abri",
+  "name": {
+   "zh": "內政部建築研究所",
+   "en": "Architecture and Building Research Institute"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.abri.gov.tw"
+ },
+ {
+  "id": "cwa",
+  "name": {
+   "zh": "中央氣象署",
+   "en": "Central Weather Administration"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.cwa.gov.tw"
+ }
+]

@@ -1,0 +1,372 @@
+{
+ "slug": "quake-building",
+ "goals": [
+  {
+   "zh": "說得出隔震、制震和阻尼球各用什麼方法減少晃動",
+   "en": "Explain how isolation, dampers and a tuned mass each cut shaking"
+  },
+  {
+   "zh": "指出梁柱接頭、斜撐和樓版在地震時各做什麼",
+   "en": "Point out what joints, braces and floors each do in a quake"
+  },
+  {
+   "zh": "用實驗比較改變裝置與地面節奏後的晃動差別",
+   "en": "Compare in the lab how devices and ground rhythm change shaking"
+  }
+ ],
+ "life": {
+  "zh": "地震來時，家裡和學校的房子要撐住，人才能安全離開。眼前這棟剖面高樓，藏著幾種對付晃動的方法。",
+  "en": "When a quake hits, homes and schools must hold so people can get out. This cutaway tower shows several ways to handle shaking."
+ },
+ "plain": {
+  "tmd": {
+   "zh": "掛在高樓上層的大重物。大樓往一邊晃，它慢半拍往另一邊拉，像盪鞦韆時故意反著出力。常用來減輕強風搖晃。",
+   "en": "A big weight hung high in a tower. As the tower leans one way it lags and pulls the other, like pushing against a swing. It often calms wind sway."
+  },
+  "tmd-support": {
+   "zh": "吊住大球、又不讓它盪過頭的裝置。像鞦韆的繩子，長短決定盪一次多久；旁邊還有阻尼器幫它慢下來。",
+   "en": "It holds the big ball and keeps it from swinging too far. Like swing ropes, length sets the timing, and a damper slows it down."
+  },
+  "viscous-damper": {
+   "zh": "裝在樓層之間的油壓筒，動得越快、擋得越用力。像用針筒推水，推得急就特別費勁。它是一種阻尼器。",
+   "en": "A fluid cylinder between floors that resists harder the faster it moves, like pushing water through a syringe. It is a kind of damper."
+  },
+  "brb": {
+   "zh": "斜放的撐桿，裡面是鋼芯，外面穿著硬套子。像把吸管裡的細棒護住，壓它也不容易彎折。用來避免挫屈、吸收地震能量。",
+   "en": "A slanted steel core in a stiff sleeve. Like a thin rod held inside a tube, it can be pushed without buckling, and it soaks up quake energy."
+  },
+  "moment-joint": {
+   "zh": "梁和柱接在一起的關節。設計成梁先彎、柱撐住，像跌倒時寧可手肘彎曲，也要保住支撐身體的腿。這靠韌性。",
+   "en": "The joint between beam and column. Beams bend first while columns hold, like bending your arms in a fall but keeping your legs. This relies on ductility."
+  },
+  "deck-slab": {
+   "zh": "波浪鋼板加上混凝土做成的樓地板。像一片硬托盤，地震時把左右的推力交給梁柱和斜撐。底下那片叫鋼承板。",
+   "en": "A floor of corrugated steel and concrete. Like a stiff tray, it hands sideways forces to beams, columns and braces. The sheet is called steel deck."
+  },
+  "isolator": {
+   "zh": "墊在房子和地基之間的厚墊，上下很硬、左右很軟。地面快速搖，房子慢慢晃，樓上較穩。這就是隔震。",
+   "en": "A thick pad under the building, stiff up and down but soft sideways. The ground jerks while the building sways slowly. This is base isolation."
+  },
+  "foundation": {
+   "zh": "房子藏在地下的腳。大底板像雪鞋分散重量，長長的基樁往下伸到較硬的土層，讓房子站得穩。",
+   "en": "The hidden feet of the building. The broad slab spreads weight like a snowshoe, and long piles reach firmer ground to keep it steady."
+  },
+  "diaphragm-wall": {
+   "zh": "先在地下做好的一圈厚牆。像挖沙坑前先插好擋板，周圍的土和水就不會垮進來。它叫連續壁。",
+   "en": "A thick ring of wall built in the ground first. Like boards around a sand pit, it keeps soil and water from caving in. It is a diaphragm wall."
+  },
+  "curtain-wall": {
+   "zh": "掛在樓外的玻璃外套，不負責撐房子。地震時樓層錯開，掛鉤要能讓它跟著動又不掉。它叫帷幕牆。",
+   "en": "A glass coat hung outside that does not hold up the building. When floors shift, its hooks must let it move without falling. It is a curtain wall."
+  },
+  "shake-table": {
+   "zh": "會照著地震紀錄搖動的超大平台。像遊樂場的地震體驗屋放大版，讓工程師先在實驗室看房子哪裡怕搖。",
+   "en": "A huge platform that replays earthquakes, like a much bigger quake-simulator ride, so engineers can see weak spots in the lab first."
+  },
+  "crane-erection": {
+   "zh": "用高高的起重機把鋼柱和鋼梁吊上去組裝，像照著說明書拼大型積木，順序和對位都不能亂。",
+   "en": "A tall crane lifts steel columns and beams for assembly, like building giant blocks from instructions, where order and fit matter."
+  },
+  "excavation": {
+   "zh": "在圍好的牆裡往下挖地下室，一邊挖一邊撐住。工程人員像量體溫一樣，持續量牆和鄰房有沒有異狀。",
+   "en": "Crews dig the basement inside the walls, bracing as they go, and keep measuring the walls and neighbors like taking a temperature."
+  },
+  "isolation-install": {
+   "zh": "把隔震墊一顆顆裝到地基上。房子以後會左右移動，所以四周要像抽屜一樣留出活動空間。",
+   "en": "Bearings are fitted one by one on the foundation. The building will slide sideways later, so room is left around it, as for a drawer."
+  },
+  "precast-plant": {
+   "zh": "先在工廠把梁、柱、樓板做好，再載去工地組裝，像在廚房備好料再上桌。這種做法叫預鑄。",
+   "en": "Beams, columns and slabs are made in a plant and assembled on site, like prepping food before serving. This is called precast."
+  },
+  "concrete-pour": {
+   "zh": "預拌車把混凝土送來，趁還能流動時灌進模板。像倒鬆餅糊，放太久變稠，就很難填滿每個角落。",
+   "en": "Trucks deliver concrete to be placed while it still flows. Like pancake batter, if it sits too long it thickens and will not fill every corner."
+  },
+  "facade-mep-site": {
+   "zh": "裝上外牆、電梯、水電和空調。房子沒倒還不夠，設備也要固定好，像地震前把書櫃鎖在牆上。",
+   "en": "Crews add walls, elevators, wiring and air conditioning. Standing is not enough: equipment is anchored, like fixing a bookcase to the wall."
+  },
+  "monitoring-center": {
+   "zh": "各地感測器回報搖晃，電腦趕快算出哪裡地震，搶在強震波到遠處前通知。像看到閃電後提醒別人雷快到了。",
+   "en": "Sensors report shaking and computers quickly locate the quake, warning far places before strong waves arrive, like calling out thunder after lightning."
+  }
+ },
+ "basic": [
+  2,
+  3,
+  4
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "沒有隔震層時，把結構阻尼比從 5% 提高到 10%，樓上加速度的放大倍率會剩多少？",
+    "en": "Without isolation, raise structural damping from 5% to 10%. How much of the upper-floor amplification remains?"
+   },
+   "options": [
+    {
+     "zh": "大約剩一半",
+     "en": "About half"
+    },
+    {
+     "zh": "大約剩九成",
+     "en": "About 90%"
+    },
+    {
+     "zh": "幾乎沒改變",
+     "en": "Nearly all of it"
+    }
+   ],
+   "answer": 0,
+   "from": {
+    "mass": 5000,
+    "stiff": 2,
+    "damp": 5,
+    "tg": 1,
+    "iso": "off",
+    "kiso": 8
+   },
+   "to": {
+    "mass": 5000,
+    "stiff": 2,
+    "damp": 10,
+    "tg": 1,
+    "iso": "off",
+    "kiso": 8
+   },
+   "change": {
+    "zh": "阻尼比 5% → 10%",
+    "en": "Damping 5% → 10%"
+   },
+   "watch": 1,
+   "expect": [
+    0.46,
+    0.56
+   ],
+   "why": {
+    "zh": "這棟樓的自然週期和地面搖晃週期很接近，正在共振。共振時放大倍率主要靠阻尼壓住，阻尼加倍，倍率大約減半。",
+    "en": "The building's period is close to the ground's, so it is resonating. At resonance damping is what limits the response, so doubling it roughly halves the ratio."
+   },
+   "seen": {
+    "zh": "樓上加速度是地面的幾倍：10.03 倍 → 5.12 倍",
+    "en": "Floor acceleration compared with the ground: 10.03 × → 5.12 ×"
+   }
+  },
+  {
+   "q": {
+    "zh": "其他條件不變，在建築底下加裝隔震層，樓上加速度的放大倍率會剩多少？",
+    "en": "With everything else the same, add an isolation layer. How much of the upper-floor amplification remains?"
+   },
+   "options": [
+    {
+     "zh": "大約剩一半",
+     "en": "About half"
+    },
+    {
+     "zh": "大約剩一成",
+     "en": "About a tenth"
+    },
+    {
+     "zh": "剩不到百分之一",
+     "en": "Under one percent"
+    }
+   ],
+   "answer": 2,
+   "from": {
+    "mass": 5000,
+    "stiff": 2,
+    "damp": 5,
+    "tg": 1,
+    "iso": "off",
+    "kiso": 8
+   },
+   "to": {
+    "mass": 5000,
+    "stiff": 2,
+    "damp": 5,
+    "tg": 1,
+    "iso": "on",
+    "kiso": 8
+   },
+   "change": {
+    "zh": "無隔震 → 加隔震層",
+    "en": "No isolation → isolation"
+   },
+   "watch": 1,
+   "expect": [
+    0.006,
+    0.009
+   ],
+   "why": {
+    "zh": "加隔震後，建築週期從約 1 秒拉長到約 5 秒，遠離地面 1 秒的節奏，不再共振。代價是隔震層要能大幅移動。",
+    "en": "Isolation stretches the period from about 1 s to about 5 s, far from the ground's 1 s rhythm, so resonance ends. The cost is large movement in the isolation layer."
+   },
+   "seen": {
+    "zh": "樓上加速度是地面的幾倍：10.03 倍 → 0.074 倍",
+    "en": "Floor acceleration compared with the ground: 10.03 × → 0.074 ×"
+   }
+  },
+  {
+   "q": {
+    "zh": "已加隔震層，地面搖一次的週期從 1 秒變成 5 秒，樓上加速度的放大倍率會怎樣？",
+    "en": "With isolation in place, the ground's period goes from 1 s to 5 s. What happens to the upper-floor amplification?"
+   },
+   "options": [
+    {
+     "zh": "會變得更小",
+     "en": "It gets smaller"
+    },
+    {
+     "zh": "會變大幾十倍",
+     "en": "It grows dozens of times"
+    },
+    {
+     "zh": "大致維持原樣",
+     "en": "It stays about the same"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "mass": 5000,
+    "stiff": 2,
+    "damp": 5,
+    "tg": 1,
+    "iso": "on",
+    "kiso": 8
+   },
+   "to": {
+    "mass": 5000,
+    "stiff": 2,
+    "damp": 5,
+    "tg": 5,
+    "iso": "on",
+    "kiso": 8
+   },
+   "change": {
+    "zh": "地面週期 1 秒 → 5 秒",
+    "en": "Ground period 1 s → 5 s"
+   },
+   "watch": 1,
+   "expect": [
+    40,
+    52
+   ],
+   "why": {
+    "zh": "隔震後的建築週期約 5 秒，地面也慢慢搖 5 秒一次時就共振了。長週期地震動對隔震建築不利，所以隔震不是萬能。",
+    "en": "The isolated building's period is about 5 s, so ground swaying every 5 s makes it resonate. Long-period motion is hard on isolated buildings; isolation is no cure-all."
+   },
+   "seen": {
+    "zh": "樓上加速度是地面的幾倍：0.074 倍 → 3.43 倍",
+    "en": "Floor acceleration compared with the ground: 0.074 × → 3.43 ×"
+   }
+  }
+ ],
+ "review": [
+  "brb",
+  "isolator",
+  "viscous-damper",
+  "moment-joint",
+  "tmd",
+  "tmd-support",
+  "isolation-install",
+  "curtain-wall",
+  "deck-slab",
+  "monitoring-center"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "裝了隔震墊，什麼樣的地震都不用怕。",
+    "en": "With isolation bearings, no earthquake is a worry."
+   },
+   "fact": {
+    "zh": "隔震有適用條件。搖得很慢又很久的長週期地震動，可能讓隔震建築大幅久晃，需要另外檢討。",
+    "en": "Isolation has limits. Slow, long-lasting ground motion can make isolated buildings sway widely and needs its own check."
+   },
+   "src": [
+    "b13"
+   ]
+  },
+  {
+   "say": {
+    "zh": "高樓裡的大阻尼球，主要是用來擋大地震的。",
+    "en": "The big damper ball in a tower is mainly there to stop large quakes."
+   },
+   "fact": {
+    "zh": "以台北 101 為例，官方說明主要目的是減少強風造成的搖晃；抗震還要靠結構本身。",
+    "en": "At Taipei 101, the stated main purpose is reducing sway in strong winds. Resisting quakes still relies on the structure."
+   },
+   "src": [
+    "b9"
+   ]
+  },
+  {
+   "say": {
+    "zh": "耐震房子就是蓋得越硬越好，完全不能變形。",
+    "en": "A quake-resistant building should be as stiff as possible and never deform."
+   },
+   "fact": {
+    "zh": "耐震設計讓特定部位可以降伏、變形來消耗能量，例如梁端與斜撐鋼芯，同時保住柱子。",
+    "en": "Seismic design lets chosen parts, such as beam ends and brace cores, yield and absorb energy while the columns are protected."
+   },
+   "src": [
+    "b5",
+    "b4"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "醫院和一般住宅，需要一樣的防震做法嗎？",
+    "en": "Should a hospital and an ordinary home use the same quake protection?"
+   },
+   "hint": {
+    "zh": "比較「隔震層安裝」要留的空隙與維修空間，以及「帷幕與機電安裝」的設備固定，再想震後哪些建築必須繼續運作。",
+    "en": "Weigh the gap and upkeep space on the isolation installation part and equipment anchoring on the services part, then ask which buildings must keep working."
+   },
+   "src": [
+    "b1"
+   ]
+  },
+  {
+   "q": {
+    "zh": "如果地震警報只給你十秒，你會怎麼用？",
+    "en": "If a quake alert gave you ten seconds, how would you use them?"
+   },
+   "hint": {
+    "zh": "看「地震監測中心」的預警時間與盲區，以及「帷幕與機電安裝」裡電梯的做法，想想人和機器各能做什麼。",
+    "en": "Use the warning times and blind zone on the monitoring center and the elevator behavior on the services part. What can people and machines each do?"
+   },
+   "src": [
+    "b21",
+    "b20"
+   ]
+  }
+ ],
+ "recap": [
+  {
+   "zh": "梁柱接頭與斜撐讓房子能變形消能，又不容易倒。",
+   "en": "Joints and braces let a building deform and absorb energy without falling."
+  },
+  {
+   "zh": "隔震、制震和阻尼球方法不同，各有適合的情況。",
+   "en": "Isolation, dampers and a tuned mass work differently and suit different cases."
+  },
+  {
+   "zh": "基礎、外牆、電梯和地震監測，也是防震的一環。",
+   "en": "Foundations, cladding, elevators and monitoring are part of quake safety too."
+  }
+ ],
+ "after": {
+  "zh": "走完後再點開園區的「隔震層安裝」和「帷幕與機電安裝」，想想房子會動時，周邊要預留什麼。",
+  "en": "Then open the isolation installation and services parts, and discuss what needs room when a building moves."
+ },
+ "words": [
+  "自然週期",
+  "共振",
+  "阻尼",
+  "隔震",
+  "韌性"
+ ]
+}

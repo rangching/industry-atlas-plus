@@ -1,0 +1,375 @@
+{
+ "placements": [
+  {
+   "layer": "rebar-steel",
+   "segment": "rebar",
+   "id": "2006",
+   "role": {
+    "zh": "供應USD685超高強度鋼筋與SN400YB耐震型鋼",
+    "en": "Supplies USD685 ultra-high-strength rebar and SN400YB seismic-grade H-beams"
+   },
+   "src": [
+    "g1",
+    "g2"
+   ]
+  },
+  {
+   "layer": "rebar-steel",
+   "segment": "rebar",
+   "id": "2015",
+   "role": {
+    "zh": "台中后里電爐鋼廠，可生產SD550W、SD690高強度鋼筋",
+    "en": "Houli electric-furnace mill able to make SD550W and SD690 high-strength rebar"
+   },
+   "src": [
+    "g3",
+    "g15"
+   ]
+  },
+  {
+   "layer": "rebar-steel",
+   "segment": "rebar",
+   "id": "2038",
+   "role": {
+    "zh": "電爐煉鋼胚再軋竹節鋼筋，含SD420W與SD490W",
+    "en": "Rolls deformed bar, including SD420W and SD490W grades, from its own electric-furnace billets"
+   },
+   "src": [
+    "g4",
+    "g16"
+   ]
+  },
+  {
+   "layer": "rebar-steel",
+   "segment": "rebar",
+   "id": "2028",
+   "role": {
+    "zh": "竹節鋼筋涵蓋CNS 560的SD420W至SD690等級",
+    "en": "Deformed bar grades cover CNS 560 SD420W through SD690"
+   },
+   "src": [
+    "g5",
+    "g6"
+   ]
+  },
+  {
+   "layer": "rebar-steel",
+   "segment": "bolt",
+   "id": "2012",
+   "role": {
+    "zh": "鋼骨用扭斷型高張力螺栓，含F10T、A325與A490",
+    "en": "Makes tension-control bolts for steel frames in F10T, A325 and A490 grades"
+   },
+   "src": [
+    "g7"
+   ]
+  },
+  {
+   "layer": "steel-frame",
+   "segment": "steel-fabrication",
+   "id": "2010",
+   "role": {
+    "zh": "龍潭與高雄的鋼構廠，從製作圖、加工到現場安裝",
+    "en": "Steel-structure plants in Longtan and Kaohsiung covering shop drawings, fabrication and erection"
+   },
+   "src": [
+    "g8"
+   ]
+  },
+  {
+   "layer": "seismic-device",
+   "segment": "brace",
+   "id": "2010",
+   "role": {
+    "zh": "取得國震中心挫屈束制斜撐技術（2021年名單）",
+    "en": "Named in a 2021 NCREE slide deck as a technology partner for buckling-restrained braces"
+   },
+   "src": [
+    "g9"
+   ]
+  },
+  {
+   "layer": "steel-frame",
+   "segment": "steel-fabrication",
+   "id": "2031",
+   "role": {
+    "zh": "供應鋼板並代客切割、鑽孔，另加工箱型柱與BH型鋼構件",
+    "en": "Supplies cut and drilled steel plate and fabricates box columns and built-up H sections"
+   },
+   "src": [
+    "g10",
+    "g11"
+   ]
+  },
+  {
+   "layer": "steel-frame",
+   "segment": "steel-fabrication",
+   "id": "2013",
+   "role": {
+    "zh": "製造高樓、廠房與橋梁鋼構，產品含各式組合型鋼",
+    "en": "Fabricates steel frames for high-rises, plants and bridges, including built-up sections"
+   },
+   "src": [
+    "g12"
+   ]
+  },
+  {
+   "layer": "seismic-device",
+   "segment": "brace",
+   "id": "2013",
+   "role": {
+    "zh": "2021年列名國震中心槽接式斜撐技轉夥伴",
+    "en": "On NCREE’s 2021 licensee list for slotted-connection buckling-restrained braces"
+   },
+   "src": [
+    "g9"
+   ]
+  },
+  {
+   "layer": "steel-frame",
+   "segment": "steel-fabrication",
+   "id": "2211",
+   "role": {
+    "zh": "在臺南新營與新竹湖口設鋼構廠，並有塔式吊車與組裝團隊",
+    "en": "Runs steel-structure plants in Xinying and Hukou, with tower cranes and its own erection crews"
+   },
+   "src": [
+    "g13"
+   ]
+  },
+  {
+   "layer": "seismic-device",
+   "segment": "brace",
+   "id": "2211",
+   "role": {
+    "zh": "承作槽接式挫屈束制斜撐，2021年簡報稱承攬案件逾20件",
+    "en": "Builds slotted-connection buckling-restrained braces, with over 20 projects cited in a 2021 slide deck"
+   },
+   "src": [
+    "g9"
+   ]
+  },
+  {
+   "layer": "steel-frame",
+   "segment": "steel-fabrication",
+   "id": "9958",
+   "role": {
+    "zh": "桃園觀音鋼構廠，承製超高大樓、鋼構橋梁與工業廠房鋼骨",
+    "en": "Guanyin fabricator of steel frames for super-tall buildings, bridges and industrial plants"
+   },
+   "src": [
+    "g14"
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "id": "2006",
+   "name": {
+    "zh": "東和鋼鐵",
+    "en": "Tung Ho Steel"
+   },
+   "market": "TWSE",
+   "ticker": "2006",
+   "country": "TW",
+   "url": "https://www.tunghosteel.com"
+  },
+  {
+   "id": "2015",
+   "name": {
+    "zh": "豐興",
+    "en": "Feng Hsin Steel"
+   },
+   "market": "TWSE",
+   "ticker": "2015",
+   "country": "TW",
+   "url": "https://www.fenghsin.com.tw"
+  },
+  {
+   "id": "2038",
+   "name": {
+    "zh": "海光",
+    "en": "Hai Kwang Enterprise"
+   },
+   "market": "TWSE",
+   "ticker": "2038",
+   "country": "TW",
+   "url": "https://www.haikwang.com.tw"
+  },
+  {
+   "id": "2028",
+   "name": {
+    "zh": "威致",
+    "en": "Wei Chih Steel"
+   },
+   "market": "TWSE",
+   "ticker": "2028",
+   "country": "TW",
+   "url": "http://www.weichih.com.tw"
+  },
+  {
+   "id": "2012",
+   "name": {
+    "zh": "春雨",
+    "en": "Chun Yu Works"
+   },
+   "market": "TWSE",
+   "ticker": "2012",
+   "country": "TW",
+   "url": "https://www.chunyu.com.tw"
+  },
+  {
+   "id": "2010",
+   "name": {
+    "zh": "春源",
+    "en": "Chun Yuan Steel"
+   },
+   "market": "TWSE",
+   "ticker": "2010",
+   "country": "TW",
+   "url": "https://www.cysco.com.tw"
+  },
+  {
+   "id": "2031",
+   "name": {
+    "zh": "新光鋼",
+    "en": "Hsin Kuang Steel"
+   },
+   "market": "TWSE",
+   "ticker": "2031",
+   "country": "TW",
+   "url": "https://www.hkssteel.com.tw"
+  },
+  {
+   "id": "2013",
+   "name": {
+    "zh": "中鋼構",
+    "en": "China Steel Structure"
+   },
+   "market": "TWSE",
+   "ticker": "2013",
+   "country": "TW",
+   "url": "https://www.cssc.com.tw"
+  },
+  {
+   "id": "2211",
+   "name": {
+    "zh": "長榮鋼",
+    "en": "Evergreen Steel"
+   },
+   "market": "TWSE",
+   "ticker": "2211",
+   "country": "TW",
+   "url": "https://www.evergreennet.com"
+  },
+  {
+   "id": "9958",
+   "name": {
+    "zh": "世紀鋼",
+    "en": "Century Iron and Steel"
+   },
+   "market": "TWSE",
+   "ticker": "9958",
+   "country": "TW",
+   "url": "https://www.century.com.tw"
+  }
+ ],
+ "sources": {
+  "g1": {
+   "title": "鋼筋產品概述",
+   "publisher": "東和鋼鐵",
+   "url": "https://www.tunghosteel.com/Product/Intro/1",
+   "checked": "2026-12-27"
+  },
+  "g2": {
+   "title": "型鋼產品概述（SN400YB 耐震鋼材）",
+   "publisher": "東和鋼鐵",
+   "url": "https://www.tunghosteel.com/Product/Intro/2",
+   "checked": "2026-12-27"
+  },
+  "g3": {
+   "title": "豐興鋼鐵 打造台製造業材料根基",
+   "publisher": "1111 產經新聞網",
+   "url": "https://www.1111.com.tw/news/jobns/168131",
+   "checked": "2026-12-27"
+  },
+  "g4": {
+   "title": "製造流程：煉鋼製程",
+   "publisher": "海光企業",
+   "url": "https://www.haikwang.com.tw/h/datadetail?key=986075855303&cont=409725",
+   "checked": "2026-12-27"
+  },
+  "g5": {
+   "title": "鋼筋產品與適用標準",
+   "publisher": "威致鋼鐵",
+   "url": "http://www.weichih.com.tw/products.php?pid=9",
+   "checked": "2026-12-27"
+  },
+  "g6": {
+   "title": "鋼鐵製造流程",
+   "publisher": "威致鋼鐵",
+   "url": "http://www.weichih.com.tw/technology.php",
+   "checked": "2026-12-27"
+  },
+  "g7": {
+   "title": "鋼骨結構用高張力螺栓（六角頭扭斷）",
+   "publisher": "春雨集團",
+   "url": "https://www.chunyu.com.tw/product-category/hexagon-head-t-c-bolt/",
+   "checked": "2026-12-27"
+  },
+  "g8": {
+   "title": "營建事業部簡介",
+   "publisher": "春源鋼鐵",
+   "url": "https://www.cysco.com.tw/businessdepartmentintroduction-07",
+   "checked": "2026-12-27"
+  },
+  "g9": {
+   "title": "挫屈束制支撐結構設計、技轉移轉感謝會（2021-04-08）",
+   "publisher": "國家地震工程研究中心",
+   "url": "https://www.ncree.org/download/BraceOnDemand/data/Documents/2021BRBConference/20210408_BRB_meeting%20for%20acknowledgement.pdf",
+   "checked": "2026-12-27"
+  },
+  "g10": {
+   "title": "鋼板客製化裁剪加工服務",
+   "publisher": "新光鋼鐵",
+   "url": "https://www.hkssteel.com.tw/ser_page07.html",
+   "checked": "2026-12-27"
+  },
+  "g11": {
+   "title": "廠房、大樓鋼結構加工服務",
+   "publisher": "新光鋼鐵",
+   "url": "https://www.hkssteel.com.tw/ser_page05.html",
+   "checked": "2026-12-27"
+  },
+  "g12": {
+   "title": "公司簡介",
+   "publisher": "中鋼結構",
+   "url": "https://www.cssc.com.tw/company/index.htm",
+   "checked": "2026-12-27"
+  },
+  "g13": {
+   "title": "公司基本資料",
+   "publisher": "長榮鋼鐵",
+   "url": "https://www.evergreennet.com/customPage/%E5%85%AC%E5%8F%B8%E5%9F%BA%E6%9C%AC%E8%B3%87%E6%96%99",
+   "checked": "2026-12-27"
+  },
+  "g14": {
+   "title": "公司簡介",
+   "publisher": "世紀鋼構",
+   "url": "https://www.century.com.tw/tw/about/1/",
+   "checked": "2026-12-27"
+  },
+  "g16": {
+   "title": "產品介紹：竹節鋼筋",
+   "publisher": "海光企業",
+   "url": "https://www.haikwang.com.tw/h/datadetail?key=986075855303&cont=337813",
+   "checked": "2026-12-27"
+  },
+  "g15": {
+   "title": "豐興推高強度鋼筋 提高施工效率、降低成本（2020-06-10）",
+   "publisher": "中時新聞網（時報資訊）",
+   "url": "https://www.chinatimes.com/realtimenews/20200610001095-260410",
+   "checked": "2026-12-27"
+  }
+ }
+}

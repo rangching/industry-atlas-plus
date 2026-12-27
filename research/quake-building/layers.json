@@ -1,0 +1,1441 @@
+{
+ "title": {
+  "zh": "耐震建築館",
+  "en": "Seismic Buildings"
+ },
+ "tagline": {
+  "zh": "地震來的時候，高樓怎麼搖而不倒？",
+  "en": "How does a tower sway in an earthquake without falling?"
+ },
+ "intro": {
+  "zh": "台灣地震頻繁。一棟耐震建築靠的不只是「蓋得硬」：鋼材與混凝土要撐得住也變得了形，隔震墊與阻尼器分擔能量，地基、外牆與電梯也要跟得上。本館依材料到監測分成七層，說明各層在做什麼、有哪些公司與機構。內容為教學示意，不可作為設計或安全評估依據，也不構成任何投資建議。",
+  "en": "Taiwan has frequent earthquakes. A quake-resistant building is not simply a stiff one: steel and concrete must carry load while deforming, isolators and dampers share the energy, and foundations, cladding and elevators must keep up. This pavilion walks through seven layers from materials to monitoring. It is a teaching illustration, not a basis for design or safety assessment, and not investment advice."
+ },
+ "layers": [
+  {
+   "id": "cement",
+   "name": {
+    "zh": "水泥、混凝土與預鑄",
+    "en": "Cement, concrete and precast"
+   },
+   "summary": {
+    "zh": "混凝土擅長承受壓力，配上擅長承受拉力的鋼筋，就成了鋼筋混凝土。水泥廠供應膠結材料，預拌廠依配比拌好送到工地；預鑄廠則把梁、柱、樓板先在工廠做好，再運到現場組裝。",
+    "en": "Concrete is strong in compression and steel bars are strong in tension; together they make reinforced concrete. Cement plants supply the binder, ready-mix plants batch to a specified mix, and precast plants make beams, columns and slabs indoors for assembly on site."
+   },
+   "segments": [
+    {
+     "id": "cement-concrete",
+     "name": {
+      "zh": "水泥、預拌混凝土與摻料",
+      "en": "Cement, ready-mix and admixtures"
+     },
+     "note": {
+      "zh": "摻料是拌合時少量加入的化學材料，用來調整混凝土的流動性、凝結時間或強度。",
+      "en": "Admixtures are chemicals added in small amounts during mixing to adjust flow, setting time or strength."
+     },
+     "companies": [
+      {
+       "id": "1101",
+       "role": {
+        "zh": "生產卜特蘭石灰石水泥與低碳預拌混凝土",
+        "en": "Makes Portland limestone cement and lower-carbon ready-mixed concrete"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "1102",
+       "role": {
+        "zh": "製造水泥，登記營業項目含預拌混凝土",
+        "en": "Manufactures cement; its registered business also covers ready-mixed concrete"
+       },
+       "src": [
+        "a2"
+       ]
+      },
+      {
+       "id": "1104",
+       "role": {
+        "zh": "供應自充填、高流動、高抗滲等預拌混凝土",
+        "en": "Supplies self-consolidating, high-flow and low-permeability ready-mix"
+       },
+       "src": [
+        "a3"
+       ]
+      },
+      {
+       "id": "1108",
+       "role": {
+        "zh": "生產卜特蘭水泥與爐石粉，供建築與土木工程",
+        "en": "Produces Portland cement and ground slag for buildings and civil works"
+       },
+       "src": [
+        "a4"
+       ]
+      },
+      {
+       "id": "1109",
+       "role": {
+        "zh": "生產卜特蘭水泥、混合水泥與乾拌水泥砂",
+        "en": "Produces Portland and blended cements and dry-mix mortar"
+       },
+       "src": [
+        "a5"
+       ]
+      },
+      {
+       "id": "2504",
+       "role": {
+        "zh": "經營多座預拌混凝土廠，供應高強度混凝土",
+        "en": "Runs many ready-mix plants and supplies high-strength concrete"
+       },
+       "src": [
+        "a6",
+        "a7"
+       ]
+      },
+      {
+       "id": "5520",
+       "role": {
+        "zh": "專做預拌混凝土，量產1萬至1.3萬psi高性能混凝土",
+        "en": "Ready-mix specialist producing 10,000 to 13,000 psi high-performance concrete"
+       },
+       "src": [
+        "a8"
+       ]
+      },
+      {
+       "id": "8463",
+       "role": {
+        "zh": "生產水泥，以及無收縮砂漿、黏著材等砂漿建材",
+        "en": "Makes cement plus mortar products such as non-shrink grout and adhesives"
+       },
+       "src": [
+        "a9"
+       ]
+      },
+      {
+       "id": "SIKA.SW",
+       "role": {
+        "zh": "供應混凝土化學摻料，改善工作性、耐久性與強度",
+        "en": "Supplies admixtures that improve concrete workability, durability and strength"
+       },
+       "src": [
+        "a10"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "precast",
+     "name": {
+      "zh": "預鑄與預組工法",
+      "en": "Precast and prefabrication"
+     },
+     "note": {
+      "zh": "把現場的綁筋、組模、澆置移到工廠或地面完成，再吊裝接合；接頭怎麼接是耐震設計的重點。",
+      "en": "Rebar tying, forming and casting move into a factory or to ground level before lifting and joining; how the joints connect is central to seismic design."
+     },
+     "companies": [
+      {
+       "id": "2597",
+       "role": {
+        "zh": "在楊梅預鑄廠生產建築用預鑄混凝土構件",
+        "en": "Makes precast concrete building components at its Yangmei plant"
+       },
+       "src": [
+        "a11"
+       ]
+      },
+      {
+       "id": "tung-kang-construction",
+       "role": {
+        "zh": "甲級營造廠，研發營建預製預組工法（PPVC）",
+        "en": "Class A contractor developing prefabricated volumetric construction methods"
+       },
+       "src": [
+        "a12"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rebar-steel",
+   "name": {
+    "zh": "耐震鋼材與高強度扣件",
+    "en": "Seismic steel and high-strength fasteners"
+   },
+   "summary": {
+    "zh": "耐震用鋼不只要夠強，還要在大變形時能持續伸長、吸收能量。台灣建築常見 SN 系列鋼材與耐震鋼筋；鋼梁鋼柱之間則靠銲接與高強度螺栓接合。",
+    "en": "Seismic steel must be not only strong but able to keep stretching and absorb energy under large deformation. SN-series structural steel and seismic rebar are common in Taiwan, joined by welding and high-strength bolts."
+   },
+   "segments": [
+    {
+     "id": "rebar",
+     "name": {
+      "zh": "鋼筋、鋼板與型鋼",
+      "en": "Rebar, plate and sections"
+     },
+     "note": {
+      "zh": "SN 是建築結構專用鋼材的代號；H 型鋼是斷面像英文字母 H 的鋼梁鋼柱材料。",
+      "en": "SN denotes steel grades made specifically for building structures; H-beams are sections shaped like the letter H, used for beams and columns."
+     },
+     "companies": [
+      {
+       "id": "2002",
+       "role": {
+        "zh": "生產SN490建築結構鋼板與制震器用低降伏強度鋼板",
+        "en": "Makes SN490 structural plate and low-yield-strength plate for dampers"
+       },
+       "src": [
+        "a13"
+       ]
+      },
+      {
+       "id": "dragon-steel",
+       "role": {
+        "zh": "以電爐產線生產耐震H型鋼與窄幅鋼板",
+        "en": "Rolls seismic-grade H-beams and narrow plate on its electric furnace line"
+       },
+       "src": [
+        "a14"
+       ]
+      },
+      {
+       "id": "5401.T",
+       "role": {
+        "zh": "生產建築用H型鋼，含SN系列建築結構鋼材",
+        "en": "Makes building H-beams, including SN-series structural grades"
+       },
+       "src": [
+        "a15"
+       ]
+      },
+      {
+       "id": "5411.T",
+       "role": {
+        "zh": "旗下JFE鋼鐵供應高樓用鋼板與低降伏點制震鋼材",
+        "en": "Its JFE Steel unit supplies high-rise plate and low-yield damper steel"
+       },
+       "src": [
+        "a16"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bolt",
+     "name": {
+      "zh": "高強度螺栓",
+      "en": "High-strength bolts"
+     },
+     "note": {
+      "zh": "鋼構接頭用螺栓把鋼板夾緊，靠接觸面的摩擦力傳力；扭斷型螺栓鎖到設定軸力時，尾端會自動扭斷。",
+      "en": "Bolted steel joints clamp plates so that friction carries the load; tension-control bolts snap off their tip once the set tension is reached."
+     },
+     "companies": [
+      {
+       "id": "ns-bolten",
+       "role": {
+        "zh": "生產建築鋼骨接合用的超高強度螺栓",
+        "en": "Makes ultra-high-strength bolts for building steel connections"
+       },
+       "src": [
+        "a17"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steel-frame",
+   "name": {
+    "zh": "鋼構製造",
+    "en": "Steel fabrication"
+   },
+   "summary": {
+    "zh": "鋼構廠把鋼板與型鋼切割、鑽孔、銲接成梁、柱與接頭，編號後運到工地，用塔式起重機逐層吊裝。樓版常鋪上波浪狀的鋼承板，再澆置混凝土。",
+    "en": "Fabricators cut, drill and weld plate and sections into beams, columns and joints, number them and ship them to site, where tower cranes lift them floor by floor. Floors are often laid as corrugated steel deck topped with concrete."
+   },
+   "segments": [
+    {
+     "id": "steel-fabrication",
+     "name": {
+      "zh": "鋼梁鋼柱製造與安裝",
+      "en": "Beam and column fabrication"
+     },
+     "note": {
+      "zh": "箱型柱是用四片鋼板銲成的方管柱；梁柱接頭是地震時受力最集中的位置之一。",
+      "en": "A box column is a square tube welded from four plates; beam-column joints are among the most heavily stressed points in an earthquake."
+     },
+     "companies": [
+      {
+       "id": "tung-kang-steel-structure",
+       "role": {
+        "zh": "製造並安裝大樓與廠房鋼結構",
+        "en": "Fabricates and erects steel structures for buildings and plants"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "5915.T",
+       "role": {
+        "zh": "設計與製作建築鋼骨、橋梁等鋼構造物",
+        "en": "Designs and fabricates building steelwork, bridges and other steel structures"
+       },
+       "src": [
+        "a18"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "deck-beam",
+     "name": {
+      "zh": "鋼承板與合成樓版",
+      "en": "Steel deck and composite floors"
+     },
+     "note": {
+      "zh": "鋼承板施工時當模板，混凝土硬化後與混凝土一起受力，稱為合成樓版。",
+      "en": "Steel deck serves as formwork during pouring and then works together with the hardened concrete as a composite floor."
+     },
+     "companies": [
+      {
+       "id": "2023",
+       "role": {
+        "zh": "生產鍍面鋼捲，用途包括建築樓承板",
+        "en": "Makes coated steel coil whose uses include building floor deck"
+       },
+       "src": [
+        "a19"
+       ]
+      },
+      {
+       "id": "ns-kenzai",
+       "role": {
+        "zh": "把鍍層鋼板加工成合成樓版用鋼承板",
+        "en": "Forms coated steel sheet into deck plates for composite floors"
+       },
+       "src": [
+        "a20"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seismic-device",
+   "name": {
+    "zh": "隔震與制震元件",
+    "en": "Isolation and damping devices"
+   },
+   "summary": {
+    "zh": "隔震是在建築底部或中間層放上水平很軟的支承，讓上部結構慢慢移動；制震是在結構中裝阻尼器或斜撐，把地震能量轉成熱。耐震則靠梁、柱、牆本身抵抗，三者常搭配使用。",
+    "en": "Isolation puts horizontally soft bearings at the base or a middle floor so the structure above moves slowly. Damping adds devices or braces that turn earthquake energy into heat. Plain seismic resistance relies on beams, columns and walls; the three are often combined."
+   },
+   "segments": [
+    {
+     "id": "isolator",
+     "name": {
+      "zh": "隔震支承墊",
+      "en": "Isolation bearings"
+     },
+     "note": {
+      "zh": "鉛心橡膠支承用一層橡膠一層鋼板疊成，中央插鉛棒：橡膠讓它能水平變形，鉛心變形時消耗能量。",
+      "en": "A lead rubber bearing stacks alternating rubber and steel layers around a lead core: the rubber allows sideways movement and the yielding lead dissipates energy."
+     },
+     "companies": [
+      {
+       "id": "welllink",
+       "role": {
+        "zh": "生產鉛心橡膠支承、摩擦擺支承與滑動支承",
+        "en": "Makes lead rubber, friction pendulum and sliding bearings"
+       },
+       "src": [
+        "a21"
+       ]
+      },
+      {
+       "id": "lien-foo",
+       "role": {
+        "zh": "楊梅的橡膠支承廠，產品含鉛心與高阻尼橡膠支承墊",
+        "en": "Yangmei bearing maker offering lead rubber and high-damping rubber bearings"
+       },
+       "src": [
+        "a23"
+       ]
+      },
+      {
+       "id": "pillar-taiwan",
+       "role": {
+        "zh": "日商PILLAR子公司，在高雄製造土木建築支承",
+        "en": "PILLAR Corporation unit making civil and building bearings in Kaohsiung"
+       },
+       "src": [
+        "a25",
+        "a24"
+       ]
+      },
+      {
+       "id": "5108.T",
+       "role": {
+        "zh": "生產建築隔震用天然、鉛心與高阻尼積層橡膠支承",
+        "en": "Makes natural, lead-plug and high-damping rubber bearings for buildings"
+       },
+       "src": [
+        "a26"
+       ]
+      },
+      {
+       "id": "6282.T",
+       "role": {
+        "zh": "供應建築用鉛心橡膠支承、滑動支承與摩擦擺",
+        "en": "Supplies building lead rubber bearings, sliding supports and friction pendulums"
+       },
+       "src": [
+        "a27",
+        "a61"
+       ]
+      },
+      {
+       "id": "nippon-steel-engineering",
+       "role": {
+        "zh": "生產鋼製球面滑動隔震支承NS-SSB",
+        "en": "Makes the NS-SSB, a steel spherical sliding isolation bearing"
+       },
+       "src": [
+        "a28"
+       ]
+      },
+      {
+       "id": "dynamic-isolation-systems",
+       "role": {
+        "zh": "在美國內華達州製造鉛心橡膠與滑動隔震墊",
+        "en": "Makes lead rubber and sliding isolators in Nevada"
+       },
+       "src": [
+        "a30"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "damper",
+     "name": {
+      "zh": "阻尼器",
+      "en": "Dampers"
+     },
+     "note": {
+      "zh": "阻尼器像門弓器或汽車避震器：建築晃動帶動它伸縮，能量變成熱。常見有黏滯、黏彈、摩擦與金屬降伏型；調諧質量阻尼器（TMD）則用一大塊重物反向擺動。",
+      "en": "Like a door closer or car shock absorber, a damper strokes as the building sways and turns energy into heat. Types include viscous, viscoelastic, friction and yielding metal; a tuned mass damper instead uses a heavy mass swinging out of step."
+     },
+     "companies": [
+      {
+       "id": "welllink",
+       "role": {
+        "zh": "生產液體黏滯阻尼器、黏彈性阻尼器與調諧質量阻尼器",
+        "en": "Makes fluid viscous, viscoelastic and tuned mass dampers"
+       },
+       "src": [
+        "a21",
+        "a22"
+       ]
+      },
+      {
+       "id": "ashun",
+       "role": {
+        "zh": "台中油壓零件廠，製造抗震與抗風用黏滯阻尼器",
+        "en": "Taichung hydraulics maker producing viscous dampers for quakes and wind"
+       },
+       "src": [
+        "a31",
+        "a62"
+       ]
+      },
+      {
+       "id": "TAYD",
+       "role": {
+        "zh": "製造建築與橋梁用的液體黏滯阻尼器",
+        "en": "Makes fluid viscous dampers for buildings and bridges"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "6282.T",
+       "role": {
+        "zh": "供應建築用壁型摩擦阻尼器與黏性制震壁",
+        "en": "Supplies wall-type friction dampers and viscous damping walls"
+       },
+       "src": [
+        "a27"
+       ]
+      },
+      {
+       "id": "sumitomo-riko",
+       "role": {
+        "zh": "以特殊黏彈性橡膠製作大樓與木造住宅制震器",
+        "en": "Uses special viscoelastic rubber in dampers for high-rises and wooden houses"
+       },
+       "src": [
+        "a33"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "brace",
+     "name": {
+      "zh": "挫屈束制斜撐",
+      "en": "Buckling-restrained braces"
+     },
+     "note": {
+      "zh": "一般鋼斜撐受壓時容易彎折（挫屈）。挫屈束制斜撐用鋼管與砂漿包住中心鋼材，讓它受拉、受壓都能降伏消能。",
+      "en": "An ordinary steel brace buckles in compression. A buckling-restrained brace encases its steel core in a mortar-filled tube so it can yield and absorb energy in both tension and compression."
+     },
+     "companies": [
+      {
+       "id": "welllink",
+       "role": {
+        "zh": "供應建築制震用的挫屈束制斜撐",
+        "en": "Supplies buckling-restrained braces for buildings"
+       },
+       "src": [
+        "a22"
+       ]
+      },
+      {
+       "id": "nippon-steel-engineering",
+       "role": {
+        "zh": "生產アンボンドブレース，以無黏結材隔開鋼芯與砂漿",
+        "en": "Makes the Unbonded Brace, which separates steel core and mortar with a debonding layer"
+       },
+       "src": [
+        "a29"
+       ]
+      },
+      {
+       "id": "corebrace",
+       "role": {
+        "zh": "總部在美國猶他州的挫屈束制斜撐專業廠",
+        "en": "Utah-based specialist in buckling-restrained braces"
+       },
+       "src": [
+        "a34",
+        "a63"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "construction",
+   "name": {
+    "zh": "營造與基礎工程",
+    "en": "Construction and foundations"
+   },
+   "summary": {
+    "zh": "營造廠依設計圖把材料與元件組成建築；地下部分要先做擋土的連續壁、開挖，再做基樁與筏式基礎。施工品質決定圖面上的耐震能力能否做到。",
+    "en": "Contractors assemble materials and components into the building as designed. Underground, a retaining diaphragm wall comes first, then excavation, piles and a raft foundation. Workmanship decides whether the designed seismic capacity is actually achieved."
+   },
+   "segments": [
+    {
+     "id": "contractor",
+     "name": {
+      "zh": "營造廠與工程技術",
+      "en": "Contractors and engineering"
+     },
+     "note": {
+      "zh": "營造廠承攬施工；部分日本大型營造公司也自行研發阻尼器與制震工法。",
+      "en": "Contractors carry out construction; some large Japanese firms also develop their own dampers and vibration control systems."
+     },
+     "companies": [
+      {
+       "id": "2546",
+       "role": {
+        "zh": "甲級營造廠，承作交通、廠房、醫院與住宅工程",
+        "en": "Class A contractor on transport, industrial, hospital and residential works"
+       },
+       "src": [
+        "a35"
+       ]
+      },
+      {
+       "id": "2535",
+       "role": {
+        "zh": "承攬建築工程，技術項目含隔震系統安裝管理",
+        "en": "Building contractor whose technical scope includes installing isolation systems"
+       },
+       "src": [
+        "a36"
+       ]
+      },
+      {
+       "id": "3703",
+       "role": {
+        "zh": "旗下大陸工程承作土木、建築與機電工程",
+        "en": "Its CEC unit delivers civil, building and mechanical-electrical works"
+       },
+       "src": [
+        "a37"
+       ]
+      },
+      {
+       "id": "2515",
+       "role": {
+        "zh": "承作公共與民間工程，含橋梁、隧道與建築",
+        "en": "Builds public and private works including bridges, tunnels and buildings"
+       },
+       "src": [
+        "a38"
+       ]
+      },
+      {
+       "id": "5515",
+       "role": {
+        "zh": "1931年創立的營造公司，承建公共與建築工程",
+        "en": "Contractor founded in 1931 working on public and building projects"
+       },
+       "src": [
+        "a39"
+       ]
+      },
+      {
+       "id": "1812.T",
+       "role": {
+        "zh": "研發HiDAX油壓阻尼器與D³SKY屋頂質量阻尼器",
+        "en": "Develops HiDAX oil dampers and D³SKY rooftop tuned mass dampers"
+       },
+       "src": [
+        "a40"
+       ]
+      },
+      {
+       "id": "1802.T",
+       "role": {
+        "zh": "研發以摩擦力消能的煞車阻尼器，可用於新舊建築",
+        "en": "Developed a friction-based Brake Damper for new and existing buildings"
+       },
+       "src": [
+        "a41"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "foundation",
+     "name": {
+      "zh": "連續壁與基樁",
+      "en": "Diaphragm walls and piles"
+     },
+     "note": {
+      "zh": "連續壁是在地下分段挖槽、放鋼筋籠、灌混凝土做成的擋土牆；基樁把建築重量傳到較深的堅實地層。",
+      "en": "A diaphragm wall is a retaining wall built by trenching in panels, lowering rebar cages and pouring concrete; piles carry the building load to firmer ground below."
+     },
+     "companies": [
+      {
+       "id": "2535",
+       "role": {
+        "zh": "施作深開挖連續壁、逆打工法與基樁",
+        "en": "Carries out deep diaphragm walls, top-down construction and piling"
+       },
+       "src": [
+        "a36",
+        "a60"
+       ]
+      },
+      {
+       "id": "KLR.L",
+       "role": {
+        "zh": "承包基樁、連續壁與地盤改良等大地工程",
+        "en": "Geotechnical contractor for piles, diaphragm walls and ground improvement"
+       },
+       "src": [
+        "a42"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "facade-mep",
+   "name": {
+    "zh": "帷幕、電梯與機電",
+    "en": "Facade, elevators and building services"
+   },
+   "summary": {
+    "zh": "外牆、玻璃、電梯與機電設備不負責撐起建築，但地震時要能跟著樓層變位而不掉落、不故障。結構沒事、設備壞了，建築一樣無法使用。",
+    "en": "Cladding, glass, elevators and building services do not hold the building up, but they must follow floor movement without falling off or failing. A sound structure with broken equipment still cannot be used."
+   },
+   "segments": [
+    {
+     "id": "facade",
+     "name": {
+      "zh": "帷幕牆、玻璃與外牆材",
+      "en": "Curtain walls, glass and cladding"
+     },
+     "note": {
+      "zh": "帷幕牆是掛在結構外側的輕質外牆，固定件要容許上下樓層之間的相對位移。",
+      "en": "A curtain wall is a light outer skin hung from the structure; its fixings must allow relative movement between floors."
+     },
+     "companies": [
+      {
+       "id": "1802",
+       "role": {
+        "zh": "生產建築用低輻射（Low-E）節能玻璃",
+        "en": "Produces low-emissivity architectural glass"
+       },
+       "src": [
+        "a43"
+       ]
+      },
+      {
+       "id": "1806",
+       "role": {
+        "zh": "生產外牆磚、地壁磚等建築陶瓷",
+        "en": "Makes exterior, floor and wall tiles"
+       },
+       "src": [
+        "a44"
+       ]
+      },
+      {
+       "id": "5201.T",
+       "role": {
+        "zh": "歐洲玻璃事業供應建築用節能與隔熱玻璃",
+        "en": "Its European glass unit supplies energy-saving and insulating glazing for buildings"
+       },
+       "src": [
+        "a45"
+       ]
+      },
+      {
+       "id": "ykk-ap",
+       "role": {
+        "zh": "製造建築帷幕牆、鋁門窗與外裝鋁製品",
+        "en": "Makes curtain walls, windows and aluminum exterior products"
+       },
+       "src": [
+        "a46"
+       ]
+      },
+      {
+       "id": "sanunity",
+       "role": {
+        "zh": "帷幕牆規劃、設計、測試、製造與安裝",
+        "en": "Plans, designs, tests, fabricates and installs curtain walls"
+       },
+       "src": [
+        "a47"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "elevator",
+     "name": {
+      "zh": "電梯與地震管制運轉",
+      "en": "Elevators and quake operation"
+     },
+     "note": {
+      "zh": "地震時管制運轉：感測到地震波後，電梯自動停靠最近樓層開門讓乘客離開。P 波是最先到達、通常較弱的震波。",
+      "en": "In earthquake operation, an elevator that senses seismic waves moves to the nearest floor and opens its doors. P-waves arrive first and are usually weaker."
+     },
+     "companies": [
+      {
+       "id": "4506",
+       "role": {
+        "zh": "製造電梯，高速梯系列配備地震儀",
+        "en": "Makes elevators; its high-speed series is fitted with seismometers"
+       },
+       "src": [
+        "a48"
+       ]
+      },
+      {
+       "id": "6503.T",
+       "role": {
+        "zh": "電梯偵測到初期微動即切換地震時管制運轉",
+        "en": "Its elevators switch to earthquake return operation on detecting initial tremors"
+       },
+       "src": [
+        "a49"
+       ]
+      },
+      {
+       "id": "6501.T",
+       "role": {
+        "zh": "開發電梯耐震對策、地震管制運轉與復原服務",
+        "en": "Develops elevator quake countermeasures, control operation and recovery services"
+       },
+       "src": [
+        "a50"
+       ]
+      },
+      {
+       "id": "SCHN.SW",
+       "role": {
+        "zh": "以地震感測器偵測P波，讓電梯停靠最近樓層",
+        "en": "Uses seismic sensors to detect P-waves and send cars to the nearest floor"
+       },
+       "src": [
+        "a51"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "building-power",
+     "name": {
+      "zh": "建築配電與機電工程",
+      "en": "Building power and services"
+     },
+     "note": {
+      "zh": "機電包括供電、空調、給排水與消防；配電盤與管線需要固定妥當，地震後才能繼續運作。",
+      "en": "Building services cover power, air conditioning, plumbing and fire protection; panels and pipes must be anchored to keep working after a quake."
+     },
+     "companies": [
+      {
+       "id": "1503",
+       "role": {
+        "zh": "低壓開關產品線應用於建築商業與公共工程",
+        "en": "Its low-voltage switching products serve commercial buildings and public works"
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "1504",
+       "role": {
+        "zh": "承做電力、空調、給排水與消防的機電工程",
+        "en": "Delivers electrical, HVAC, plumbing and fire protection engineering"
+       },
+       "src": [
+        "a53"
+       ]
+      },
+      {
+       "id": "1514",
+       "role": {
+        "zh": "供應建築與廠房供電的開關設備與不斷電系統",
+        "en": "Supplies switchgear and uninterruptible power systems for buildings and plants"
+       },
+       "src": [
+        "a54"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monitoring",
+   "name": {
+    "zh": "監測、研究與規範",
+    "en": "Monitoring, research and codes"
+   },
+   "summary": {
+    "zh": "地震儀記錄地面與樓層的搖晃，結構監測看建築震後有沒有變化；研究單位用振動台做實驗，成果回饋到設計規範。",
+    "en": "Seismometers record how the ground and floors shake, and structural monitoring checks whether a building has changed afterward. Researchers test on shake tables, and results feed back into design codes."
+   },
+   "segments": [
+    {
+     "id": "sensor-monitoring",
+     "name": {
+      "zh": "地震儀與結構監測",
+      "en": "Sensors and structural monitoring"
+     },
+     "note": {
+      "zh": "強震儀專門記錄大幅度的地面加速度；結構健康監測則長期量測建築的振動特性。",
+      "en": "Strong-motion instruments record large ground accelerations; structural health monitoring tracks a building’s vibration behavior over time."
+     },
+     "companies": [
+      {
+       "id": "5493",
+       "role": {
+        "zh": "開發製造地震監測儀器與結構健康監測方案",
+        "en": "Develops and builds seismic instruments and structural monitoring solutions"
+       },
+       "src": [
+        "a55"
+       ]
+      },
+      {
+       "id": "kinemetrics",
+       "role": {
+        "zh": "供應強震儀、地震觀測網與結構監測系統",
+        "en": "Supplies strong-motion instruments, seismic networks and structural monitoring"
+       },
+       "src": [
+        "a56"
+       ]
+      },
+      {
+       "id": "welllink",
+       "role": {
+        "zh": "提供結構監測系統與微振動量測服務",
+        "en": "Offers structural monitoring systems and micro-vibration measurement"
+       },
+       "src": [
+        "a22"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "research-regulation",
+     "name": {
+      "zh": "研究機構與主管機關",
+      "en": "Research and public agencies"
+     },
+     "note": {
+      "zh": "這一欄是公部門與研究機構，不是上市公司。",
+      "en": "These are public and research bodies, not listed companies."
+     },
+     "companies": [
+      {
+       "id": "ncree",
+       "role": {
+        "zh": "以大型試驗設施研究地震工程，推動耐震評估與補強",
+        "en": "Studies earthquake engineering with large test facilities and supports retrofit"
+       },
+       "src": [
+        "a57"
+       ]
+      },
+      {
+       "id": "abri",
+       "role": {
+        "zh": "內政部所屬研究機關，研究建築防災減災",
+        "en": "Interior Ministry institute researching building disaster mitigation"
+       },
+       "src": [
+        "a58"
+       ]
+      },
+      {
+       "id": "cwa",
+       "role": {
+        "zh": "地震測報中心發布地震位置、規模與各地震度",
+        "en": "Its seismology center reports quake location, magnitude and local intensity"
+       },
+       "src": [
+        "a59"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "隔震建築旁邊為什麼有一圈縫",
+    "en": "Why isolated buildings have a gap around them"
+   },
+   "text": {
+    "zh": "隔震建築在大地震時會整棟水平移動，所以四周要預留「隔震間隙」，寬度依規範計算的最大位移決定。這圈空間要保持淨空，建築才有地方移動。",
+    "en": "An isolated building moves sideways as a whole in a strong quake, so a seismic gap sized from the code’s maximum displacement is left around it. That space has to stay clear so the building has room to move."
+   },
+   "src": [
+    "a66"
+   ]
+  },
+  {
+   "title": {
+    "zh": "外露的斜撐在做什麼",
+    "en": "What exposed braces do"
+   },
+   "text": {
+    "zh": "有些建築看得到斜向鋼構件。挫屈束制斜撐外面是鋼管，裡面的鋼芯才是受力主角；外觀很像普通斜撐，不能只靠眼睛分辨。",
+    "en": "Some buildings show diagonal steel members. A buckling-restrained brace has a steel tube outside while the core inside carries the force; it can look like an ordinary brace, so appearance alone does not tell them apart."
+   },
+   "src": [
+    "a29"
+   ]
+  },
+  {
+   "title": {
+    "zh": "地震時電梯為什麼自己停下來",
+    "en": "Why elevators stop by themselves in a quake"
+   },
+   "text": {
+    "zh": "裝有地震管制運轉功能的電梯，偵測到震動後會停靠最近樓層讓人離開，搖晃較強時，要經工程人員檢查後才恢復運轉。",
+    "en": "Elevators with earthquake operation move to the nearest floor after sensing shaking. After stronger shaking, an engineer inspects them before they restart."
+   },
+   "src": [
+    "a49",
+    "a48"
+   ]
+  },
+  {
+   "title": {
+    "zh": "高樓裡的大鐵球",
+    "en": "The giant ball inside a tower"
+   },
+   "text": {
+    "zh": "台北101的調諧質量阻尼器是一顆 660 公噸的擺錘，位於 87 至 92 樓之間。大樓晃動時它會稍慢一步，推擠周圍的阻尼器，藉此減少強風與地震引起的搖晃。",
+    "en": "Taipei 101’s tuned mass damper is a 660-tonne pendulum between the 87th and 92nd floors. As the building sways, the pendulum lags behind and pushes on dampers, reducing motion caused by strong winds and earthquakes."
+   },
+   "src": [
+    "a69"
+   ]
+  },
+  {
+   "title": {
+    "zh": "地震報告裡的「規模」和「震度」",
+    "en": "Magnitude and intensity in quake reports"
+   },
+   "text": {
+    "zh": "規模和地震本身釋放的能量有關，一次地震只有一個規模；震度表示某個地點搖得多厲害，各地不同。震度 5、6 級自 2020 年起再分為弱、強兩級。",
+    "en": "Magnitude relates to the energy released by the earthquake itself, one value per event; intensity describes how strongly a given place shakes and varies by location. Since 2020, Taiwan has split intensity levels 5 and 6 into lower and upper grades."
+   },
+   "src": [
+    "a64",
+    "a65"
+   ]
+  },
+  {
+   "title": {
+    "zh": "921 之後的數字與規範",
+    "en": "Numbers from 1999 and the code today"
+   },
+   "text": {
+    "zh": "內政部統計，1999 年 921 集集地震造成 2,415 人死亡，房屋全倒 51,711 戶、半倒 53,768 戶。《建築物耐震設計規範及解說》持續修訂，最近一次部分修正為 2024 年 3 月 1 日。",
+    "en": "According to the Interior Ministry, the 1999 Chi-Chi earthquake killed 2,415 people and left 51,711 homes collapsed and 53,768 partly collapsed. Taiwan’s seismic design code continues to be revised; its latest partial amendment took effect on March 1, 2024."
+   },
+   "src": [
+    "a68",
+    "a67"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "Portland Limestone Cement Concrete",
+   "publisher": "台泥企業團",
+   "url": "https://www.tccgroupholdings.com/en/lime-cement-concrete",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "公司簡介及沿革",
+   "publisher": "亞洲水泥",
+   "url": "https://www.acc.com.tw/about-us/company-profile-history",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "混凝土（產品與服務）",
+   "publisher": "環球水泥",
+   "url": "http://www.ucctw.com/m/412-1518-20476.php?Lang=zh-tw",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "幸福水泥首頁（營業項目）",
+   "publisher": "幸福水泥",
+   "url": "https://www.luckygrp.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "公司簡介",
+   "publisher": "信大水泥",
+   "url": "https://www.hsingta.com.tw/about/company-profile",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "關於我們（公司沿革與混凝土廠）",
+   "publisher": "國產建材實業",
+   "url": "https://www.gdc.com.tw/zh-TW/about.php",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "國產建材實業首頁（高強度混凝土）",
+   "publisher": "國產建材實業",
+   "url": "https://www.gdc.com.tw/zh-TW/index.php",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "力泰建設企業首頁",
+   "publisher": "力泰建設企業",
+   "url": "https://www.lihtai.com/",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "潤泰精密材料產品總覽",
+   "publisher": "潤泰精密材料",
+   "url": "https://www.rtm.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "Concrete Admixtures",
+   "publisher": "Sika",
+   "url": "https://www.sika.com/en/construction/concrete-admixtures.html",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "潤弘精密工程首頁（楊梅預鑄廠）",
+   "publisher": "潤弘精密工程",
+   "url": "https://www.rtc.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "關係企業",
+   "publisher": "東和鋼鐵",
+   "url": "https://www.tunghosteel.com/about/relation",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "鋼板產品手冊（2025）",
+   "publisher": "中鋼公司",
+   "url": "https://www.csc.com.tw/csc/pd/doc/spec_2025.pdf",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "中龍鋼鐵公司發展歷程與業務簡介",
+   "publisher": "中鋼公司",
+   "url": "https://www.csc.com.tw/csc/gc/gro_ste_p2.html",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "H形鋼（ハイパービーム、メガハイパービーム）",
+   "publisher": "日本製鉄",
+   "url": "https://www.nipponsteel.com/product/construction/list/construction/01.html",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "建築向け製品情報",
+   "publisher": "JFEスチール",
+   "url": "https://www.jfe-steel.co.jp/products/building/index.html",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "建設用資材ハンドブック：超高力ボルト（SHTB）",
+   "publisher": "日本製鉄",
+   "url": "https://www.nipponsteel.com/product/construction/handbook/pdf/10-16.pdf",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "駒井ハルテック首頁（事業內容）",
+   "publisher": "駒井ハルテック",
+   "url": "https://www.komaihaltec.co.jp/",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "鋼材應用採購指南",
+   "publisher": "燁輝企業",
+   "url": "https://www.yiehphui.com.tw/upload/myfiles/catalog/guide_catalog_200106.pdf",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "デッキプレート：合成スラブデッキ・キーストンプレート",
+   "publisher": "日本製鉄",
+   "url": "https://www.nipponsteel.com/product/superdyma/processing/06-1.html",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "Well-Link（劦承）公司與產品介紹",
+   "publisher": "劦承精密",
+   "url": "https://www.welllink.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "Buildings（建築產品列表）",
+   "publisher": "劦承精密",
+   "url": "https://www.welllink.com.tw/en/buildings/",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "連福橡膠公司簡介",
+   "publisher": "連福橡膠製品",
+   "url": "http://www.lienfoo.com/",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "LRB（鉛心橡膠支承）產品介紹",
+   "publisher": "皮拉台灣",
+   "url": "https://www.taiwanpillar.com.tw/zh-tw/product/3",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "高雄工廠介紹",
+   "publisher": "皮拉台灣",
+   "url": "https://www.taiwanpillar.com.tw/zh-tw/about/3",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "Seismic Isolator for Buildings: Products",
+   "publisher": "Bridgestone",
+   "url": "https://www.bridgestone.com/products/diversified/antiseismic_rubber/product.html",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "免震・制震装置（建築用製品一覧）",
+   "publisher": "オイレス工業",
+   "url": "https://oiles.co.jp/products/damping_isolation/",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "球面すべり支承 NS-SSB",
+   "publisher": "日鉄エンジニアリング",
+   "url": "https://www.eng.nipponsteel.com/steelstructures/product/base_isolation/nsssb/",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "アンボンドブレース",
+   "publisher": "日鉄エンジニアリング",
+   "url": "https://www.eng.nipponsteel.com/steelstructures/product/base_isolation/unbondedbrace/",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "Products",
+   "publisher": "Dynamic Isolation Systems",
+   "url": "https://dis-inc.com/products/",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "Fluid Viscous Dampers",
+   "publisher": "油順精密（ASHUN）",
+   "url": "https://www.ashun.com/product-category/fluid-viscous-dampers",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "Fluid Viscous Dampers",
+   "publisher": "Taylor Devices",
+   "url": "https://www.taylordevices.com/products/fluid-viscous-damper/",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "住環境製品情報（制震・制振装置）",
+   "publisher": "住友理工",
+   "url": "https://www.sumitomoriko.co.jp/product/housing_environment/",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "Buckling Restrained Braces",
+   "publisher": "CoreBrace",
+   "url": "https://corebrace.com/",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "公司概況",
+   "publisher": "根基營造",
+   "url": "https://esg.kedge.com.tw/company-profile/",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "技術經驗（隔震系統、連續壁、逆打工法）",
+   "publisher": "達欣工程",
+   "url": "https://www.dacin.com.tw/technology/?page=2",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "Business Overview",
+   "publisher": "大陸工程",
+   "url": "https://www.continental-engineering.com/business-overview/",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "關於中工",
+   "publisher": "中華工程",
+   "url": "https://www.bes.com.tw/about.php",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "公司簡介",
+   "publisher": "建國工程",
+   "url": "https://www.ckgroup.com.tw/zh-TW/about.html",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "Kajima's Technologies in Video",
+   "publisher": "鹿島建設",
+   "url": "https://www.kajima.co.jp/english/technology/movie_archives/",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "Brake Damper",
+   "publisher": "大林組",
+   "url": "https://www.obayashi.co.jp/en/solution_technology/detail/tech004.html",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "Expertise",
+   "publisher": "Keller Group",
+   "url": "https://www.keller.com/expertise",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "台玻年度簡報（2023）",
+   "publisher": "台灣玻璃",
+   "url": "https://www.taiwanglass.com/tc/pdf/2023%E5%B9%B4%E7%B0%A1%E5%A0%B1%20%E4%B8%AD%E8%8B%B1%E6%96%87%E7%89%88.pdf",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "冠軍磁磚產品總覽",
+   "publisher": "冠軍建材",
+   "url": "https://www.champion.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "AGC Glass Europe 首頁",
+   "publisher": "AGC Glass Europe",
+   "url": "https://www.agc-glass.eu/en",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "Our Businesses",
+   "publisher": "YKK AP",
+   "url": "https://www.ykkapglobal.com/en/business/",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "漢宗股份有限公司首頁",
+   "publisher": "漢宗",
+   "url": "https://www.sanunity.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "降低災損 崇友建議電梯加裝地震儀（2024-04-23）",
+   "publisher": "崇友實業",
+   "url": "https://www.gfc.com.tw/announcement/27",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "Elevator Disaster Countermeasures: In Case of Earthquake",
+   "publisher": "Mitsubishi Electric Building Solutions",
+   "url": "https://www.mebs.com/resources/passengers/pdf/gn055.pdf",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "Earthquake Countermeasures and Services for Elevators（Hitachi Review, 2021）",
+   "publisher": "Hitachi",
+   "url": "https://www.hitachi.com/content/dam/hitachi/global/en/insights/media/hitachihyoron/2021/r2021_06/06b06.pdf",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "Earthquake-ready by design",
+   "publisher": "Schindler",
+   "url": "https://group.schindler.com/en/media/stories/earthquake-ready-by-design.html",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "公司簡介",
+   "publisher": "士林電機",
+   "url": "https://www.seec.com.tw/Content/Messagess/contents.aspx?SiteID=10&MmmID=655355404250425312",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "東元電機首頁（機電工程解決方案）",
+   "publisher": "東元電機",
+   "url": "https://www.teco.com.tw/zh-tw/",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "Allis Electric 公司首頁",
+   "publisher": "亞力電機",
+   "url": "https://www.allis.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "Sanlien Technology 首頁",
+   "publisher": "三聯科技",
+   "url": "https://sanlien.com/",
+   "checked": "2026-12-27"
+  },
+  "a56": {
+   "title": "Kinemetrics 首頁",
+   "publisher": "Kinemetrics",
+   "url": "https://kinemetrics.com/",
+   "checked": "2026-12-27"
+  },
+  "a57": {
+   "title": "關於本中心",
+   "publisher": "國家地震工程研究中心",
+   "url": "https://www.ncree.niar.org.tw/about",
+   "checked": "2026-12-27"
+  },
+  "a58": {
+   "title": "內政部建築研究所首頁（建築防災減災研究）",
+   "publisher": "內政部建築研究所",
+   "url": "https://www.abri.gov.tw/",
+   "checked": "2026-12-27"
+  },
+  "a59": {
+   "title": "地震測報中心首頁",
+   "publisher": "交通部中央氣象署",
+   "url": "https://scweb.cwa.gov.tw/",
+   "checked": "2026-12-27"
+  },
+  "a60": {
+   "title": "技術經驗（全套管基樁、逆打工法）",
+   "publisher": "達欣工程",
+   "url": "https://www.dacin.com.tw/technology/",
+   "checked": "2026-12-27"
+  },
+  "a61": {
+   "title": "Seismic Isolators and Vibration Control Devices",
+   "publisher": "Oiles",
+   "url": "https://oiles.co.jp/en/products/damping_isolation/",
+   "checked": "2026-12-27"
+  },
+  "a62": {
+   "title": "關於 ASHUN（公司簡介）",
+   "publisher": "油順精密（ASHUN）",
+   "url": "https://www.ashun.com/zh-tw/company-profile",
+   "checked": "2026-12-27"
+  },
+  "a63": {
+   "title": "Contact Us（總部地址）",
+   "publisher": "CoreBrace",
+   "url": "https://corebrace.com/contact-corebrace-usa/",
+   "checked": "2026-12-27"
+  },
+  "a64": {
+   "title": "新聞稿：震度新分級 應變更實用（2019-12-18）",
+   "publisher": "交通部中央氣象署",
+   "url": "https://www.cwa.gov.tw/Data/service/Newsbb/CH/1081218earthquakepress.pdf",
+   "checked": "2026-12-27"
+  },
+  "a65": {
+   "title": "地震百問：地震規模與釋放能量的關係為何？",
+   "publisher": "中央氣象署地震測報中心",
+   "url": "https://scweb.cwa.gov.tw/zh-tw/guidance/faqdetail/30",
+   "checked": "2026-12-27"
+  },
+  "a66": {
+   "title": "建築物耐震設計規範及解說：第九章 隔震建築物設計",
+   "publisher": "內政部國土管理署",
+   "url": "https://www.nlma.gov.tw/uploads/files/a6dca7d73b02bfbf1a4bdc876ff6eb6d.pdf",
+   "checked": "2026-12-27"
+  },
+  "a67": {
+   "title": "建築物耐震設計規範及解說：法規沿革",
+   "publisher": "內政部",
+   "url": "https://glrs.moi.gov.tw/LawContentSource.aspx?id=GL000180",
+   "checked": "2026-12-27"
+  },
+  "a68": {
+   "title": "921國家防災日 總統視導震災演練（含921地震統計）",
+   "publisher": "內政部消防署",
+   "url": "https://www.nfa.gov.tw/pro/index.php?code=list&flag=detail&ids=113&article_id=4993",
+   "checked": "2026-12-27"
+  },
+  "a69": {
+   "title": "Largest tuned mass damper",
+   "publisher": "Guinness World Records",
+   "url": "https://www.guinnessworldrecords.com/world-records/774616-largest-tuned-mass-damper",
+   "checked": "2026-12-27"
+  }
+ }
+}
