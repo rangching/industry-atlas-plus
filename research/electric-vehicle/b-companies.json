@@ -1,0 +1,757 @@
+{
+ "companies": [
+  {
+   "id": "6121",
+   "name": {
+    "zh": "新普",
+    "en": "Simplo Technology"
+   },
+   "market": "TPEX",
+   "ticker": "6121",
+   "country": "TW",
+   "url": "https://www.simplo.com.tw"
+  },
+  {
+   "id": "3211",
+   "name": {
+    "zh": "順達",
+    "en": "Dynapack"
+   },
+   "market": "TPEX",
+   "ticker": "3211",
+   "country": "TW",
+   "url": "https://www.dynapack.com.tw"
+  },
+  {
+   "id": "4721",
+   "name": {
+    "zh": "美琪瑪",
+    "en": "Mechema"
+   },
+   "market": "TPEX",
+   "ticker": "4721",
+   "country": "TW",
+   "url": "https://www.mechema.com"
+  },
+  {
+   "id": "1536",
+   "name": {
+    "zh": "和大",
+    "en": "Hota Industrial"
+   },
+   "market": "TWSE",
+   "ticker": "1536",
+   "country": "TW",
+   "url": "https://www.hota.com.tw"
+  },
+  {
+   "id": "2233",
+   "name": {
+    "zh": "宇隆",
+    "en": "Turvo"
+   },
+   "market": "TWSE",
+   "ticker": "2233",
+   "country": "TW",
+   "url": "https://www.turvo.com.tw"
+  },
+  {
+   "id": "3023",
+   "name": {
+    "zh": "信邦",
+    "en": "Sinbon"
+   },
+   "market": "TWSE",
+   "ticker": "3023",
+   "country": "TW",
+   "url": "https://www.sinbon.com"
+  },
+  {
+   "id": "3552",
+   "name": {
+    "zh": "同致",
+    "en": "Tung Thih Electronic"
+   },
+   "market": "TPEX",
+   "ticker": "3552",
+   "country": "TW",
+   "url": "https://www.tungthih.com.tw"
+  },
+  {
+   "id": "2497",
+   "name": {
+    "zh": "怡利電",
+    "en": "E-Lead Electronic"
+   },
+   "market": "TWSE",
+   "ticker": "2497",
+   "country": "TW",
+   "url": "http://www.e-lead.com.tw"
+  },
+  {
+   "id": "2252",
+   "name": {
+    "zh": "為昇科",
+    "en": "CubTEK"
+   },
+   "market": "ESB",
+   "ticker": "2252",
+   "country": "TW",
+   "url": "https://www.cubtek.com"
+  },
+  {
+   "id": "2256",
+   "name": {
+    "zh": "歐特明",
+    "en": "oToBrite"
+   },
+   "market": "ESB",
+   "ticker": "2256",
+   "country": "TW",
+   "url": "https://www.otobrite.com"
+  },
+  {
+   "id": "4554",
+   "name": {
+    "zh": "橙的",
+    "en": "Orange Electronic"
+   },
+   "market": "TPEX",
+   "ticker": "4554",
+   "country": "TW",
+   "url": "https://www.orange-electronic.com"
+  },
+  {
+   "id": "6722",
+   "name": {
+    "zh": "輝創",
+    "en": "Whetron Electronics"
+   },
+   "market": "TWSE",
+   "ticker": "6722",
+   "country": "TW",
+   "url": "https://www.whetron.com"
+  },
+  {
+   "id": "6605",
+   "name": {
+    "zh": "帝寶",
+    "en": "DEPO Auto Parts"
+   },
+   "market": "TWSE",
+   "ticker": "6605",
+   "country": "TW",
+   "url": "https://www.depoautolamp.com"
+  },
+  {
+   "id": "1522",
+   "name": {
+    "zh": "堤維西",
+    "en": "TYC Brother Industrial"
+   },
+   "market": "TWSE",
+   "ticker": "1522",
+   "country": "TW",
+   "url": "https://www.tyc.com.tw"
+  },
+  {
+   "id": "1521",
+   "name": {
+    "zh": "大億",
+    "en": "Ta Yih Industrial"
+   },
+   "market": "TWSE",
+   "ticker": "1521",
+   "country": "TW",
+   "url": "https://www.tayih-ind.com.tw"
+  },
+  {
+   "id": "1524",
+   "name": {
+    "zh": "耿鼎",
+    "en": "Gordon Auto Body Parts"
+   },
+   "market": "TWSE",
+   "ticker": "1524",
+   "country": "TW",
+   "url": "https://www.gordon.com.tw"
+  },
+  {
+   "id": "1525",
+   "name": {
+    "zh": "江申",
+    "en": "Kian Shen"
+   },
+   "market": "TWSE",
+   "ticker": "1525",
+   "country": "TW",
+   "url": "https://www.kian-shen.com"
+  },
+  {
+   "id": "2239",
+   "name": {
+    "zh": "英利-KY",
+    "en": "Cayman Engley"
+   },
+   "market": "TWSE",
+   "ticker": "2239",
+   "country": "TW",
+   "url": "https://www.engley.com.tw"
+  },
+  {
+   "id": "4551",
+   "name": {
+    "zh": "智伸科",
+    "en": "Global PMX"
+   },
+   "market": "TWSE",
+   "ticker": "4551",
+   "country": "TW",
+   "url": "https://www.global.com.tw"
+  },
+  {
+   "id": "4502",
+   "name": {
+    "zh": "健信",
+    "en": "Jian Sin Industrial"
+   },
+   "market": "TPEX",
+   "ticker": "4502",
+   "country": "TW",
+   "url": "https://www.rostawheels.com.tw"
+  },
+  {
+   "id": "2106",
+   "name": {
+    "zh": "建大",
+    "en": "Kenda Rubber"
+   },
+   "market": "TWSE",
+   "ticker": "2106",
+   "country": "TW",
+   "url": "https://www.kendatire.com"
+  },
+  {
+   "id": "2101",
+   "name": {
+    "zh": "南港",
+    "en": "Nankang Rubber Tire"
+   },
+   "market": "TWSE",
+   "ticker": "2101",
+   "country": "TW",
+   "url": "https://www.nankang-tyre.com"
+  },
+  {
+   "id": "2201",
+   "name": {
+    "zh": "裕隆",
+    "en": "Yulon Motor"
+   },
+   "market": "TWSE",
+   "ticker": "2201",
+   "country": "TW",
+   "url": "https://www.yulon-motor.com.tw"
+  }
+ ],
+ "placements": [
+  {
+   "layer": "battery",
+   "segment": "cell-pack",
+   "company": {
+    "id": "6121",
+    "role": {
+     "zh": "供應電動自行車等輕量動力電池組，汽車用模組列開發計畫",
+     "en": "Supplies light power packs for e-bikes and others; car modules are listed as in development"
+    },
+    "src": [
+     "c1"
+    ]
+   }
+  },
+  {
+   "layer": "battery",
+   "segment": "cell-pack",
+   "company": {
+    "id": "3211",
+    "role": {
+     "zh": "組裝電動自行車與電動三輪車用的鋰電池模組",
+     "en": "Assembles lithium battery modules for e-bikes and electric three-wheelers"
+    },
+    "src": [
+     "c2"
+    ]
+   }
+  },
+  {
+   "layer": "battery",
+   "segment": "cathode-anode",
+   "company": {
+    "id": "4721",
+    "role": {
+     "zh": "生產硫酸鈷、硫酸鎳等電池材料原料，並做回收",
+     "en": "Makes cobalt and nickel sulfates as battery material feedstock and does recycling"
+    },
+    "src": [
+     "c3"
+    ]
+   }
+  },
+  {
+   "layer": "motor-drive",
+   "segment": "gear-driveline",
+   "company": {
+    "id": "1536",
+    "role": {
+     "zh": "製造電動車的馬達軸、減速齒輪組與差速器",
+     "en": "Makes EV motor shafts, reduction gear sets, and differentials"
+    },
+    "src": [
+     "c4"
+    ]
+   }
+  },
+  {
+   "layer": "motor-drive",
+   "segment": "gear-driveline",
+   "company": {
+    "id": "2233",
+    "role": {
+     "zh": "精密加工汽車傳動、轉向與引擎系統的金屬零件",
+     "en": "Precision-machines metal parts for automotive transmission, steering, and engine systems"
+    },
+    "src": [
+     "c5",
+     "c6"
+    ]
+   }
+  },
+  {
+   "layer": "charging-connect",
+   "segment": "connector-harness",
+   "company": {
+    "id": "3023",
+    "role": {
+     "zh": "開發電動車充電槍、高壓線組與 PDU 模組線束",
+     "en": "Develops EV charging guns, high-voltage harnesses, and PDU module cables"
+    },
+    "src": [
+     "c7"
+    ]
+   }
+  },
+  {
+   "layer": "auto-electronics",
+   "segment": "adas-sensor",
+   "company": {
+    "id": "3552",
+    "role": {
+     "zh": "生產超音波停車輔助、車用影像與毫米波雷達產品",
+     "en": "Makes ultrasonic parking aids, vehicle camera systems, and mmWave radar products"
+    },
+    "src": [
+     "c8"
+    ]
+   }
+  },
+  {
+   "layer": "auto-electronics",
+   "segment": "adas-sensor",
+   "company": {
+    "id": "2497",
+    "role": {
+     "zh": "開發抬頭顯示器、駕駛安全系統與車用毫米波雷達",
+     "en": "Develops head-up displays, driver safety systems, and automotive mmWave radar"
+    },
+    "src": [
+     "c9",
+     "c10"
+    ]
+   }
+  },
+  {
+   "layer": "auto-electronics",
+   "segment": "adas-sensor",
+   "company": {
+    "id": "2252",
+    "role": {
+     "zh": "研發製造盲區偵測、艙內監控等車用毫米波雷達",
+     "en": "Designs and makes automotive mmWave radar for blind spot and in-cabin monitoring"
+    },
+    "src": [
+     "c11"
+    ]
+   }
+  },
+  {
+   "layer": "auto-electronics",
+   "segment": "adas-sensor",
+   "company": {
+    "id": "2256",
+    "role": {
+     "zh": "開發車用鏡頭模組與視覺 AI 駕駛輔助系統",
+     "en": "Develops automotive camera modules and vision-AI driver assistance systems"
+    },
+    "src": [
+     "c12"
+    ]
+   }
+  },
+  {
+   "layer": "auto-electronics",
+   "segment": "adas-sensor",
+   "company": {
+    "id": "4554",
+    "role": {
+     "zh": "製造無線胎壓偵測器、接收顯示器與設定工具",
+     "en": "Makes wireless tire pressure sensors, receiver displays, and programming tools"
+    },
+    "src": [
+     "c13",
+     "c14"
+    ]
+   }
+  },
+  {
+   "layer": "auto-electronics",
+   "segment": "adas-sensor",
+   "company": {
+    "id": "6722",
+    "role": {
+     "zh": "整合超音波、雷達與鏡頭做停車及駕駛輔助系統",
+     "en": "Combines ultrasonic, radar, and camera sensing into parking and driver assistance systems"
+    },
+    "src": [
+     "c15"
+    ]
+   }
+  },
+  {
+   "layer": "auto-electronics",
+   "segment": "lighting-control",
+   "company": {
+    "id": "6605",
+    "role": {
+     "zh": "生產汽車頭燈、尾燈、霧燈與方向燈",
+     "en": "Makes automotive headlamps, tail lamps, fog lamps, and turn signals"
+    },
+    "src": [
+     "c16"
+    ]
+   }
+  },
+  {
+   "layer": "auto-electronics",
+   "segment": "lighting-control",
+   "company": {
+    "id": "1522",
+    "role": {
+     "zh": "設計製造車燈，供應車廠原廠件與售後替換件",
+     "en": "Designs and makes vehicle lamps for automakers and the replacement market"
+    },
+    "src": [
+     "c17",
+     "c18"
+    ]
+   }
+  },
+  {
+   "layer": "auto-electronics",
+   "segment": "lighting-control",
+   "company": {
+    "id": "1521",
+    "role": {
+     "zh": "開發生產汽車與機車燈具及其模具",
+     "en": "Develops and produces car and motorcycle lamps and their molds"
+    },
+    "src": [
+     "c19"
+    ]
+   }
+  },
+  {
+   "layer": "body-chassis",
+   "segment": "body-part",
+   "company": {
+    "id": "1524",
+    "role": {
+     "zh": "生產引擎蓋、葉子板、車門等金屬車身替換件",
+     "en": "Makes metal replacement body parts such as hoods, fenders, and doors"
+    },
+    "src": [
+     "c20"
+    ]
+   }
+  },
+  {
+   "layer": "body-chassis",
+   "segment": "body-part",
+   "company": {
+    "id": "1525",
+    "role": {
+     "zh": "製造車架大樑與底盤懸吊零件，含電動巴士車架",
+     "en": "Makes chassis frames and suspension parts, including electric bus frames"
+    },
+    "src": [
+     "c21"
+    ]
+   }
+  },
+  {
+   "layer": "body-chassis",
+   "segment": "body-part",
+   "company": {
+    "id": "2239",
+    "role": {
+     "zh": "生產車身沖壓件與塑膠件，並承接新能源車專案",
+     "en": "Makes stamped and plastic vehicle body parts, with new-energy vehicle projects"
+    },
+    "src": [
+     "c22"
+    ]
+   }
+  },
+  {
+   "layer": "body-chassis",
+   "segment": "body-part",
+   "company": {
+    "id": "4551",
+    "role": {
+     "zh": "精密加工煞車安全系統與燃油系統的金屬零件",
+     "en": "Precision-machines metal parts for braking safety and fuel systems"
+    },
+    "src": [
+     "c23"
+    ]
+   }
+  },
+  {
+   "layer": "body-chassis",
+   "segment": "wheel-tire",
+   "company": {
+    "id": "4502",
+    "role": {
+     "zh": "製造鑄造與鍛造輪圈，服務對象含電動車廠",
+     "en": "Makes cast and forged wheels, with a focus on electric vehicle customers"
+    },
+    "src": [
+     "c24"
+    ]
+   }
+  },
+  {
+   "layer": "body-chassis",
+   "segment": "wheel-tire",
+   "company": {
+    "id": "2106",
+    "role": {
+     "zh": "製造汽車輪胎，產品含電動車專用全季胎",
+     "en": "Makes car tires, including an all-season tire designed for EVs"
+    },
+    "src": [
+     "c25"
+    ]
+   }
+  },
+  {
+   "layer": "body-chassis",
+   "segment": "wheel-tire",
+   "company": {
+    "id": "2101",
+    "role": {
+     "zh": "生產轎車與卡車輪胎，並推出電動車專用胎",
+     "en": "Makes car and truck tires, including a tire line for electric vehicles"
+    },
+    "src": [
+     "c26",
+     "c27"
+    ]
+   }
+  },
+  {
+   "layer": "vehicle-service",
+   "segment": "contract-maker",
+   "company": {
+    "id": "2201",
+    "role": {
+     "zh": "在三義廠組裝多品牌汽車，含電動車代工訂單",
+     "en": "Assembles cars for several brands at its Sanyi plant, including EV contract orders"
+    },
+    "src": [
+     "c28"
+    ]
+   }
+  }
+ ],
+ "sources": {
+  "c1": {
+   "title": "新普 114 年度年報（電子書清單）",
+   "publisher": "臺灣證券交易所公開資訊觀測站",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6121&year=115&mtype=F",
+   "checked": "2026-12-27"
+  },
+  "c2": {
+   "title": "順達科技：產品介紹",
+   "publisher": "順達科技",
+   "url": "https://www.dynapack.com.tw/h/data?key=iczce&set=24",
+   "checked": "2026-12-27"
+  },
+  "c3": {
+   "title": "美琪瑪 114 年度年報（電子書清單）",
+   "publisher": "臺灣證券交易所公開資訊觀測站",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=4721&year=115&mtype=F",
+   "checked": "2026-12-27"
+  },
+  "c4": {
+   "title": "和大工業：電動車傳動零組件",
+   "publisher": "和大工業",
+   "url": "https://www.hota.com.tw/electric-car.html",
+   "checked": "2026-12-27"
+  },
+  "c5": {
+   "title": "Turvo Company Profile",
+   "publisher": "宇隆科技",
+   "url": "https://www.turvo.com.tw/msg/message-Introduction-and-Concept-9.html",
+   "checked": "2026-12-27"
+  },
+  "c6": {
+   "title": "Turvo Automotive Components",
+   "publisher": "宇隆科技",
+   "url": "https://www.turvo.com.tw/category-Automotive-Components-001-001.html",
+   "checked": "2026-12-27"
+  },
+  "c7": {
+   "title": "信邦 114 年度年報（電子書清單）",
+   "publisher": "臺灣證券交易所公開資訊觀測站",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=3023&year=115&mtype=F",
+   "checked": "2026-12-27"
+  },
+  "c8": {
+   "title": "同致 114 年度年報（電子書清單）",
+   "publisher": "臺灣證券交易所公開資訊觀測站",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=3552&year=115&mtype=F",
+   "checked": "2026-12-27"
+  },
+  "c9": {
+   "title": "怡利電子：產品介紹",
+   "publisher": "怡利電子",
+   "url": "http://www.e-lead.com.tw/zh-tw/products",
+   "checked": "2026-12-27"
+  },
+  "c10": {
+   "title": "怡利電子：79GHz 汽車防撞毫米波雷達",
+   "publisher": "怡利電子",
+   "url": "http://www.e-lead.com.tw/zh-tw/products/safety/79ghz",
+   "checked": "2026-12-27"
+  },
+  "c11": {
+   "title": "為昇科：關於我們",
+   "publisher": "為昇科科技",
+   "url": "https://www.cubtek.com/about.aspx",
+   "checked": "2026-12-27"
+  },
+  "c12": {
+   "title": "oToBrite 官網首頁",
+   "publisher": "歐特明電子",
+   "url": "https://www.otobrite.com/",
+   "checked": "2026-12-27"
+  },
+  "c13": {
+   "title": "橙的電子：核心技術",
+   "publisher": "橙的電子",
+   "url": "https://www.orange-electronic.com/tw/technology.html",
+   "checked": "2026-12-27"
+  },
+  "c14": {
+   "title": "橙的電子：產品系列（官網首頁）",
+   "publisher": "橙的電子",
+   "url": "https://www.orange-electronic.com/index_tw.html",
+   "checked": "2026-12-27"
+  },
+  "c15": {
+   "title": "輝創電子：解決方案",
+   "publisher": "輝創電子",
+   "url": "https://www.whetron.com/solutions/",
+   "checked": "2026-12-27"
+  },
+  "c16": {
+   "title": "帝寶工業：台灣據點與主要產品",
+   "publisher": "帝寶工業",
+   "url": "https://www.depoautolamp.com/company_tw_3.php?id=1",
+   "checked": "2026-12-27"
+  },
+  "c17": {
+   "title": "TYC OEM Solutions",
+   "publisher": "堤維西交通工業",
+   "url": "https://www.tyc.com.tw/oem",
+   "checked": "2026-12-27"
+  },
+  "c18": {
+   "title": "TYC Products",
+   "publisher": "堤維西交通工業",
+   "url": "https://www.tyc.com.tw/products",
+   "checked": "2026-12-27"
+  },
+  "c19": {
+   "title": "大億 114 年度年報（電子書清單）",
+   "publisher": "臺灣證券交易所公開資訊觀測站",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=1521&year=115&mtype=F",
+   "checked": "2026-12-27"
+  },
+  "c20": {
+   "title": "Gordon Company Profile",
+   "publisher": "耿鼎企業",
+   "url": "https://www.gordon.com.tw/aboutus_en.html",
+   "checked": "2026-12-27"
+  },
+  "c21": {
+   "title": "江申 114 年度年報（電子書清單）",
+   "publisher": "臺灣證券交易所公開資訊觀測站",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=1525&year=115&mtype=F",
+   "checked": "2026-12-27"
+  },
+  "c22": {
+   "title": "英利-KY 114 年度年報（電子書清單）",
+   "publisher": "臺灣證券交易所公開資訊觀測站",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=2239&year=115&mtype=F",
+   "checked": "2026-12-27"
+  },
+  "c23": {
+   "title": "智伸科 114 年度年報（電子書清單）",
+   "publisher": "臺灣證券交易所公開資訊觀測站",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=4551&year=115&mtype=F",
+   "checked": "2026-12-27"
+  },
+  "c24": {
+   "title": "Jian Sin（Rosta Group 輪圈事業）About",
+   "publisher": "健信科技工業",
+   "url": "https://www.rostawheels.com.tw/about.html",
+   "checked": "2026-12-27"
+  },
+  "c25": {
+   "title": "Kenda VEZDA UHP A/S2-EV",
+   "publisher": "建大工業",
+   "url": "https://automotive.kendatire.com/en-us/find-a-tire/uhp/vezda-uhp-as2-ev/",
+   "checked": "2026-12-27"
+  },
+  "c26": {
+   "title": "南港輪胎：AS-3ev 電動車胎",
+   "publisher": "南港輪胎",
+   "url": "https://www.nankang-tyre.com/product/detail/96",
+   "checked": "2026-12-27"
+  },
+  "c27": {
+   "title": "南港輪胎：產品系列",
+   "publisher": "南港輪胎",
+   "url": "https://www.nankang-tyre.com/product/series",
+   "checked": "2026-12-27"
+  },
+  "c28": {
+   "title": "裕隆 114 年度年報（電子書清單）",
+   "publisher": "臺灣證券交易所公開資訊觀測站",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=2201&year=115&mtype=F",
+   "checked": "2026-12-27"
+  }
+ },
+ "dropped": []
+}

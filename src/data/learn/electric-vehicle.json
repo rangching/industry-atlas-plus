@@ -1,0 +1,381 @@
+{
+ "slug": "electric-vehicle",
+ "life": {
+  "zh": "路上那些起步很安靜的電動車，靠電池和馬達前進。眼前是掀開車殼後的底盤，看得到電怎麼一路變成車輪轉動。",
+  "en": "Those quiet-starting electric cars run on a battery and a motor. Here is the chassis with the shell lifted, showing how electricity ends up turning the wheels."
+ },
+ "goals": [
+  {
+   "zh": "指出電能從電池到輪胎依序經過哪些零件",
+   "en": "Trace the parts energy passes through from battery to tires"
+  },
+  {
+   "zh": "說明減速時能量怎麼回到電池、何時仍需碟煞",
+   "en": "Explain how slowing returns energy, and when discs are still needed"
+  },
+  {
+   "zh": "用車速、車重和車上用電解釋續航為什麼改變",
+   "en": "Explain changes in range using speed, weight and accessory power"
+  }
+ ],
+ "recap": [
+  {
+   "zh": "電能依序經過逆變器、馬達、減速齒輪和差速器，最後到輪胎。",
+   "en": "Energy passes through the inverter, motor, reduction gears and differential to the tires."
+  },
+  {
+   "zh": "減速時馬達變成發電機，把一部分能量送回電池。",
+   "en": "While slowing, the motor acts as a generator and sends some energy back."
+  },
+  {
+   "zh": "續航看可用電量和每公里耗電，行駛阻力與車上用電都要算。",
+   "en": "Range depends on usable energy and use per kilometer, counting road forces and accessories."
+  }
+ ],
+ "plain": {
+  "battery-pack": {
+   "zh": "整台車的「油箱」，由很多小電芯組成。旁邊的管理電路像班長，盯著電壓和溫度，不讓哪一組充過頭或太熱。",
+   "en": "The car's \"fuel tank\", made of many small cells. A management circuit acts like a class monitor, watching voltage and temperature so no group is overcharged or too hot."
+  },
+  "stator": {
+   "zh": "馬達不會轉的外圈，塞滿扁扁的銅線。通電後造出繞圈的磁力，像在中間畫圈揮動一塊磁鐵。扁線排得密，裝得下更多銅。",
+   "en": "The motor's still outer ring, filled with flat copper wire. When powered it makes a circling magnetic pull, like waving a magnet round and round. Flat wires pack more copper in."
+  },
+  "rotor": {
+   "zh": "中間會轉的軸，裡面藏著磁鐵，被外圈的磁力帶著跑。軸端的小感測器回報角度，讓電送得剛好，像推鞦韆要抓時機。",
+   "en": "The spinning shaft in the middle, with magnets inside, pulled along by the outer ring. A small sensor reports its angle so power arrives on time, like timing a push on a swing."
+  },
+  "reduction-gear": {
+   "zh": "小齒輪帶大齒輪，讓轉速變慢、力氣變大，像腳踏車爬坡時換到輕的檔位。馬達轉約九圈，車輪轉一圈。",
+   "en": "Small gears drive big ones, trading speed for force, like a low bicycle gear on a hill. The motor turns about nine times for one turn of the wheels."
+  },
+  "differential": {
+   "zh": "把力氣分給左右兩輪，又讓它們可以快慢不同。就像兩個人手牽手轉彎，外面那個人要走得比較快。",
+   "en": "It shares force between two wheels yet lets their speeds differ, like two people turning a corner arm in arm: the outer one must walk faster."
+  },
+  "inverter": {
+   "zh": "把電池方向固定的電，變成方向來回換的電給馬達。像樂團指揮，打拍子快，馬達就跟著轉得快。",
+   "en": "It turns the battery's one-way current into back-and-forth current for the motor. Like a conductor: a faster beat makes the motor turn faster."
+  },
+  "obc-dcdc": {
+   "zh": "像手機充電器的大型版，裝在車上：把插座那種交流電變成電池能存的電。另一半把高壓電降下來，給車燈和螢幕用。",
+   "en": "A big version of a phone charger built into the car: it turns outlet-type AC into power the battery can store. Another part steps high voltage down for lights and screens."
+  },
+  "thermal-loop": {
+   "zh": "管子裡的液體到處收熱、送熱，讓電池和馬達不太熱也不太冷。冬天暖氣要用電，熱泵像反著裝的冷氣，從車外搬熱進來。",
+   "en": "Liquid in the pipes picks up and drops off heat so battery and motor stay comfortable. Winter heating uses electricity; the heat pump is like an air conditioner run backward."
+  },
+  "suspension": {
+   "zh": "車輪和車身之間的腿和膝蓋：遇到坑洞時彎一下，讓輪胎繼續踩在地上，車裡的人也比較不晃。",
+   "en": "The legs and knees between wheels and body: they bend over potholes so the tires stay on the ground and the people inside shake less."
+  },
+  "brake-wheel": {
+   "zh": "平常減速時，馬達會把一部分能量收回電池；要急停時，卡鉗像手指捏住圓盤把車停住。輪胎滾動本身也要耗一點力。",
+   "en": "When slowing normally, the motor sends some energy back to the battery; for a hard stop, calipers pinch the discs like fingers. Rolling the tires also takes some effort."
+  },
+  "stamping": {
+   "zh": "巨大的機器把平平的金屬板壓出車門、車蓋的形狀，像用模具壓餅乾，只是力氣大得多。",
+   "en": "Huge machines press flat metal into doors and hoods, like a mold pressing cookies but with far more force."
+  },
+  "body-welding": {
+   "zh": "機器手臂把一片片金屬在很多小點上燒熔黏住，拼成車子的骨架，像用訂書機把紙盒一角一角釘牢。",
+   "en": "Robot arms melt metal pieces together at many small spots to build the car's frame, like stapling a cardboard box corner by corner."
+  },
+  "paint-shop": {
+   "zh": "先上防鏽底漆，再一層層上色和亮面保護漆，每次都要烘乾。像指甲油要分層塗，乾了才能上下一層。",
+   "en": "First a rust-proof base, then color and a glossy protective layer, each baked. Like nail polish: one layer has to set before the next."
+  },
+  "pack-assembly": {
+   "zh": "把一組組電池排進大托盤，接好線、蓋上蓋子，再檢查會不會漏。像把很多飯盒裝箱並確認箱子密不透水。",
+   "en": "Groups of cells are placed in a big tray, wired, covered and checked for leaks, like packing many lunch boxes into a case and making sure it is watertight."
+  },
+  "edrive-assembly": {
+   "zh": "把馬達、齒輪和控制電的盒子組成一大塊，裝上車前先讓它空轉測試，聽聲音、量抖動，像樂器出廠前試音。",
+   "en": "Motor, gears and power box are joined into one unit and run before installation, listening for noise and measuring shake, like tuning an instrument before it ships."
+  },
+  "marriage-line": {
+   "zh": "車身和裝好電池馬達的底盤在這裡結合，像把鞋面黏上鞋底。對準以後，用固定的力道鎖上每顆螺絲。",
+   "en": "The body meets the chassis carrying battery and motor, like joining a shoe's upper to its sole. Once lined up, each bolt is tightened to a set force."
+  },
+  "end-of-line": {
+   "zh": "新車出廠前的健康檢查：輪子有沒有歪、燈照得對不對、看路的鏡頭準不準、煞車靈不靈。",
+   "en": "A checkup before a new car leaves: are the wheels straight, the lights aimed right, the road-watching cameras accurate and the brakes working?"
+  },
+  "charging-track": {
+   "zh": "一邊插上充電樁確認充得進電，一邊在封閉道路上實際開。像新運動鞋先充分試穿、跑幾圈。",
+   "en": "Cars are plugged in to make sure they charge, and driven on closed roads, like trying new running shoes for a few laps first."
+  }
+ },
+ "after": {
+  "zh": "走完後再點開「煞車與輪胎」和「熱管理迴路」，然後到實驗區先猜再驗證。",
+  "en": "Then open “Brakes and tires” and “Thermal loop”, and try guess-then-check in the experiment."
+ },
+ "words": [
+  "電池包",
+  "逆變器",
+  "減速比",
+  "差速器",
+  "能量回收"
+ ],
+ "basic": [
+  0,
+  1,
+  4
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "在平路定速行駛，時速從 100 提高到 120，充滿電能跑的距離會怎麼變？",
+    "en": "Cruising on a flat road, you go from 100 to 120 km/h. What happens to the distance a full charge covers?"
+   },
+   "options": [
+    {
+     "zh": "幾乎一樣遠",
+     "en": "About the same"
+    },
+    {
+     "zh": "大約少兩成",
+     "en": "About 20% shorter"
+    },
+    {
+     "zh": "大約多兩成",
+     "en": "About 20% longer"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "v": 100,
+    "m": 1800,
+    "cd": 0.25,
+    "e": 70,
+    "ac": 1
+   },
+   "to": {
+    "v": 120,
+    "m": 1800,
+    "cd": 0.25,
+    "e": 70,
+    "ac": 1
+   },
+   "change": {
+    "zh": "車速 100 → 120 km/h",
+    "en": "Speed 100 → 120 km/h"
+   },
+   "watch": 0,
+   "expect": [
+    0.78,
+    0.84
+   ],
+   "why": {
+    "zh": "空氣阻力大約隨車速的平方增加，每一公里要花更多能量推開空氣。跑得快讓空調等用電的時間縮短一些，但抵不過多出來的風阻。",
+    "en": "Air drag grows roughly with the square of speed, so each kilometer takes more energy. Arriving sooner saves a little on accessories, but far less than the extra drag costs."
+   },
+   "seen": {
+    "zh": "估計續航：452 km → 366 km",
+    "en": "Estimated range: 452 km → 366 km"
+   }
+  },
+  {
+   "q": {
+    "zh": "時速維持 100，車重從 1,800 公斤加到 2,150 公斤（多約兩成），續航會怎麼變？",
+    "en": "Holding 100 km/h, the car goes from 1,800 kg to 2,150 kg, about 20% heavier. What happens to range?"
+   },
+   "options": [
+    {
+     "zh": "只少不到一成",
+     "en": "Less than 10% shorter"
+    },
+    {
+     "zh": "大約少兩成多",
+     "en": "A bit over 20% shorter"
+    },
+    {
+     "zh": "大約少了四成",
+     "en": "About 40% shorter"
+    }
+   ],
+   "answer": 0,
+   "from": {
+    "v": 100,
+    "m": 1800,
+    "cd": 0.25,
+    "e": 70,
+    "ac": 1
+   },
+   "to": {
+    "v": 100,
+    "m": 2150,
+    "cd": 0.25,
+    "e": 70,
+    "ac": 1
+   },
+   "change": {
+    "zh": "車重 1,800 → 2,150 kg",
+    "en": "Mass 1,800 → 2,150 kg"
+   },
+   "watch": 0,
+   "expect": [
+    0.91,
+    0.95
+   ],
+   "why": {
+    "zh": "在這個模型裡，車重只影響滾動阻力；時速 100 時空氣阻力占比更大，而它和車重無關。上坡或走走停停時，車重的影響會比較大。",
+    "en": "In this model, mass changes only rolling resistance. At 100 km/h air drag is the larger part, and it ignores mass. Weight matters more on hills and in stop-and-go traffic."
+   },
+   "seen": {
+    "zh": "估計續航：452 km → 422 km",
+    "en": "Estimated range: 452 km → 422 km"
+   }
+  },
+  {
+   "q": {
+    "zh": "在市區以時速 40 定速，冷暖氣等車上用電從 1 kW 開到 4 kW，續航會怎麼變？",
+    "en": "At a steady 40 km/h in town, accessory power rises from 1 kW to 4 kW. What happens to range?"
+   },
+   "options": [
+    {
+     "zh": "大約少一成以內",
+     "en": "Under 10% shorter"
+    },
+    {
+     "zh": "大約少兩成左右",
+     "en": "Around 20% shorter"
+    },
+    {
+     "zh": "大約少超過四成",
+     "en": "Over 40% shorter"
+    }
+   ],
+   "answer": 2,
+   "from": {
+    "v": 40,
+    "m": 1800,
+    "cd": 0.25,
+    "e": 70,
+    "ac": 1
+   },
+   "to": {
+    "v": 40,
+    "m": 1800,
+    "cd": 0.25,
+    "e": 70,
+    "ac": 4
+   },
+   "change": {
+    "zh": "附屬用電 1 → 4 kW（車速固定 40）",
+    "en": "Accessory power 1 → 4 kW (speed held at 40)"
+   },
+   "watch": 0,
+   "expect": [
+    0.53,
+    0.6
+   ],
+   "why": {
+    "zh": "低速時推車本身需要的功率很小，走同樣距離花的時間又久，空調一直在用電，所以它占的比例很大。車速越快，同樣的空調功率影響反而較小。",
+    "en": "At low speed, moving the car takes little power, and each kilometer takes longer, so the climate system becomes a large share. At higher speed the same load matters less."
+   },
+   "seen": {
+    "zh": "估計續航：724 km → 408 km",
+    "en": "Estimated range: 724 km → 408 km"
+   }
+  }
+ ],
+ "review": [
+  "inverter",
+  "reduction-gear",
+  "differential",
+  "brake-wheel",
+  "stator",
+  "rotor",
+  "battery-pack",
+  "thermal-loop",
+  "suspension",
+  "obc-dcdc"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "有能量回收，電動車就用不到摩擦煞車了。",
+    "en": "With regeneration, an electric car no longer needs friction brakes."
+   },
+   "fact": {
+    "zh": "急煞或車上存不下電時，仍要靠摩擦煞車。回收讓煞車磨耗變少，並沒有取代它。",
+    "en": "Hard stops, or times when the car cannot store more, still need friction brakes. Regeneration reduces wear but does not replace them."
+   },
+   "src": [
+    "b13",
+    "b2"
+   ]
+  },
+  {
+   "say": {
+    "zh": "撞壞的電動車只要火撲滅了，就沒有危險了。",
+    "en": "Once the fire is out, a damaged electric car is safe."
+   },
+   "fact": {
+    "zh": "受損的鋰電池可能還存著電，有觸電與復燃風險。應下車遠離、撥打 119 並說明是電動車，交給專業人員處理。",
+    "en": "A damaged lithium-ion battery may still hold energy and can shock or reignite. Get out, stay clear, call emergency services, say it is an electric vehicle and leave it to professionals."
+   },
+   "src": [
+    "b26",
+    "b27"
+   ]
+  },
+  {
+   "say": {
+    "zh": "電動車的馬達轉一圈，車輪就跟著轉一圈。",
+    "en": "One turn of the motor means one turn of the wheels."
+   },
+   "fact": {
+    "zh": "常見的電驅讓高轉速馬達經過減速齒輪，大約轉十圈車輪才轉一圈，用轉速換取扭力。",
+    "en": "Common electric drive units run a fast motor through reduction gears, about ten motor turns per wheel turn, trading speed for torque."
+   },
+   "src": [
+    "b6"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "住在寒冷地區的人選電動車，除了看型錄上的續航，還該注意什麼？",
+    "en": "In a cold region, what should an EV buyer check besides the listed range?"
+   },
+   "hint": {
+    "zh": "看「熱管理迴路」的低溫數據，再到實驗把車上用電調高、車速調低，比較影響。",
+    "en": "Use the cold-weather figures on the thermal loop, then raise accessory power and lower speed in the experiment."
+   },
+   "src": [
+    "b11"
+   ]
+  },
+  {
+   "q": {
+    "zh": "想讓同一顆電池跑更遠，你會改車重、車身外形，還是開車方式？各要付出什麼代價？",
+    "en": "To go farther on the same battery, would you change weight, body shape or driving habits? At what cost?"
+   },
+   "hint": {
+    "zh": "實驗一次只動一個滑桿，比較每百公里耗電；外形牽涉空間與造型，車重牽涉座位與載貨。",
+    "en": "Move one slider at a time and compare use per 100 km. Shape affects space and styling; weight affects seats and cargo."
+   },
+   "src": [
+    "b15",
+    "b16",
+    "a55"
+   ]
+  },
+  {
+   "q": {
+    "zh": "公共充電樁的功率是不是越大越好？",
+    "en": "Is a more powerful public charger always better?"
+   },
+   "hint": {
+    "zh": "能充多快還要看車種和電量。看「充電場與試車道」的功率範圍，再想成本與停留時間。",
+    "en": "Charging speed also depends on the car and its charge level. Look at the power ranges, then weigh cost against waiting time."
+   },
+   "src": [
+    "b24"
+   ]
+  }
+ ]
+}

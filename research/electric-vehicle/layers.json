@@ -1,0 +1,1231 @@
+{
+ "title": {
+  "zh": "電動車館",
+  "en": "Electric Vehicles"
+ },
+ "tagline": {
+  "zh": "電池裡的電，怎麼變成輪子的力氣",
+  "en": "How battery power ends up turning the wheels"
+ },
+ "intro": {
+  "zh": "電動車的主線是能量流：電池送出直流電，逆變器轉成三相交流電，馬達轉動後經減速齒輪與差速器帶動車輪；煞車時馬達反過來發電，把部分能量存回電池。本館依這條路線分成七層，介紹零件與相關公司。部分公司做的是燃油車也會用到的一般汽車零件。內容僅供認識產業，不構成任何投資建議。",
+  "en": "An electric car is best understood by following the energy. The battery supplies DC, the inverter turns it into three-phase AC, and the motor drives the wheels through reduction gears and a differential. When braking, the motor generates power and returns part of it to the battery. This pavilion follows that path in seven layers. Some companies listed make general auto parts also used in gasoline cars. It is educational and not investment advice."
+ },
+ "layers": [
+  {
+   "id": "battery",
+   "name": {
+    "zh": "電池材料與電池包",
+    "en": "Battery materials and packs"
+   },
+   "summary": {
+    "zh": "電池包是電動車的能量來源。從正負極材料做成電芯，再把電芯組成模組與電池包，並加上電池管理、散熱與保護外殼。",
+    "en": "The battery pack is the car's energy store. Electrode materials become cells, and cells are assembled into modules and packs with battery management, cooling and a protective enclosure."
+   },
+   "segments": [
+    {
+     "id": "cathode-anode",
+     "name": {
+      "zh": "正負極材料",
+      "en": "Cathode and anode materials"
+     },
+     "note": {
+      "zh": "正極與負極材料決定電芯能存多少電、充放電多快，以及能用多久。",
+      "en": "Cathode and anode materials shape how much charge a cell holds, how fast it charges and discharges and how long it lasts."
+     },
+     "companies": [
+      {
+       "id": "5227",
+       "role": {
+        "zh": "生產磷酸鋰鐵與磷酸鐵錳鋰正極材料",
+        "en": "Makes lithium iron phosphate and lithium manganese iron phosphate cathode materials"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "1723",
+       "role": {
+        "zh": "以煤焦油瀝青製成介相石墨碳微球，作鋰電池負極",
+        "en": "Turns coal-tar pitch into graphitized mesocarbon microbeads for lithium-ion battery anodes"
+       },
+       "src": [
+        "a2"
+       ]
+      },
+      {
+       "id": "4739",
+       "role": {
+        "zh": "供應鋰電池正極前驅物原料與電池級硫酸鎳",
+        "en": "Supplies raw materials for cathode precursors, including battery-grade nickel sulfate"
+       },
+       "src": [
+        "a3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cell-pack",
+     "name": {
+      "zh": "電芯與電池包",
+      "en": "Cells and packs"
+     },
+     "note": {
+      "zh": "電芯是最小的儲電單位；多個電芯串並聯成模組或電池包，再由電池管理系統監看電壓與溫度。",
+      "en": "A cell is the smallest storage unit. Cells are wired in series and parallel into modules or packs, and a battery management system monitors voltage and temperature."
+     },
+     "companies": [
+      {
+       "id": "300750.SZ",
+       "role": {
+        "zh": "生產乘用電動車電池，並提供電池管理技術",
+        "en": "Makes passenger EV batteries and offers battery management technology"
+       },
+       "src": [
+        "a4"
+       ]
+      },
+      {
+       "id": "373220.KS",
+       "role": {
+        "zh": "供應乘用電動車使用的鋰電池",
+        "en": "Supplies lithium-ion batteries for passenger electric vehicles"
+       },
+       "src": [
+        "a5"
+       ]
+      },
+      {
+       "id": "6752.T",
+       "role": {
+        "zh": "旗下 Panasonic Energy 生產電動車圓柱鋰電池",
+        "en": "Its Panasonic Energy business makes cylindrical lithium-ion cells for electric vehicles"
+       },
+       "src": [
+        "a6"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "power-semi",
+   "name": {
+    "zh": "功率半導體",
+    "en": "Power semiconductors"
+   },
+   "summary": {
+    "zh": "功率半導體負責高電壓、大電流的開關。逆變器靠它把電池的直流電變成馬達用的三相交流電，車載充電器與直流轉換器也用得到。",
+    "en": "Power semiconductors switch high voltages and large currents. The inverter uses them to turn battery DC into three-phase AC for the motor, and onboard chargers and DC-DC converters rely on them too."
+   },
+   "segments": [
+    {
+     "id": "sic-device",
+     "name": {
+      "zh": "碳化矽晶圓與元件",
+      "en": "SiC wafers and devices"
+     },
+     "note": {
+      "zh": "碳化矽是一種耐高壓、耐高溫的半導體材料。這一段包含磊晶晶圓、晶圓代工與元件供應。",
+      "en": "Silicon carbide (SiC) is a semiconductor material that withstands high voltage and temperature. This segment covers epitaxial wafers, foundry work and device supply."
+     },
+     "companies": [
+      {
+       "id": "3707",
+       "role": {
+        "zh": "提供 4 吋與 6 吋碳化矽元件晶圓代工",
+        "en": "Offers 4-inch and 6-inch wafer foundry services for silicon carbide devices"
+       },
+       "src": [
+        "a7"
+       ]
+      },
+      {
+       "id": "3016",
+       "role": {
+        "zh": "生產矽、碳化矽與氮化鎵磊晶晶圓",
+        "en": "Makes silicon, silicon carbide and gallium nitride epitaxial wafers"
+       },
+       "src": [
+        "a8"
+       ]
+      },
+      {
+       "id": "WOLF",
+       "role": {
+        "zh": "供應電動車動力與充電用的碳化矽功率元件",
+        "en": "Supplies silicon carbide power devices for EV powertrains and charging"
+       },
+       "src": [
+        "a9"
+       ]
+      },
+      {
+       "id": "STM",
+       "role": {
+        "zh": "供應電動車用碳化矽電晶體、二極體與控制晶片",
+        "en": "Supplies SiC transistors, diodes and control chips for electric vehicles"
+       },
+       "src": [
+        "a10"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "power-module",
+     "name": {
+      "zh": "功率模組與車用元件",
+      "en": "Power modules and automotive devices"
+     },
+     "note": {
+      "zh": "把多顆功率晶片封裝成模組，或做成單顆二極體、電晶體，裝在逆變器、充電器與各種車用電路上。",
+      "en": "Power chips are packaged into modules, or sold as individual diodes and transistors, for inverters, chargers and other vehicle circuits."
+     },
+     "companies": [
+      {
+       "id": "8255",
+       "role": {
+        "zh": "生產車用二極體，以及電動車用矽與碳化矽功率模組",
+        "en": "Makes automotive diodes and silicon and SiC power modules for electric vehicles"
+       },
+       "src": [
+        "a11"
+       ]
+      },
+      {
+       "id": "2481",
+       "role": {
+        "zh": "供應車用功率電晶體與二極體，應用含車載充電器",
+        "en": "Supplies automotive power transistors and diodes used in onboard chargers, among other things"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "5425",
+       "role": {
+        "zh": "供應車用功率電晶體、穩壓晶片與二極體",
+        "en": "Supplies automotive MOSFETs, voltage regulators and diodes"
+       },
+       "src": [
+        "a13"
+       ]
+      },
+      {
+       "id": "IFX.DE",
+       "role": {
+        "zh": "供應牽引逆變器用的 HybridPACK 功率模組",
+        "en": "Supplies HybridPACK power modules for traction inverters"
+       },
+       "src": [
+        "a14"
+       ]
+      },
+      {
+       "id": "ON",
+       "role": {
+        "zh": "提供電動與油電動力系統的功率與控制晶片",
+        "en": "Provides power and control chips for electric and hybrid powertrains"
+       },
+       "src": [
+        "a15"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "motor-drive",
+   "name": {
+    "zh": "馬達與傳動",
+    "en": "Motors and driveline"
+   },
+   "summary": {
+    "zh": "馬達把電能變成轉動的力，再經減速齒輪、差速器與半軸傳到車輪。不少車款把馬達、逆變器與減速器整合成一個電驅總成。",
+    "en": "The motor turns electricity into torque, which passes through reduction gears, a differential and half-shafts to the wheels. Many cars combine motor, inverter and reducer into one drive unit."
+   },
+   "segments": [
+    {
+     "id": "traction-motor",
+     "name": {
+      "zh": "牽引馬達",
+      "en": "Traction motors"
+     },
+     "note": {
+      "zh": "驅動車輛的馬達，主要由固定的定子與旋轉的轉子組成。",
+      "en": "The motor that drives the car, built mainly from a stationary stator and a rotating rotor."
+     },
+     "companies": [
+      {
+       "id": "4590",
+       "role": {
+        "zh": "開發電動汽車、機車與巴士使用的馬達",
+        "en": "Develops motors for electric cars, motorcycles and buses"
+       },
+       "src": [
+        "a16"
+       ]
+      },
+      {
+       "id": "1504",
+       "role": {
+        "zh": "提供商用電動車馬達、驅動器與齒輪箱整合電驅",
+        "en": "Offers integrated motor, drive and gearbox systems for electric commercial vehicles"
+       },
+       "src": [
+        "a17"
+       ]
+      },
+      {
+       "id": "6594.T",
+       "role": {
+        "zh": "生產整合馬達、逆變器與減速器的電驅總成",
+        "en": "Makes E-Axle units that combine motor, inverter and reducer"
+       },
+       "src": [
+        "a18"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gear-driveline",
+     "name": {
+      "zh": "齒輪、傳動軸與電驅模組",
+      "en": "Gears, shafts and drive modules"
+     },
+     "note": {
+      "zh": "減速齒輪把馬達的高轉速換成較大的扭力；差速器讓左右輪在轉彎時可以轉得不一樣快。一般車用傳動零件廠也列在這裡。",
+      "en": "Reduction gears trade the motor's high speed for more torque, and the differential lets the two wheels turn at different speeds in corners. General automotive driveline suppliers are listed here too."
+     },
+     "companies": [
+      {
+       "id": "BWA",
+       "role": {
+        "zh": "供應油電與純電車用的整合式電驅模組",
+        "en": "Supplies integrated drive modules for hybrid and electric vehicles"
+       },
+       "src": [
+        "a19"
+       ]
+      },
+      {
+       "id": "SHA0.DE",
+       "role": {
+        "zh": "供應電驅軸、控制單元等電動化傳動系統",
+        "en": "Supplies electric axles, control units and other electrified drivetrain systems"
+       },
+       "src": [
+        "a20"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "charging-connect",
+   "name": {
+    "zh": "電控、充電與高壓連接",
+    "en": "Power electronics, charging and high-voltage links"
+   },
+   "summary": {
+    "zh": "電能要經過轉換與連接才能使用。車上有車載充電器、直流轉換器與高壓線束，車外有交流與直流充電設備。",
+    "en": "Electric power has to be converted and routed. The car carries an onboard charger, DC-DC converter and high-voltage harnesses, while AC and DC charging equipment sits outside it."
+   },
+   "segments": [
+    {
+     "id": "onboard-charger",
+     "name": {
+      "zh": "車載充電與電力轉換",
+      "en": "Onboard charging and power conversion"
+     },
+     "note": {
+      "zh": "車載充電器把交流電轉成直流電充進電池；直流轉換器把高壓降成車上低壓電器用的電壓。",
+      "en": "The onboard charger converts AC to DC to charge the battery, and the DC-DC converter steps high voltage down for low-voltage equipment."
+     },
+     "companies": [
+      {
+       "id": "2308",
+       "role": {
+        "zh": "供應車載充電器、直流轉換器與牽引逆變器",
+        "en": "Supplies onboard chargers, DC-DC converters and traction inverters"
+       },
+       "src": [
+        "a21"
+       ]
+      },
+      {
+       "id": "6282",
+       "role": {
+        "zh": "供應支援 400 至 800 伏特架構的車載充電方案",
+        "en": "Offers onboard charging solutions for 400 V and 800 V power architectures"
+       },
+       "src": [
+        "a22"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "charger",
+     "name": {
+      "zh": "充電設備與充電槍",
+      "en": "Charging equipment and connectors"
+     },
+     "note": {
+      "zh": "充電樁、充電槍與車端充電座。交流慢充靠車載充電器轉換，直流快充由充電樁直接送直流電。",
+      "en": "Chargers, charging guns and vehicle sockets. With AC charging the onboard charger does the conversion, while DC fast chargers feed direct current themselves."
+     },
+     "companies": [
+      {
+       "id": "2457",
+       "role": {
+        "zh": "透過子公司馳諾瓦提供電動車充電解決方案",
+        "en": "Provides EV charging solutions through its subsidiary Zerova"
+       },
+       "src": [
+        "a23"
+       ]
+      },
+      {
+       "id": "3003",
+       "role": {
+        "zh": "製造電動車交直流充電槍與車端充電座",
+        "en": "Makes AC and DC charging guns and vehicle charging sockets"
+       },
+       "src": [
+        "a24"
+       ]
+      },
+      {
+       "id": "1519",
+       "role": {
+        "zh": "提供電動車充電設備與充電方案",
+        "en": "Provides EV charging equipment and charging solutions"
+       },
+       "src": [
+        "a25",
+        "a47"
+       ]
+      },
+      {
+       "id": "abb-emobility",
+       "role": {
+        "zh": "供應小客車與商用車使用的充電設備",
+        "en": "Supplies charging equipment for passenger and commercial vehicles"
+       },
+       "src": [
+        "a26"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "connector-harness",
+     "name": {
+      "zh": "高壓連接器與線束",
+      "en": "High-voltage connectors and harnesses"
+     },
+     "note": {
+      "zh": "高壓線、匯流排與連接器把電池、逆變器、充電器等部件接起來，必須兼顧絕緣、耐熱與振動。",
+      "en": "High-voltage cables, busbars and connectors link the battery, inverter and charger, and must cope with insulation, heat and vibration demands."
+     },
+     "companies": [
+      {
+       "id": "3665",
+       "role": {
+        "zh": "供應車用線束、電動車匯流排與充電相關產品",
+        "en": "Supplies automotive wire harnesses, EV busbars and charging products"
+       },
+       "src": [
+        "a27"
+       ]
+      },
+      {
+       "id": "6279",
+       "role": {
+        "zh": "開發電動車高壓連接器與車用智慧配電模組",
+        "en": "Develops high-voltage EV connectors and smart automotive power distribution modules"
+       },
+       "src": [
+        "a28"
+       ]
+      },
+      {
+       "id": "TEL",
+       "role": {
+        "zh": "供應油電與電動車的高壓連接方案",
+        "en": "Supplies high-voltage connectivity for hybrid and electric vehicles"
+       },
+       "src": [
+        "a29"
+       ]
+      },
+      {
+       "id": "APTV",
+       "role": {
+        "zh": "供應車端高壓充電插座，含液冷散熱設計",
+        "en": "Supplies high-voltage charging inlets, including liquid-cooled designs"
+       },
+       "src": [
+        "a30"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "auto-electronics",
+   "name": {
+    "zh": "車用電子與感測",
+    "en": "Automotive electronics and sensing"
+   },
+   "summary": {
+    "zh": "雷達、鏡頭、車燈與各種控制器讓車輛看得到周圍、照得亮路面並管理用電。許多產品燃油車與電動車都會使用。",
+    "en": "Radar, cameras, lamps and controllers let a car sense its surroundings, light the road and manage power. Many of these products are used in gasoline and electric cars alike."
+   },
+   "segments": [
+    {
+     "id": "adas-sensor",
+     "name": {
+      "zh": "駕駛輔助與感測",
+      "en": "Driver assistance and sensing"
+     },
+     "note": {
+      "zh": "鏡頭、雷達、超音波感測器與胎壓偵測器，以及處理這些訊號的系統。多數不限電動車使用。",
+      "en": "Cameras, radar, ultrasonic and tire pressure sensors, plus the systems that process their signals. Most are not specific to electric vehicles."
+     },
+     "companies": [
+      {
+       "id": "MBLY",
+       "role": {
+        "zh": "開發以鏡頭為主的駕駛輔助系統與車用晶片",
+        "en": "Develops camera-centric driver assistance systems and automotive chips"
+       },
+       "src": [
+        "a31"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "lighting-control",
+     "name": {
+      "zh": "車燈與電子控制",
+      "en": "Lighting and electronic control"
+     },
+     "note": {
+      "zh": "車燈總成與車身電子控制單元。車燈燃油車與電動車都要用，控制單元則包含電池管理與配電等類別。",
+      "en": "Lamp assemblies and electronic control units. Both gasoline and electric cars need lamps, and control units include battery management and power distribution."
+     },
+     "companies": [
+      {
+       "id": "1533",
+       "role": {
+        "zh": "開發電動車用電池管理系統與配電單元",
+        "en": "Develops battery management systems and power distribution units for electric vehicles"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "FR.PA",
+       "role": {
+        "zh": "開發汽車照明系統與車燈技術",
+        "en": "Develops automotive lighting systems and lamp technology"
+       },
+       "src": [
+        "a33"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "body-chassis",
+   "name": {
+    "zh": "車身、底盤與熱管理",
+    "en": "Body, chassis and thermal"
+   },
+   "summary": {
+    "zh": "車身與底盤承載電池和乘員，輪胎是車與路面唯一的接觸面。熱管理讓電池、馬達、電力電子與座艙維持在合適溫度。",
+    "en": "The body and chassis carry the battery and occupants, and tires are the only contact with the road. Thermal management keeps the battery, motor, power electronics and cabin at suitable temperatures."
+   },
+   "segments": [
+    {
+     "id": "body-part",
+     "name": {
+      "zh": "車身與底盤零件",
+      "en": "Body and chassis parts"
+     },
+     "note": {
+      "zh": "保險桿、鈑金件、車架與精密加工件等。這些多是一般汽車零件，本館依公司公開的產品介紹。",
+      "en": "Bumpers, stamped panels, frames and machined parts. Most are general automotive parts, described here by the products each company lists."
+     },
+     "companies": [
+      {
+       "id": "1319",
+       "role": {
+        "zh": "生產汽車塑膠件、鈑金件與風扇部品",
+        "en": "Makes automotive plastic parts, sheet metal parts and fan components"
+       },
+       "src": [
+        "a34"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "wheel-tire",
+     "name": {
+      "zh": "輪圈與輪胎",
+      "en": "Wheels and tires"
+     },
+     "note": {
+      "zh": "輪圈與輪胎影響重量、滾動阻力、噪音與抓地力，進而影響耗電。",
+      "en": "Wheels and tires affect weight, rolling resistance, noise and grip, and therefore energy use."
+     },
+     "companies": [
+      {
+       "id": "1563",
+       "role": {
+        "zh": "生產鍛造鋁合金輪圈，供應車款包含電動車",
+        "en": "Makes forged aluminum wheels for vehicles including electric cars"
+       },
+       "src": [
+        "a35"
+       ]
+      },
+      {
+       "id": "ML.PA",
+       "role": {
+        "zh": "供應適用電動車、兼顧續航噪音與磨耗的輪胎",
+        "en": "Supplies tires for electric vehicles that address range, noise and wear"
+       },
+       "src": [
+        "a36"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "thermal",
+     "name": {
+      "zh": "熱管理與散熱",
+      "en": "Thermal management"
+     },
+     "note": {
+      "zh": "冷卻板、水泵、散熱器與熱泵，把多餘熱量帶走，低溫時也替電池與座艙加熱。",
+      "en": "Cold plates, pumps, radiators and heat pumps carry excess heat away and warm the battery and cabin when it is cold."
+     },
+     "companies": [
+      {
+       "id": "2241",
+       "role": {
+        "zh": "製造車用逆變器功率模組的散熱底板",
+        "en": "Makes cooling base plates for automotive inverter power modules"
+       },
+       "src": [
+        "a37"
+       ]
+      },
+      {
+       "id": "018880.KS",
+       "role": {
+        "zh": "供應電動車熱泵系統與熱管理模組",
+        "en": "Supplies heat pump systems and thermal management modules for electric vehicles"
+       },
+       "src": [
+        "a38"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vehicle-service",
+   "name": {
+    "zh": "整車、代工與充電服務",
+    "en": "Vehicles, contract build and charging services"
+   },
+   "summary": {
+    "zh": "整車廠把電池、電驅、電子與車身整合成車；有些公司替品牌設計或製造車輛；充電營運商則建置並管理充電站。",
+    "en": "Carmakers integrate battery, drive unit, electronics and body into a vehicle. Some companies design or build cars for other brands, and charging operators install and run charging sites."
+   },
+   "segments": [
+    {
+     "id": "vehicle-oem",
+     "name": {
+      "zh": "整車廠",
+      "en": "Vehicle makers"
+     },
+     "note": {
+      "zh": "以自有品牌開發、生產或銷售車輛的公司。本館不比較各家車款。",
+      "en": "Companies that develop, build or sell vehicles under their own brands. This pavilion does not compare models."
+     },
+     "companies": [
+      {
+       "id": "2258",
+       "role": {
+        "zh": "開發並推出自有品牌 FOXTRON 電動車",
+        "en": "Develops and launches electric vehicles under its own FOXTRON brand"
+       },
+       "src": [
+        "a39"
+       ]
+      },
+      {
+       "id": "2204",
+       "role": {
+        "zh": "生產 3.5 噸電動商用車 ET35",
+        "en": "Builds the ET35, a 3.5-tonne electric commercial vehicle"
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "TSLA",
+       "role": {
+        "zh": "設計、生產並銷售純電動車",
+        "en": "Designs, manufactures and sells fully electric vehicles"
+       },
+       "src": [
+        "a42"
+       ]
+      },
+      {
+       "id": "1211.HK",
+       "role": {
+        "zh": "生產新能源車，並自行開發刀片電池",
+        "en": "Makes new energy vehicles and develops its own Blade Battery"
+       },
+       "src": [
+        "a43"
+       ]
+      },
+      {
+       "id": "005380.KS",
+       "role": {
+        "zh": "以 E-GMP 純電專用平台開發電動車",
+        "en": "Develops electric vehicles on the dedicated E-GMP platform"
+       },
+       "src": [
+        "a44"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "contract-maker",
+     "name": {
+      "zh": "設計與委託製造",
+      "en": "Design and contract manufacturing"
+     },
+     "note": {
+      "zh": "提供車輛平台、設計或組裝服務，讓品牌業者不必全部自己做。",
+      "en": "Firms that provide vehicle platforms, design or assembly so that brand owners need not do everything themselves."
+     },
+     "companies": [
+      {
+       "id": "2317",
+       "role": {
+        "zh": "把電動車列為新興產業，並推動 MIH 開放聯盟",
+        "en": "Treats EVs as an emerging business and promotes the MIH open EV alliance"
+       },
+       "src": [
+        "a45"
+       ]
+      },
+      {
+       "id": "2258",
+       "role": {
+        "zh": "以委託設計製造模式為車廠開發電動車",
+        "en": "Develops electric vehicles for other carmakers under a contract design and manufacturing model"
+       },
+       "src": [
+        "a40",
+        "a39"
+       ]
+      },
+      {
+       "id": "MGA",
+       "role": {
+        "zh": "提供整車委託製造，可生產電動車款",
+        "en": "Offers contract vehicle manufacturing, including for electric powertrains"
+       },
+       "src": [
+        "a46"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "charging-network",
+     "name": {
+      "zh": "充電營運",
+      "en": "Charging networks"
+     },
+     "note": {
+      "zh": "營運商挑選地點、安裝充電樁、處理付款與維修。車主實際使用的是這一層的服務。",
+      "en": "Operators choose sites, install chargers and handle payment and maintenance. This is the service drivers actually use."
+     },
+     "companies": [
+      {
+       "id": "1519",
+       "role": {
+        "zh": "旗下華城電能以 EVALUE 品牌營運充電站",
+        "en": "Runs charging sites under the EVALUE brand through Fortune Electric's charging unit"
+       },
+       "src": [
+        "a47",
+        "a25"
+       ]
+      },
+      {
+       "id": "1513",
+       "role": {
+        "zh": "以 iCharging 品牌經營電動車充電站服務",
+        "en": "Operates EV charging sites under the iCharging brand"
+       },
+       "src": [
+        "a48"
+       ]
+      },
+      {
+       "id": "1101",
+       "role": {
+        "zh": "子公司 Atlante 在南歐建置電動車快充網路",
+        "en": "Its subsidiary Atlante builds a fast-charging network in Southern Europe"
+       },
+       "src": [
+        "a49",
+        "a50"
+       ]
+      },
+      {
+       "id": "TSLA",
+       "role": {
+        "zh": "經營 Supercharger 高速充電網路",
+        "en": "Operates the Supercharger fast-charging network"
+       },
+       "src": [
+        "a42"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "新車裡有多少是電動車",
+    "en": "How many new cars are electric"
+   },
+   "text": {
+    "zh": "Our World in Data 整理的數據顯示，2025 年全球賣出的新車約每四輛有一輛是電動車，這裡的電動車包含純電與插電式油電。查看時要先分清楚統計有沒有算入插電式油電。",
+    "en": "Our World in Data reports that about one in four new cars sold worldwide in 2025 was electric, counting both battery-electric and plug-in hybrid cars. When comparing figures, check whether plug-in hybrids are included."
+   },
+   "src": [
+    "a51"
+   ]
+  },
+  {
+   "title": {
+    "zh": "臺灣的公共充電槍與車樁比",
+    "en": "Public chargers per electric car in Taiwan"
+   },
+   "text": {
+    "zh": "交通部公布，截至 2026 年 7 月底全國公共充電樁 16,280 槍，電動小客車登記 149,322 輛，平均約 9.2 輛車一槍。快充與慢充的數量不同，可分開看。",
+    "en": "Taiwan's transport ministry reported 16,280 public charging connectors and 149,322 registered electric passenger cars as of the end of July 2026, about 9.2 cars per connector. Fast and slow chargers are worth counting separately."
+   },
+   "src": [
+    "a52"
+   ]
+  },
+  {
+   "title": {
+    "zh": "展示車窗上的能源效率標示",
+    "en": "The efficiency label on showroom cars"
+   },
+   "text": {
+    "zh": "臺灣規定展示或銷售處的電動小客車要在前擋風玻璃張貼能源效率標示，內容包含年耗電量、能源效率值與純電行程（法規 2025 年 1 月 2 日修正版）。比較時留意採用的測試方法是否相同。",
+    "en": "In Taiwan, electric passenger cars on display for sale must carry a windshield label showing annual electricity use, energy efficiency and electric range (regulation as amended January 2, 2025). Check that the test method matches before comparing."
+   },
+   "src": [
+    "a53"
+   ]
+  },
+  {
+   "title": {
+    "zh": "天冷時續航變短",
+    "en": "Range drops in cold weather"
+   },
+   "text": {
+    "zh": "美國能源部 2024 年 9 月的報告指出，車內維持約 22 °C 時，受測純電車在約零下 7 °C 的續航比約 22 °C 時平均少 41%，主因是空調暖氣耗電。實際幅度隨車款與用法而不同。",
+    "en": "A US Department of Energy record from September 2024 found that, with the cabin held near 72°F, tested battery-electric cars averaged 41% less range at 20°F than at 72°F, mainly because of heating power. Results vary by vehicle and use."
+   },
+   "src": [
+    "a54"
+   ]
+  },
+  {
+   "title": {
+    "zh": "電能有多少用在推動車子",
+    "en": "How much energy moves the car"
+   },
+   "text": {
+    "zh": "美國環保署的說明（2026 年 12 月查閱）指出，電動車把電池與動能回收取得能量的約 87% 至 91% 用來推動車輛，汽油車約為 16% 至 25%。這不含發電與充電過程的損失。",
+    "en": "The US EPA (accessed December 2026) states that electric vehicles use about 87% to 91% of the energy from the battery and regenerative braking to move the car, versus about 16% to 25% for gasoline cars. Power generation and charging losses are separate."
+   },
+   "src": [
+    "a55"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "磷酸系正極材料",
+   "publisher": "立凱電能 Aleees",
+   "url": "https://www.aleees.com/zh/",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "綠色事業：鋰離子電池負極材料",
+   "publisher": "中鋼碳素化學",
+   "url": "https://www.cscc.com.tw/green.htm",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "動力電池材料",
+   "publisher": "康普材料 CoreMax",
+   "url": "https://www.coremaxcorp.com/zh-tw/battery-materials",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "Passenger EV solutions",
+   "publisher": "CATL",
+   "url": "https://www.catl.com/en/solution/passengerEV/",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "Passenger EV Battery",
+   "publisher": "LG Energy Solution",
+   "url": "https://www.lgensol.com/en/business/passenger-ev",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "Our Solutions",
+   "publisher": "Panasonic Energy",
+   "url": "https://energy.na.panasonic.com/solutions",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "SiC Process",
+   "publisher": "漢磊科技 Episil",
+   "url": "https://www.episil.com/zh-tw/Product/product_view",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "磊晶產品",
+   "publisher": "嘉晶電子 Episil-Precision",
+   "url": "https://www.epi.episil.com/Default/Epitaxial_Products",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "Automotive power applications",
+   "publisher": "Wolfspeed",
+   "url": "https://www.wolfspeed.com/applications/power/automotive/",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "Electromobility (e-Mobility) solutions",
+   "publisher": "STMicroelectronics",
+   "url": "https://www.st.com/en/applications/electro-mobility.html",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "On-board charger",
+   "publisher": "朋程科技 Actron",
+   "url": "https://www.actron.com.tw/en/apply/detail/on_board_charger",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "Automotive applications",
+   "publisher": "強茂 PANJIT",
+   "url": "https://www.panjit.com.tw/en/Application/Automotive",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "Automotive",
+   "publisher": "台灣半導體 Taiwan Semiconductor",
+   "url": "https://www.taiwansemi.com/en/automotive/",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "Infineon introduces HybridPACK Drive G2",
+   "publisher": "Infineon",
+   "url": "https://www.infineon.com/technology-news/2023/infatv202304-096",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "Electric and hybrid powertrain solutions",
+   "publisher": "onsemi",
+   "url": "https://www.onsemi.com/solutions/automotive/electric-and-hybrid-powertrain",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "EV Powertrain and motors",
+   "publisher": "富田電機 Fukuta",
+   "url": "https://www.fukuta-motor.com.tw/en/index.html",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "電動載具解決方案",
+   "publisher": "東元電機 TECO",
+   "url": "https://www.teco.com.tw/zh-tw/solution/ev/",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "E-Axle, Nidec's Traction Motor System",
+   "publisher": "Nidec",
+   "url": "https://www.nidec.com/en/products/small-precision-motors/solution/solution/e-axle/",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "Electric Drive Modules",
+   "publisher": "BorgWarner",
+   "url": "https://www.borgwarner.com/technologies/electric-drive-modules",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "E-Mobility",
+   "publisher": "Schaeffler",
+   "url": "https://www.schaeffler.com/en/divisions-products/e-mobility/",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "EV Powertrain System",
+   "publisher": "台達電子 Delta",
+   "url": "https://www.deltaww.com/en-US/company/our-businesses/mobility",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "On-Board Power Electronics Solutions",
+   "publisher": "康舒科技 AcBel",
+   "url": "https://www.acbel.com/products/ev-power-charging-systems/on-board-power-electronics",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "關於飛宏",
+   "publisher": "飛宏科技 Phihong",
+   "url": "https://www.phihongtech.com/about/",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "健和興端子：電動車充電連接器",
+   "publisher": "健和興 KS Terminals",
+   "url": "https://ksterminals.com/zh-hant/",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "華城電機官網：電動車充電方案",
+   "publisher": "華城電機 Fortune Electric",
+   "url": "https://www.fortune.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "About ABB E-mobility",
+   "publisher": "ABB E-mobility",
+   "url": "https://e-mobility.abb.com/en/company/about-us",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "Automotive solutions",
+   "publisher": "貿聯 BizLink",
+   "url": "https://www.bizlinktech.com/",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "胡連精密：電動車系統",
+   "publisher": "胡連精密 Hulane",
+   "url": "https://www.hulane.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "Hybrid and electric mobility",
+   "publisher": "TE Connectivity",
+   "url": "https://www.te.com/en/industries/hybrid-electric-mobility.html",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "Charger inlets help fight the war against range anxiety",
+   "publisher": "Aptiv",
+   "url": "https://www.aptiv.com/insights/article/charger-inlets-help-fight-the-war-against-range-anxiety",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "Mobileye ADAS platforms",
+   "publisher": "Mobileye",
+   "url": "https://www.mobileye.com/products/adas/",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "Mobiletron company overview",
+   "publisher": "車王電 Mobiletron",
+   "url": "https://www.mobiletron.com/",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "Lighting",
+   "publisher": "Valeo",
+   "url": "https://www.valeo.com/en/lighting/",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "公司簡介",
+   "publisher": "東陽實業 TYG",
+   "url": "https://www.tyg.com.tw/about-us/corporate-profile/",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "Forged Wheels",
+   "publisher": "巧新科技 SAI",
+   "url": "https://www.superalloy.tw/services/forged-wheels/",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "Electric mobility",
+   "publisher": "Michelin",
+   "url": "https://www.michelin.co.uk/why-michelin/electric-mobility",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "公司介紹",
+   "publisher": "艾姆勒科技 Amulaire",
+   "url": "https://www.amulaire.com/company",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "Heat Pump Systems & Modules",
+   "publisher": "Hanon Systems",
+   "url": "https://www.hanonsystems.com/En/Solutions/heat-pump-systems-and-modules",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "鴻華先進股東會：聚焦品牌車型發展、拓展海外 CDMS 合作",
+   "publisher": "聯合新聞網 UDN",
+   "url": "https://udn.com/news/story/7240/9518928",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "Mitsubishi Motors and Foxtron Sign MOU for OEM Supply of EV",
+   "publisher": "Mitsubishi Motors（ACN Newswire 轉發）",
+   "url": "https://acnnewswire.com/press-release/english/99576/mitsubishi-motors-and-foxtron-sign-mou-for-oem-supply-of-ev",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "中華汽車 3.5 噸電動商用車 ET35 下線",
+   "publisher": "經濟日報 Economic Daily News",
+   "url": "https://money.udn.com/money/story/5635/8961373",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "Form 10-K for fiscal year 2025",
+   "publisher": "Tesla（SEC 申報）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "About BYD",
+   "publisher": "BYD",
+   "url": "https://www.byd.com/us/about-byd",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "Hyundai Motor Group to Lead Charge into Electric Era with Dedicated EV Platform E-GMP",
+   "publisher": "Hyundai Motor",
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000000812",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "集團簡介",
+   "publisher": "鴻海科技集團 Foxconn",
+   "url": "https://www.honhai.com/zh-tw/about/group-profile",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "Complete Vehicle Manufacturing",
+   "publisher": "Magna",
+   "url": "https://www.magna.com/products/complete-vehicles/complete-vehicle-manufacturing",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "EVALUE 電動車專業網站",
+   "publisher": "華城電能 EVALUE",
+   "url": "https://www.evalue.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "iCharging 公司介紹",
+   "publisher": "中興電工 iCharging",
+   "url": "https://www.icharging.com.tw/tw/about/%E5%85%AC%E5%8F%B8%E4%BB%8B%E7%B4%B9",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "台泥子公司 Atlante 佈局歐洲電能交易市場",
+   "publisher": "台泥企業團 TCC",
+   "url": "https://www.tccgroupholdings.com/news/6928244762524",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "Atlante: charging network in Southern Europe",
+   "publisher": "Atlante",
+   "url": "https://atlante.energy/",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "Tracking global data on electric vehicles",
+   "publisher": "Our World in Data",
+   "url": "https://ourworldindata.org/electric-car-sales",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "全國公共充電樁與車樁比（交通部公布數字）",
+   "publisher": "自由時報 Liberty Times",
+   "url": "https://news.ltn.com.tw/news/life/breakingnews/5574603",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "車輛容許耗用能源標準及檢查管理辦法",
+   "publisher": "全國法規資料庫",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130009",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "Program Record: Impact of Cold Ambient Temperature and Extreme Conditions on Electric Vehicles",
+   "publisher": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/sites/default/files/2024-10/Impact_of_Cold_Ambient_Temperature_on_BEV_Performance_v15_TechEditFinal_12Sep2024__0.pdf",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "Electric Vehicle Myths",
+   "publisher": "US EPA",
+   "url": "https://www.epa.gov/greenvehicles/electric-vehicle-myths",
+   "checked": "2026-12-27"
+  }
+ }
+}

@@ -19,7 +19,11 @@
 ## 第 7 批：食品飲料、電動車（2026-12-27）
 - **食品飲料**：已上線。66 家公司（台股 42）、18 個零件、100 個來源。瓶子、星輪、充填轉盤、旋蓋頭全部由 `src/three/pavilions/food-beverage/line.ts` 的單一相位推導，改輪子位置或瓶位數只改該檔的 `SPEC`，測試會檢查外切、反向、不重疊與瓶子落在凹槽。
 - 實驗第 5 個讀數「風味受的熱」用 C100（100 °C、z＝33 °C），來源是食品研究的一般品質指標，不是茶的實測。
-- 要回頭更新：三商家購分割後更名（基準日暫定 2027-01-01）、超秦預定 2027-01-08 上市（目前標興櫃）、Tate & Lyle 併購預計 2027 年下半年完成；其餘存疑見 `research/food-beverage/verify.md`。
+- **電動車**：已上線。70 家公司（台股 49）、18 個零件、112 個來源。齒數、中心距、減速比與車速循環都在 `src/three/pavilions/electric-vehicle/geom.ts`，轉動件一律由車輪角推導。`bits.tsx` 的 `Fuse` 會把靜止網格按材質合併，新增會動的子樹要標 `userData.live`，否則會停住不動。
+- 電動車實驗的電驅效率 0.85、迎風面積 2.3 m² 是本館的簡化假設，畫面有註明；Crr、Cd 有來源。
+- 共用檔修正（要補回原網站時用 cherry-pick）：`scripts/build_index.mjs` 補 4721 美琪瑪的縣市（commit 標題「fix: 補美琪瑪縣市」）；原網站沒有這家公司，可不補。
+- 要回頭更新（電動車）：尼得科被東京證交所列為特別注意標的（審查中）；其餘存疑見 `research/electric-vehicle/verify.md`。
+- 要回頭更新（食品）：三商家購分割後更名（基準日暫定 2027-01-01）、超秦預定 2027-01-08 上市（目前標興櫃）、Tate & Lyle 併購預計 2027 年下半年完成；其餘存疑見 `research/food-beverage/verify.md`。
 
 ## 內容放在哪裡
 - 館內容：`src/data/pavilions/<slug>.json`（唯一定稿）。`research/<slug>/` 裡的 `layers.json`、`learn.json`、`a.json`、`b.json`、`c.json` 都是研究原稿，**不可再合併回去**；生技館的 `merge.py` 也不要再跑。

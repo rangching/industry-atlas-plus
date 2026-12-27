@@ -1,0 +1,772 @@
+[
+ {
+  "id": "5227",
+  "name": {
+   "zh": "立凱-KY",
+   "en": "Aleees"
+  },
+  "market": "TPEX",
+  "ticker": "5227",
+  "country": "TW",
+  "url": "https://www.aleees.com"
+ },
+ {
+  "id": "1723",
+  "name": {
+   "zh": "中碳",
+   "en": "China Steel Chemical"
+  },
+  "market": "TWSE",
+  "ticker": "1723",
+  "country": "TW",
+  "url": "https://www.cscc.com.tw"
+ },
+ {
+  "id": "4739",
+  "name": {
+   "zh": "康普",
+   "en": "CoreMax"
+  },
+  "market": "TWSE",
+  "ticker": "4739",
+  "country": "TW",
+  "url": "https://www.coremaxcorp.com"
+ },
+ {
+  "id": "300750.SZ",
+  "name": {
+   "zh": "寧德時代",
+   "en": "CATL"
+  },
+  "market": "CN",
+  "ticker": "300750.SZ",
+  "country": "CN",
+  "url": "https://www.catl.com"
+ },
+ {
+  "id": "373220.KS",
+  "name": {
+   "zh": "LG新能源",
+   "en": "LG Energy Solution"
+  },
+  "market": "KR",
+  "ticker": "373220",
+  "country": "KR",
+  "url": "https://www.lgensol.com"
+ },
+ {
+  "id": "6752.T",
+  "name": {
+   "zh": "Panasonic",
+   "en": "Panasonic"
+  },
+  "market": "JP",
+  "ticker": "6752.T",
+  "country": "JP",
+  "url": "https://holdings.panasonic"
+ },
+ {
+  "id": "3707",
+  "name": {
+   "zh": "漢磊",
+   "en": "Episil Technologies"
+  },
+  "market": "TPEX",
+  "ticker": "3707",
+  "country": "TW",
+  "url": "https://www.episil.com"
+ },
+ {
+  "id": "3016",
+  "name": {
+   "zh": "嘉晶",
+   "en": "Episil-Precision"
+  },
+  "market": "TWSE",
+  "ticker": "3016",
+  "country": "TW",
+  "url": "https://www.epi.episil.com"
+ },
+ {
+  "id": "WOLF",
+  "name": {
+   "zh": "Wolfspeed",
+   "en": "Wolfspeed"
+  },
+  "market": "US",
+  "ticker": "WOLF",
+  "country": "US",
+  "url": "https://www.wolfspeed.com"
+ },
+ {
+  "id": "STM",
+  "name": {
+   "zh": "意法半導體",
+   "en": "STMicroelectronics"
+  },
+  "market": "US",
+  "ticker": "STM",
+  "country": "CH",
+  "url": "https://www.st.com"
+ },
+ {
+  "id": "8255",
+  "name": {
+   "zh": "朋程",
+   "en": "Actron Technology"
+  },
+  "market": "TPEX",
+  "ticker": "8255",
+  "country": "TW",
+  "url": "https://www.actron.com.tw"
+ },
+ {
+  "id": "2481",
+  "name": {
+   "zh": "強茂",
+   "en": "PANJIT"
+  },
+  "market": "TWSE",
+  "ticker": "2481",
+  "country": "TW",
+  "url": "https://www.panjit.com.tw"
+ },
+ {
+  "id": "5425",
+  "name": {
+   "zh": "台半",
+   "en": "Taiwan Semiconductor"
+  },
+  "market": "TPEX",
+  "ticker": "5425",
+  "country": "TW",
+  "url": "https://www.taiwansemi.com"
+ },
+ {
+  "id": "IFX.DE",
+  "name": {
+   "zh": "英飛凌",
+   "en": "Infineon"
+  },
+  "market": "EU",
+  "ticker": "IFX",
+  "country": "DE",
+  "url": "https://www.infineon.com"
+ },
+ {
+  "id": "ON",
+  "name": {
+   "zh": "安森美",
+   "en": "onsemi"
+  },
+  "market": "US",
+  "ticker": "ON",
+  "country": "US",
+  "url": "https://www.onsemi.com"
+ },
+ {
+  "id": "4590",
+  "name": {
+   "zh": "富田-創",
+   "en": "Fukuta"
+  },
+  "market": "TWSE",
+  "ticker": "4590",
+  "country": "TW",
+  "url": "https://www.fukuta-motor.com.tw"
+ },
+ {
+  "id": "1504",
+  "name": {
+   "zh": "東元",
+   "en": "TECO"
+  },
+  "market": "TWSE",
+  "ticker": "1504",
+  "country": "TW",
+  "url": "https://www.teco.com.tw"
+ },
+ {
+  "id": "6594.T",
+  "name": {
+   "zh": "尼得科",
+   "en": "Nidec"
+  },
+  "market": "JP",
+  "ticker": "6594",
+  "country": "JP",
+  "url": "https://www.nidec.com"
+ },
+ {
+  "id": "BWA",
+  "name": {
+   "zh": "BorgWarner",
+   "en": "BorgWarner"
+  },
+  "market": "US",
+  "ticker": "BWA",
+  "country": "US",
+  "url": "https://www.borgwarner.com"
+ },
+ {
+  "id": "SHA0.DE",
+  "name": {
+   "zh": "舍弗勒",
+   "en": "Schaeffler"
+  },
+  "market": "EU",
+  "ticker": "SHA0",
+  "country": "DE",
+  "url": "https://www.schaeffler.com"
+ },
+ {
+  "id": "2308",
+  "name": {
+   "zh": "台達電",
+   "en": "Delta Electronics"
+  },
+  "market": "TWSE",
+  "ticker": "2308",
+  "country": "TW",
+  "url": "https://www.deltaww.com"
+ },
+ {
+  "id": "6282",
+  "name": {
+   "zh": "康舒",
+   "en": "AcBel Polytech"
+  },
+  "market": "TWSE",
+  "ticker": "6282",
+  "country": "TW",
+  "url": "https://www.acbel.com"
+ },
+ {
+  "id": "2457",
+  "name": {
+   "zh": "飛宏",
+   "en": "Phihong"
+  },
+  "market": "TWSE",
+  "ticker": "2457",
+  "country": "TW",
+  "url": "https://www.phihongtech.com"
+ },
+ {
+  "id": "3003",
+  "name": {
+   "zh": "健和興",
+   "en": "KS Terminals"
+  },
+  "market": "TWSE",
+  "ticker": "3003",
+  "country": "TW",
+  "url": "https://ksterminals.com"
+ },
+ {
+  "id": "1519",
+  "name": {
+   "zh": "華城",
+   "en": "Fortune Electric"
+  },
+  "market": "TWSE",
+  "ticker": "1519",
+  "country": "TW",
+  "url": "https://www.fortune.com.tw"
+ },
+ {
+  "id": "abb-emobility",
+  "name": {
+   "zh": "ABB E-mobility",
+   "en": "ABB E-mobility"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "CH",
+  "url": "https://e-mobility.abb.com"
+ },
+ {
+  "id": "3665",
+  "name": {
+   "zh": "貿聯-KY",
+   "en": "BizLink"
+  },
+  "market": "TWSE",
+  "ticker": "3665",
+  "country": "TW",
+  "url": "https://www.bizlinktech.com"
+ },
+ {
+  "id": "6279",
+  "name": {
+   "zh": "胡連",
+   "en": "Hulane"
+  },
+  "market": "TPEX",
+  "ticker": "6279",
+  "country": "TW",
+  "url": "https://www.hulane.com.tw"
+ },
+ {
+  "id": "TEL",
+  "name": {
+   "zh": "TE Connectivity",
+   "en": "TE Connectivity"
+  },
+  "market": "US",
+  "ticker": "TEL",
+  "country": "IE",
+  "url": "https://www.te.com"
+ },
+ {
+  "id": "APTV",
+  "name": {
+   "zh": "Aptiv",
+   "en": "Aptiv"
+  },
+  "market": "US",
+  "ticker": "APTV",
+  "country": "CH",
+  "url": "https://www.aptiv.com"
+ },
+ {
+  "id": "MBLY",
+  "name": {
+   "zh": "Mobileye",
+   "en": "Mobileye"
+  },
+  "market": "US",
+  "ticker": "MBLY",
+  "country": "IL",
+  "url": "https://www.mobileye.com"
+ },
+ {
+  "id": "1533",
+  "name": {
+   "zh": "車王電",
+   "en": "Mobiletron"
+  },
+  "market": "TWSE",
+  "ticker": "1533",
+  "country": "TW",
+  "url": "https://www.mobiletron.com"
+ },
+ {
+  "id": "FR.PA",
+  "name": {
+   "zh": "法雷奧",
+   "en": "Valeo"
+  },
+  "market": "EU",
+  "ticker": "FR",
+  "country": "FR",
+  "url": "https://www.valeo.com"
+ },
+ {
+  "id": "1319",
+  "name": {
+   "zh": "東陽",
+   "en": "TYG"
+  },
+  "market": "TWSE",
+  "ticker": "1319",
+  "country": "TW",
+  "url": "https://www.tyg.com.tw"
+ },
+ {
+  "id": "1563",
+  "name": {
+   "zh": "巧新",
+   "en": "SuperAlloy Industrial"
+  },
+  "market": "TWSE",
+  "ticker": "1563",
+  "country": "TW",
+  "url": "https://www.superalloy.tw"
+ },
+ {
+  "id": "ML.PA",
+  "name": {
+   "zh": "米其林",
+   "en": "Michelin"
+  },
+  "market": "EU",
+  "ticker": "ML",
+  "country": "FR",
+  "url": "https://www.michelin.com"
+ },
+ {
+  "id": "2241",
+  "name": {
+   "zh": "艾姆勒",
+   "en": "Amulaire"
+  },
+  "market": "TWSE",
+  "ticker": "2241",
+  "country": "TW",
+  "url": "https://www.amulaire.com"
+ },
+ {
+  "id": "018880.KS",
+  "name": {
+   "zh": "翰昂系統",
+   "en": "Hanon Systems"
+  },
+  "market": "KR",
+  "ticker": "018880",
+  "country": "KR",
+  "url": "https://www.hanonsystems.com"
+ },
+ {
+  "id": "2258",
+  "name": {
+   "zh": "鴻華先進-創",
+   "en": "Foxtron"
+  },
+  "market": "TWSE",
+  "ticker": "2258",
+  "country": "TW",
+  "url": "https://www.foxtronev.com"
+ },
+ {
+  "id": "2204",
+  "name": {
+   "zh": "中華",
+   "en": "China Motor"
+  },
+  "market": "TWSE",
+  "ticker": "2204",
+  "country": "TW",
+  "url": "https://www.china-motor.com.tw"
+ },
+ {
+  "id": "TSLA",
+  "name": {
+   "zh": "特斯拉",
+   "en": "Tesla"
+  },
+  "market": "US",
+  "ticker": "TSLA",
+  "country": "US",
+  "url": "https://www.tesla.com"
+ },
+ {
+  "id": "1211.HK",
+  "name": {
+   "zh": "比亞迪",
+   "en": "BYD"
+  },
+  "market": "HK",
+  "ticker": "1211",
+  "country": "CN",
+  "url": "https://www.byd.com"
+ },
+ {
+  "id": "005380.KS",
+  "name": {
+   "zh": "現代汽車",
+   "en": "Hyundai Motor"
+  },
+  "market": "KR",
+  "ticker": "005380",
+  "country": "KR",
+  "url": "https://www.hyundai.com"
+ },
+ {
+  "id": "2317",
+  "name": {
+   "zh": "鴻海",
+   "en": "Foxconn (Hon Hai)"
+  },
+  "market": "TWSE",
+  "ticker": "2317",
+  "country": "TW",
+  "url": "https://www.foxconn.com"
+ },
+ {
+  "id": "MGA",
+  "name": {
+   "zh": "麥格納",
+   "en": "Magna"
+  },
+  "market": "US",
+  "ticker": "MGA",
+  "country": "CA",
+  "url": "https://www.magna.com"
+ },
+ {
+  "id": "1513",
+  "name": {
+   "zh": "中興電",
+   "en": "Chung-Hsin Electric & Machinery"
+  },
+  "market": "TWSE",
+  "ticker": "1513",
+  "country": "TW",
+  "url": "https://www.chem.com.tw"
+ },
+ {
+  "id": "1101",
+  "name": {
+   "zh": "台泥",
+   "en": "Taiwan Cement"
+  },
+  "market": "TWSE",
+  "ticker": "1101",
+  "country": "TW",
+  "url": "https://www.tccgroupholdings.com"
+ },
+ {
+  "id": "6121",
+  "name": {
+   "zh": "新普",
+   "en": "Simplo Technology"
+  },
+  "market": "TPEX",
+  "ticker": "6121",
+  "country": "TW",
+  "url": "https://www.simplo.com.tw"
+ },
+ {
+  "id": "3211",
+  "name": {
+   "zh": "順達",
+   "en": "Dynapack"
+  },
+  "market": "TPEX",
+  "ticker": "3211",
+  "country": "TW",
+  "url": "https://www.dynapack.com.tw"
+ },
+ {
+  "id": "4721",
+  "name": {
+   "zh": "美琪瑪",
+   "en": "Mechema"
+  },
+  "market": "TPEX",
+  "ticker": "4721",
+  "country": "TW",
+  "url": "https://www.mechema.com"
+ },
+ {
+  "id": "1536",
+  "name": {
+   "zh": "和大",
+   "en": "Hota Industrial"
+  },
+  "market": "TWSE",
+  "ticker": "1536",
+  "country": "TW",
+  "url": "https://www.hota.com.tw"
+ },
+ {
+  "id": "2233",
+  "name": {
+   "zh": "宇隆",
+   "en": "Turvo"
+  },
+  "market": "TWSE",
+  "ticker": "2233",
+  "country": "TW",
+  "url": "https://www.turvo.com.tw"
+ },
+ {
+  "id": "3023",
+  "name": {
+   "zh": "信邦",
+   "en": "Sinbon"
+  },
+  "market": "TWSE",
+  "ticker": "3023",
+  "country": "TW",
+  "url": "https://www.sinbon.com"
+ },
+ {
+  "id": "3552",
+  "name": {
+   "zh": "同致",
+   "en": "Tung Thih Electronic"
+  },
+  "market": "TPEX",
+  "ticker": "3552",
+  "country": "TW",
+  "url": "https://www.tungthih.com.tw"
+ },
+ {
+  "id": "2497",
+  "name": {
+   "zh": "怡利電",
+   "en": "E-Lead Electronic"
+  },
+  "market": "TWSE",
+  "ticker": "2497",
+  "country": "TW",
+  "url": "http://www.e-lead.com.tw"
+ },
+ {
+  "id": "2252",
+  "name": {
+   "zh": "為昇科",
+   "en": "CubTEK"
+  },
+  "market": "ESB",
+  "ticker": "2252",
+  "country": "TW",
+  "url": "https://www.cubtek.com"
+ },
+ {
+  "id": "2256",
+  "name": {
+   "zh": "歐特明",
+   "en": "oToBrite"
+  },
+  "market": "ESB",
+  "ticker": "2256",
+  "country": "TW",
+  "url": "https://www.otobrite.com"
+ },
+ {
+  "id": "4554",
+  "name": {
+   "zh": "橙的",
+   "en": "Orange Electronic"
+  },
+  "market": "TPEX",
+  "ticker": "4554",
+  "country": "TW",
+  "url": "https://www.orange-electronic.com"
+ },
+ {
+  "id": "6722",
+  "name": {
+   "zh": "輝創",
+   "en": "Whetron Electronics"
+  },
+  "market": "TWSE",
+  "ticker": "6722",
+  "country": "TW",
+  "url": "https://www.whetron.com"
+ },
+ {
+  "id": "6605",
+  "name": {
+   "zh": "帝寶",
+   "en": "DEPO Auto Parts"
+  },
+  "market": "TWSE",
+  "ticker": "6605",
+  "country": "TW",
+  "url": "https://www.depoautolamp.com"
+ },
+ {
+  "id": "1522",
+  "name": {
+   "zh": "堤維西",
+   "en": "TYC Brother Industrial"
+  },
+  "market": "TWSE",
+  "ticker": "1522",
+  "country": "TW",
+  "url": "https://www.tyc.com.tw"
+ },
+ {
+  "id": "1521",
+  "name": {
+   "zh": "大億",
+   "en": "Ta Yih Industrial"
+  },
+  "market": "TWSE",
+  "ticker": "1521",
+  "country": "TW",
+  "url": "https://www.tayih-ind.com.tw"
+ },
+ {
+  "id": "1524",
+  "name": {
+   "zh": "耿鼎",
+   "en": "Gordon Auto Body Parts"
+  },
+  "market": "TWSE",
+  "ticker": "1524",
+  "country": "TW",
+  "url": "https://www.gordon.com.tw"
+ },
+ {
+  "id": "1525",
+  "name": {
+   "zh": "江申",
+   "en": "Kian Shen"
+  },
+  "market": "TWSE",
+  "ticker": "1525",
+  "country": "TW",
+  "url": "https://www.kian-shen.com"
+ },
+ {
+  "id": "2239",
+  "name": {
+   "zh": "英利-KY",
+   "en": "Cayman Engley"
+  },
+  "market": "TWSE",
+  "ticker": "2239",
+  "country": "TW",
+  "url": "https://www.engley.com.tw"
+ },
+ {
+  "id": "4551",
+  "name": {
+   "zh": "智伸科",
+   "en": "Global PMX"
+  },
+  "market": "TWSE",
+  "ticker": "4551",
+  "country": "TW",
+  "url": "https://www.global.com.tw"
+ },
+ {
+  "id": "4502",
+  "name": {
+   "zh": "健信",
+   "en": "Jian Sin Industrial"
+  },
+  "market": "TPEX",
+  "ticker": "4502",
+  "country": "TW",
+  "url": "https://www.rostawheels.com.tw"
+ },
+ {
+  "id": "2106",
+  "name": {
+   "zh": "建大",
+   "en": "Kenda Rubber"
+  },
+  "market": "TWSE",
+  "ticker": "2106",
+  "country": "TW",
+  "url": "https://www.kendatire.com"
+ },
+ {
+  "id": "2101",
+  "name": {
+   "zh": "南港",
+   "en": "Nankang Rubber Tire"
+  },
+  "market": "TWSE",
+  "ticker": "2101",
+  "country": "TW",
+  "url": "https://www.nankang-tyre.com"
+ },
+ {
+  "id": "2201",
+  "name": {
+   "zh": "裕隆",
+   "en": "Yulon Motor"
+  },
+  "market": "TWSE",
+  "ticker": "2201",
+  "country": "TW",
+  "url": "https://www.yulon-motor.com.tw"
+ }
+]

@@ -1,0 +1,1799 @@
+{
+ "parts": [
+  {
+   "id": "battery-pack",
+   "view": "machine",
+   "name": {
+    "zh": "電池包與電池管理",
+    "en": "Battery pack and management"
+   },
+   "what": {
+    "zh": "鋪在地板下的大托盤，裝著電芯組成的模組、匯流排、冷板、電池管理主機板與高壓接線盒。剖開時上蓋掀開一半，線路已簡化。",
+    "en": "A large tray under the floor holds cell modules, busbars, a cold plate, the battery management board and a high-voltage junction box. In the cutaway the lid opens halfway; wiring is simplified."
+   },
+   "why": {
+    "zh": "它是整台車的能量來源。管理系統盯著電壓與溫度，避免電芯過度充放或過熱；車上另有碰撞、短路時切斷高壓的安全設計。",
+    "en": "It supplies the energy for the whole car. The management system watches voltage and temperature to keep cells from overcharging, over-discharging or overheating, and the car can cut off high voltage after a crash or short circuit."
+   },
+   "layer": "battery",
+   "segments": [
+    "cell-pack",
+    "cathode-anode"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "高壓系統電壓",
+      "en": "High-voltage system"
+     },
+     "value": {
+      "zh": "美國市售電動車通常為 400–1,000 伏特",
+      "en": "Typically 400 to 1,000 volts in electric vehicles sold in the U.S."
+     },
+     "src": [
+      "b2"
+     ],
+     "like": {
+      "zh": "約臺灣家用插座 110 伏特的 4–9 倍",
+      "en": "about 4 to 9 times a 110-volt household outlet in Taiwan"
+     }
+    },
+    {
+     "label": {
+      "zh": "組裝層級",
+      "en": "Build levels"
+     },
+     "value": {
+      "zh": "電芯串聯或並聯成模組，多個模組加上電氣、機械與散熱元件組成電池包",
+      "en": "Cells are wired in series or parallel into modules; modules plus electrical, mechanical and thermal parts make a pack"
+     },
+     "src": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "電池包測試條件",
+      "en": "Pack test conditions"
+     },
+     "value": {
+      "zh": "過充、振動、極端溫度、短路、濕度、火燒、碰撞與泡水等",
+      "en": "Overcharge, vibration, extreme temperature, short circuit, humidity, fire, collision and water immersion, among others"
+     },
+     "src": [
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stator",
+   "view": "machine",
+   "name": {
+    "zh": "扁線定子",
+    "en": "Hairpin stator"
+   },
+   "what": {
+    "zh": "馬達裡不動的外圈：矽鋼片疊成鐵心，槽裡插著截面長方形的扁銅線。模型把整個電驅總成放大約 1.5 倍。",
+    "en": "The stationary outer ring of the motor: stacked electrical steel sheets form a core, with flat rectangular copper wires in its slots. The model enlarges the whole drive unit about 1.5 times."
+   },
+   "why": {
+    "zh": "三相交流電流過銅線，產生繞圈移動的磁場，推著中間的轉子轉。扁線排得密，槽裡能放進比例更高的銅，有利於輸出扭力。",
+    "en": "Three-phase current in the wires creates a rotating magnetic field that pulls the rotor around. Flat wires pack tightly, so more of each slot is copper, which helps torque."
+   },
+   "layer": "motor-drive",
+   "segments": [
+    "traction-motor"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "鐵心矽鋼片厚度",
+      "en": "Core sheet thickness"
+     },
+     "value": {
+      "zh": "汽車驅動馬達常用 0.35 與 0.50 毫米，趨勢是更薄",
+      "en": "0.35 mm and 0.50 mm are common in vehicle traction motors, with a trend toward thinner"
+     },
+     "src": [
+      "b4"
+     ],
+     "like": {
+      "zh": "約 3–5 張影印紙疊起來的厚度",
+      "en": "about as thick as 3 to 5 sheets of copy paper"
+     }
+    },
+    {
+     "label": {
+      "zh": "扁線繞組主要步驟",
+      "en": "Main hairpin winding steps"
+     },
+     "value": {
+      "zh": "線材成形、插入鐵心、扭彎端部、焊接接點",
+      "en": "Form the wires, insert them into the core, twist the ends, weld the joints"
+     },
+     "src": [
+      "b4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rotor",
+   "view": "machine",
+   "name": {
+    "zh": "永磁轉子與角度感測",
+    "en": "Permanent-magnet rotor and angle sensor"
+   },
+   "what": {
+    "zh": "定子中間旋轉的圓柱，鐵心裡埋著永久磁鐵，軸端裝有量角度的旋變器。模型轉速刻意放慢，實機轉子每分鐘轉上萬圈。",
+    "en": "The cylinder spinning inside the stator. Permanent magnets sit inside its core, and a resolver on the shaft end measures its angle. The model turns slowly; real rotors exceed 10,000 rpm."
+   },
+   "why": {
+    "zh": "磁鐵跟著定子的磁場轉，電能在這裡變成轉動。控制器要知道轉子角度，才能在對的時刻把電送進對的那一相。",
+    "en": "The magnets follow the stator field, turning electricity into rotation. The controller needs the rotor angle so it can feed the right phase at the right moment."
+   },
+   "layer": "motor-drive",
+   "segments": [
+    "traction-motor"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "磁鐵材料與位置",
+      "en": "Magnet material and placement"
+     },
+     "value": {
+      "zh": "多用釹鐵硼磁鐵，嵌在矽鋼片堆疊的內部",
+      "en": "Usually neodymium-iron-boron magnets embedded inside the lamination stack"
+     },
+     "src": [
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "zh": "常見馬達轉速",
+      "en": "Common motor speed"
+     },
+     "value": {
+      "zh": "每分鐘 10,000–12,000 轉（2021 年業者整理的市售電驅）",
+      "en": "10,000 to 12,000 rpm, from one maker's 2021 survey of e-axles on the market"
+     },
+     "src": [
+      "b6"
+     ],
+     "like": {
+      "zh": "相當於每秒約 170–200 圈",
+      "en": "roughly 170 to 200 turns every second"
+     }
+    },
+    {
+     "label": {
+      "zh": "旋變器",
+      "en": "Resolver"
+     },
+     "value": {
+      "zh": "用正弦與餘弦兩組訊號換算角度，感測頭沒有電子元件，耐高溫與粉塵",
+      "en": "Gives the angle from sine and cosine signals; the sensor itself has no electronics and tolerates heat and dust"
+     },
+     "src": [
+      "b5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reduction-gear",
+   "view": "machine",
+   "name": {
+    "zh": "單速減速齒輪",
+    "en": "Single-speed reduction gears"
+   },
+   "what": {
+    "zh": "馬達與差速器之間的兩段斜齒輪。本模型齒數是 21／62 與 19／59，總減速比約 9.17:1，馬達轉約 9 圈，車輪轉 1 圈。",
+    "en": "Two stages of helical gears between the motor and the differential. This model uses 21/62 and 19/59 teeth, about 9.17:1 overall, so the motor turns roughly 9 times per wheel turn."
+   },
+   "why": {
+    "zh": "馬達轉得快，車輪用不了那麼高的轉速。小齒輪帶大齒輪，把轉速降下來、把扭力放大。本模型只有一個固定速比，行駛中不換檔。",
+    "en": "The motor spins far faster than the wheels need. A small gear driving a large one lowers speed and multiplies torque. This model has one fixed ratio and never shifts."
+   },
+   "layer": "motor-drive",
+   "segments": [
+    "gear-driveline"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "市售電驅常見減速比",
+      "en": "Common e-axle ratio"
+     },
+     "value": {
+      "zh": "約 10:1，搭配每分鐘 10,000–12,000 轉的馬達（2021 年）",
+      "en": "About 10:1, paired with 10,000 to 12,000 rpm motors (2021)"
+     },
+     "src": [
+      "b6"
+     ]
+    },
+    {
+     "label": {
+      "zh": "齒輪嚙合損失",
+      "en": "Gear mesh loss"
+     },
+     "value": {
+      "zh": "每一處齒輪嚙合通常損失約 1–2% 的功率",
+      "en": "Each gear mesh typically loses about 1% to 2% of the power"
+     },
+     "src": [
+      "b7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "differential",
+   "view": "machine",
+   "name": {
+    "zh": "差速器與半軸",
+    "en": "Differential and half shafts"
+   },
+   "what": {
+    "zh": "跟著大齒輪一起轉的外殼，裡面有 2 個行星錐齒輪和 2 個側齒輪，半軸接到左右後輪。直線行駛時行星齒輪不自轉。",
+    "en": "A housing that turns with the large gear, holding 2 bevel planet gears and 2 side gears, with half shafts to the rear wheels. Driving straight, the planet gears do not spin."
+   },
+   "why": {
+    "zh": "轉彎時外側車輪走的路比較長。行星齒輪這時開始自轉，讓左右輪一快一慢又都有驅動力，輪胎不必在地上硬拖。",
+    "en": "In a turn the outer wheel travels farther. The planet gears start to spin, letting the wheels turn at different speeds while both are driven, so the tires need not scrub."
+   },
+   "layer": "motor-drive",
+   "segments": [
+    "gear-driveline"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "轉速關係",
+      "en": "Speed relationship"
+     },
+     "value": {
+      "zh": "外殼轉速等於左右輪轉速的平均值",
+      "en": "Housing speed equals the average of the two wheel speeds"
+     },
+     "src": [
+      "b7"
+     ]
+    },
+    {
+     "label": {
+      "zh": "直行與轉彎",
+      "en": "Straight and turning"
+     },
+     "value": {
+      "zh": "直行時兩側同速、行星齒輪不自轉；轉彎時行星齒輪自轉，分出快慢",
+      "en": "Straight ahead, both sides match and planet gears stay still; in a turn they spin and split the speeds"
+     },
+     "src": [
+      "b7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inverter",
+   "view": "machine",
+   "name": {
+    "zh": "碳化矽逆變器",
+    "en": "Silicon carbide inverter"
+   },
+   "what": {
+    "zh": "馬達上方的盒子，內有直流母線電容、三相碳化矽功率模組、水冷板與驅動板，三條銅排往下接定子。線路已簡化。",
+    "en": "A box above the motor with a DC link capacitor, three-phase silicon carbide power modules, a water-cooled plate and driver boards. Three copper busbars lead down to the stator; wiring is simplified."
+   },
+   "why": {
+    "zh": "電池給的是直流電，馬達要三相交流電。逆變器靠快速開關做轉換並控制扭力；減速回收時，電反向流回電池。",
+    "en": "The battery gives direct current but the motor needs three-phase alternating current. Fast switching converts it and sets torque; during slowing, power flows back into the battery."
+   },
+   "layer": "power-semi",
+   "segments": [
+    "sic-device",
+    "power-module"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "功能",
+      "en": "Job"
+     },
+     "value": {
+      "zh": "把高壓電池的直流電轉成三相交流電，回收時把電送回電池",
+      "en": "Turns high-voltage DC into three-phase AC, and returns power to the battery during regeneration"
+     },
+     "src": [
+      "b8"
+     ]
+    },
+    {
+     "label": {
+      "zh": "最高效率比較（元件廠自測）",
+      "en": "Peak efficiency (chip maker's own test)"
+     },
+     "value": {
+      "zh": "200 kW 級牽引逆變器：碳化矽 99.1%，矽 IGBT 98.0%（2018 年）",
+      "en": "Traction inverter in the 200 kW class: 99.1% with silicon carbide, 98.0% with silicon IGBTs (2018)"
+     },
+     "src": [
+      "b9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "obc-dcdc",
+   "view": "machine",
+   "name": {
+    "zh": "車載充電器與直流轉換",
+    "en": "Onboard charger and DC/DC converter"
+   },
+   "what": {
+    "zh": "位在後座下方或電池包後緣，有高壓線接到充電口。車載充電器把交流電轉成直流電；直流轉換器把高壓降成低壓。",
+    "en": "Under the rear seat or at the back of the pack, wired to the charge port. The onboard charger turns AC into DC; the DC/DC converter steps high voltage down to low voltage."
+   },
+   "why": {
+    "zh": "插座給交流電，電池存的是直流電。車燈、螢幕等低壓電器，靠直流轉換器從大電池取電。直流快充由充電樁直接送直流電。",
+    "en": "Outlets supply AC but batteries store DC. Lights, screens and other low-voltage gear draw from the big battery through the converter. DC fast chargers send DC directly."
+   },
+   "layer": "charging-connect",
+   "segments": [
+    "onboard-charger",
+    "connector-harness"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "車載充電器規格例",
+      "en": "Onboard charger example"
+     },
+     "value": {
+      "zh": "一家電源廠的產品為 3.3–22 kW，效率高於 93%",
+      "en": "One maker's units range from 3.3 to 22 kW with efficiency above 93%"
+     },
+     "src": [
+      "b10"
+     ],
+     "like": {
+      "zh": "22 kW 約等於 22 台電暖器同時開",
+      "en": "22 kW is like about 22 space heaters running at once"
+     }
+    },
+    {
+     "label": {
+      "zh": "直流轉換器輸出例",
+      "en": "Converter output example"
+     },
+     "value": {
+      "zh": "從 400 或 800 伏特電池取電，可輸出 12 或 48 伏特",
+      "en": "From a 400 V or 800 V battery it can supply 12 V or 48 V"
+     },
+     "src": [
+      "b10"
+     ]
+    },
+    {
+     "label": {
+      "zh": "兩個裝置的分工",
+      "en": "Who does what"
+     },
+     "value": {
+      "zh": "車載充電器把充電口的交流電轉成直流電；直流轉換器供應低壓電器並替低壓電瓶充電",
+      "en": "The onboard charger turns AC from the port into DC; the converter feeds low-voltage gear and recharges the small battery"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thermal-loop",
+   "view": "machine",
+   "name": {
+    "zh": "熱管理迴路",
+    "en": "Thermal loop"
+   },
+   "what": {
+    "zh": "車頭有散熱器、風扇、水泵、膨脹水壺和熱泵，冷卻水管沿底盤接到電池冷板與電驅。熱泵靠壓縮機和冷媒搬運熱量。",
+    "en": "At the front are a radiator, fan, pumps, expansion tank and heat pump. Coolant pipes run along the chassis to the battery cold plate and drive unit. A compressor and refrigerant let the heat pump move heat."
+   },
+   "why": {
+    "zh": "電池與電驅要維持在適當溫度。車上沒有引擎廢熱可取暖，天冷時暖氣得用電；熱泵從車外搬熱進來，比單靠電熱器省電。",
+    "en": "The battery and drive unit need suitable temperatures. With no engine waste heat, cabin heating uses electricity; a heat pump draws heat from outside and uses less than a resistance heater alone."
+   },
+   "layer": "body-chassis",
+   "segments": [
+    "thermal"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "低溫續航（實測彙整）",
+      "en": "Range in the cold (test summary)"
+     },
+     "value": {
+      "zh": "約 −7 °C 時的續航，比約 22 °C 時平均少 41%（美國能源部，2024 年；車內設約 22 °C）",
+      "en": "At about −7 °C, range averaged 41% lower than at about 22 °C (U.S. DOE, 2024; cabin set near 22 °C)"
+     },
+     "src": [
+      "b11"
+     ]
+    },
+    {
+     "label": {
+      "zh": "熱泵的省電效果",
+      "en": "Heat pump saving"
+     },
+     "value": {
+      "zh": "約 −7 °C 時，使用熱泵的車款，空調系統耗電功率可比只用電熱器的車款少約 38%",
+      "en": "At about −7 °C, a vehicle with a heat pump can draw about 38% less climate-system power than a heater-only one"
+     },
+     "src": [
+      "b11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "suspension",
+   "view": "machine",
+   "name": {
+    "zh": "懸吊與副車架",
+    "en": "Suspension and subframe"
+   },
+   "what": {
+    "zh": "把車輪接到車上的連桿、彈簧和減震筒。模型前軸是雙叉臂、後軸是多連桿，裝在副車架上，前面另有轉向機。",
+    "en": "The links, springs and dampers that join wheels to the car. The model has double wishbones in front and a multi-link rear on subframes, plus a steering gear up front."
+   },
+   "why": {
+    "zh": "它讓輪胎貼著路面，同時把坑洞的震動隔開。連桿的長度與位置決定車輪上下時的角度，影響轉向與輪胎磨耗。",
+    "en": "It keeps tires on the road while filtering out bumps. The length and position of the links set how the wheel tilts as it moves, which affects handling and tire wear."
+   },
+   "layer": "body-chassis",
+   "segments": [
+    "body-part"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "首要任務",
+      "en": "Main job"
+     },
+     "value": {
+      "zh": "讓車輪保持在路面上，並隔開路面不平傳來的震動",
+      "en": "Keep the wheels on the road and isolate the car from road vibration"
+     },
+     "src": [
+      "b12"
+     ]
+    },
+    {
+     "label": {
+      "zh": "多連桿的取捨",
+      "en": "Multi-link trade-off"
+     },
+     "value": {
+      "zh": "比麥花臣式調校彈性大，零件較多，可能出問題的地方也較多",
+      "en": "More tuning freedom than a MacPherson strut, but more parts that can wear or fail"
+     },
+     "src": [
+      "b12"
+     ]
+    },
+    {
+     "label": {
+      "zh": "重心",
+      "en": "Center of gravity"
+     },
+     "value": {
+      "zh": "全電動車的重心通常比傳統車低，較不容易翻覆",
+      "en": "All-electric cars tend to sit lower in center of gravity than conventional cars, so they are less likely to roll over"
+     },
+     "src": [
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brake-wheel",
+   "view": "machine",
+   "name": {
+    "zh": "煞車與輪胎",
+    "en": "Brakes and tires"
+   },
+   "what": {
+    "zh": "通風碟盤、卡鉗、輪圈與輪胎，模型用通用五幅輪圈。減速時馬達回收一部分能量，需要更大煞車力時卡鉗夾住碟盤。",
+    "en": "Vented discs, calipers, wheels and tires; the model uses a generic five-spoke wheel. The motor recovers some energy when slowing, and calipers clamp the discs when more force is needed."
+   },
+   "why": {
+    "zh": "回收讓摩擦煞車磨得少，但急煞能量太大或車上存不下時，仍要靠碟煞。輪胎滾動時反覆變形，也持續消耗能量。",
+    "en": "Regeneration spares the friction brakes, but hard stops, or times when the car cannot store more, still need them. Tires also use energy as they flex while rolling."
+   },
+   "layer": "body-chassis",
+   "segments": [
+    "wheel-tire"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "煞車磨耗",
+      "en": "Brake wear"
+     },
+     "value": {
+      "zh": "有回收煞車，電動車的煞車磨耗明顯減少",
+      "en": "Regenerative braking greatly reduces brake wear in electric vehicles"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "仍需摩擦煞車",
+      "en": "Friction brakes remain"
+     },
+     "value": {
+      "zh": "全力急煞的能量很大，或車上裝置存不下時，要靠摩擦煞車",
+      "en": "Maximum-effort stops, or times when onboard storage cannot take the energy, call for friction brakes"
+     },
+     "src": [
+      "b13"
+     ]
+    },
+    {
+     "label": {
+      "zh": "滾動阻力係數",
+      "en": "Rolling resistance coefficient"
+     },
+     "value": {
+      "zh": "現代車常見約 0.01–0.02；歐盟轎車胎分級中，0.010 屬 D 級（共 A–E）",
+      "en": "Typically about 0.01 to 0.02 for modern cars; on the EU passenger tire scale of A to E, 0.010 falls in class D"
+     },
+     "src": [
+      "b15",
+      "b14"
+     ],
+     "like": {
+      "zh": "係數 0.010 表示每載 1 公噸，滾動阻力約等於提起 10 公斤的力",
+      "en": "at 0.010, each metric ton of load meets a drag about equal to the weight of 10 kg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stamping",
+   "view": "campus",
+   "name": {
+    "zh": "沖壓",
+    "en": "Stamping"
+   },
+   "what": {
+    "zh": "鋼板或鋁板先裁成一片片料片，再經過一排大型壓力機，分幾道壓出車門、引擎蓋、側圍等車身零件。",
+    "en": "Steel or aluminum sheet is cut into blanks, then a row of large presses forms doors, hoods, side panels and other body parts in stages."
+   },
+   "why": {
+    "zh": "車身的外形和許多受力件都在這裡成形。板件尺寸要做得準，後面焊接時才對得起來，車身接縫也才整齊。",
+    "en": "The body's shape and many structural parts are formed here. Accurate panels let welding line up later and keep the body seams even."
+   },
+   "layer": "body-chassis",
+   "segments": [
+    "body-part"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "沖壓線壓力例",
+      "en": "Press line force example"
+     },
+     "value": {
+      "zh": "一家設備商的大量生產車身件沖壓線為 6,300–25,000 kN",
+      "en": "One equipment maker's high-volume body panel press lines range from 6,300 to 25,000 kN"
+     },
+     "src": [
+      "b18"
+     ],
+     "like": {
+      "zh": "約等於 640 到 2,500 公噸重物壓下的力",
+      "en": "like the weight of about 640 to 2,500 metric tons pressing down"
+     }
+    }
+   ]
+  },
+  {
+   "id": "body-welding",
+   "view": "campus",
+   "name": {
+    "zh": "車身焊裝",
+    "en": "Body welding"
+   },
+   "what": {
+    "zh": "機器手臂和夾具把沖壓好的板件定位，再用點焊等方式接合成車身骨架。這個還沒上漆的空殼稱為白車身。",
+    "en": "Robot arms position, spot weld and join the stamped panels into the body structure. This bare, unpainted shell is called the body-in-white."
+   },
+   "why": {
+    "zh": "接合品質影響車身的剛性與完整。每台車的焊點很多，位置和力道要一次次重複得一樣，適合交給機器手臂。",
+    "en": "Joint quality affects how stiff and sound the body is. With so many welds, position and force must repeat closely, which suits robots."
+   },
+   "layer": "vehicle-service",
+   "segments": [
+    "vehicle-oem",
+    "contract-maker"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "每個車身的點焊數",
+      "en": "Spot welds per body"
+     },
+     "value": {
+      "zh": "約 4,500–6,500 點（2011 年論文）",
+      "en": "About 4,500 to 6,500 (2011 technical paper)"
+     },
+     "src": [
+      "b19"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint-shop",
+   "view": "campus",
+   "name": {
+    "zh": "塗裝",
+    "en": "Paint shop"
+   },
+   "what": {
+    "zh": "車身先清洗掉油污與碎屑，再依序做電泳底漆、中塗、色漆和清漆，塗層要送進烤爐烘乾硬化。",
+    "en": "After cleaning, the body gets an electrocoat, primer, color coat and clear coat, and the coatings are cured in ovens."
+   },
+   "why": {
+    "zh": "塗層防鏽、抗日曬，也決定外觀。噴房要控制空氣狀態，烤爐要持續加熱，是組裝廠很耗能的一區。",
+    "en": "Coatings resist rust and sunlight and set the look. Spray booths need conditioned air and ovens need steady heat, so this area uses a lot of energy."
+   },
+   "layer": "vehicle-service",
+   "segments": [
+    "vehicle-oem"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "塗裝系統用電占比",
+      "en": "Painting share of electricity"
+     },
+     "value": {
+      "zh": "美國汽車組裝廠的用電中，塗裝系統約占 27–50%（2007 年報告）",
+      "en": "Painting systems used about 27% to 50% of electricity in U.S. vehicle assembly (2007 report)"
+     },
+     "src": [
+      "b20"
+     ]
+    },
+    {
+     "label": {
+      "zh": "烘烤溫度",
+      "en": "Curing temperature"
+     },
+     "value": {
+      "zh": "研究案所列的傳統烤爐約 140 °C，目標是降到 100 °C 以下（2015 年）",
+      "en": "A research project cites about 140 °C for conventional ovens and targets below 100 °C (2015)"
+     },
+     "src": [
+      "b21"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pack-assembly",
+   "view": "campus",
+   "name": {
+    "zh": "電池包組裝",
+    "en": "Battery pack assembly"
+   },
+   "what": {
+    "zh": "把電芯組成的模組裝進底部鋪有冷卻板的大托盤，接上匯流排、高壓元件與電池管理線路，最後封蓋。",
+    "en": "Modules go into a tray with cooling plates at the bottom, then busbars, high-voltage parts and management wiring are connected and the lid is closed."
+   },
+   "why": {
+    "zh": "接點、絕緣與密封都關係到安全和壽命，所以組裝途中要量測電性，封蓋後還要檢查有沒有洩漏。",
+    "en": "Joints, insulation and seals affect safety and life, so electrical values are measured during assembly and the closed pack is checked for leaks."
+   },
+   "layer": "battery",
+   "segments": [
+    "cell-pack"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "冷卻板位置",
+      "en": "Cooling plate position"
+     },
+     "value": {
+      "zh": "裝在電池包托盤底部，冬天也可能用來加熱",
+      "en": "Mounted in the bottom of the pack tray; it may also heat the modules in winter"
+     },
+     "src": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "氣密檢查",
+      "en": "Leak check"
+     },
+     "value": {
+      "zh": "檢查外殼與冷卻迴路是否洩漏，例如使用氦氣偵漏",
+      "en": "The housing and cooling circuit are checked for leaks, for example with helium"
+     },
+     "src": [
+      "b3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edrive-assembly",
+   "view": "campus",
+   "name": {
+    "zh": "電驅組裝",
+    "en": "Electric drive assembly"
+   },
+   "what": {
+    "zh": "定子插線焊接、轉子裝入磁鐵並做動平衡，再和減速齒輪、逆變器合成一體，接上測試台。",
+    "en": "Stators get their wires inserted and welded; rotors get magnets and balancing. They are joined with gears and inverter, then run on a test bench."
+   },
+   "why": {
+    "zh": "裝上車以前要確認轉得順、聲音正常、冷卻路不漏、高壓絕緣足夠，問題在這裡找出來比較好修。",
+    "en": "Before it goes into a car, the unit must run smoothly and quietly, keep coolant in and insulate high voltage. Faults are easier to fix at this stage."
+   },
+   "layer": "motor-drive",
+   "segments": [
+    "traction-motor",
+    "gear-driveline"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "下線測試內容",
+      "en": "End-of-line tests"
+     },
+     "value": {
+      "zh": "轉速與扭力曲線、噪音振動、冷卻迴路氣密、繞組電性與高壓絕緣等",
+      "en": "Speed-torque curve, noise and vibration, coolant leaks, winding values and high-voltage insulation, among others"
+     },
+     "src": [
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "zh": "轉子動平衡",
+      "en": "Rotor balancing"
+     },
+     "value": {
+      "zh": "重心偏離轉軸的量要壓到只剩幾微米",
+      "en": "The offset of the center of mass from the axis must be held to a few micrometers"
+     },
+     "src": [
+      "b4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marriage-line",
+   "view": "campus",
+   "name": {
+    "zh": "底盤合車",
+    "en": "Marriage line"
+   },
+   "what": {
+    "zh": "焊好、塗好的車身，和馬達、齒輪箱、電池、車軸等底盤組件在這裡對位結合，再按規定扭力鎖緊。",
+    "en": "Here the body is matched with the motor, gearbox, battery, axles and other chassis parts, which are bolted at set torques."
+   },
+   "why": {
+    "zh": "上下兩大部分在這一步合成一輛車。位置要對得準，每顆螺栓的鎖緊力道也要到位並留下紀錄。",
+    "en": "The upper and lower halves become one car in this step. Parts must line up accurately and every bolt must reach the right torque."
+   },
+   "layer": "vehicle-service",
+   "segments": [
+    "vehicle-oem",
+    "contract-maker"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "合車結合的組件",
+      "en": "Parts joined"
+     },
+     "value": {
+      "zh": "馬達、齒輪單元、電池、車軸等與對應車身結合，按正確扭力鎖固",
+      "en": "Motor, gear unit, battery, axles and more are joined to the matching body and bolted to the correct torque"
+     },
+     "src": [
+      "b22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end-of-line",
+   "view": "campus",
+   "name": {
+    "zh": "下線檢測",
+    "en": "End-of-line testing"
+   },
+   "what": {
+    "zh": "新車做四輪定位、頭燈設定與駕駛輔助校正，再上滾筒測煞車和防鎖死系統。也有工廠把這些併進組裝線。",
+    "en": "New cars get wheel alignment, headlight setting and driver-assistance calibration, then brake and ABS tests on rollers. Some plants build these into the assembly line."
+   },
+   "why": {
+    "zh": "出廠前要確認裝得對、調得準。車上的鏡頭和雷達角度偏一點，判讀遠處物體的位置就可能差很多。",
+    "en": "Each car must be assembled and set correctly before delivery. A small tilt in a camera or radar can shift where it places distant objects."
+   },
+   "layer": "auto-electronics",
+   "segments": [
+    "adas-sensor",
+    "lighting-control"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "檢測與設定內容",
+      "en": "Tests and settings"
+     },
+     "value": {
+      "zh": "四輪定位、頭燈設定、駕駛輔助系統校正、滾筒煞車與 ABS 測試",
+      "en": "Wheel alignment, headlight setting, driver-assistance calibration, and roller brake and ABS tests"
+     },
+     "src": [
+      "b23"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "charging-track",
+   "view": "campus",
+   "name": {
+    "zh": "充電場與試車道",
+    "en": "Charging area and test track"
+   },
+   "what": {
+    "zh": "用來充電和行駛驗證的區域：交流充電樁經車載充電器充電，快充樁直接送直流電，試車道檢查行駛與煞車。",
+    "en": "The area for charging and road checks: AC posts charge through the onboard charger, fast chargers send DC directly, and the track checks driving and braking."
+   },
+   "why": {
+    "zh": "充電功能要實際接上樁測過；高速、坡道、不平路面等情境，在封閉場地裡可以安全地反覆測試。",
+    "en": "Charging has to be tried with real equipment. High speed, slopes and rough surfaces can be tested repeatedly and safely on closed ground."
+   },
+   "layer": "charging-connect",
+   "segments": [
+    "charger",
+    "connector-harness"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "充電功率（美國分類）",
+      "en": "Charging power (U.S. classes)"
+     },
+     "value": {
+      "zh": "交流 Level 2 為 2.9–19.2 kW；直流快充設備最高可到 500 kW",
+      "en": "AC Level 2 spans 2.9 to 19.2 kW; DC fast equipment reaches up to 500 kW"
+     },
+     "src": [
+      "b24"
+     ]
+    },
+    {
+     "label": {
+      "zh": "臺灣試車場例",
+      "en": "Proving ground in Taiwan"
+     },
+     "value": {
+      "zh": "車輛研究測試中心試車場面積 119 公頃，有 15 條測試道",
+      "en": "The ARTC proving ground covers 119 hectares with 15 test tracks"
+     },
+     "src": [
+      "b25"
+     ],
+     "like": {
+      "zh": "約 167 座 105×68 公尺的足球場",
+      "en": "about 167 soccer fields of 105 by 68 meters"
+     }
+    }
+   ]
+  }
+ ],
+ "tour": [
+  {
+   "part": "battery-pack",
+   "text": {
+    "zh": "路上有些車起步時幾乎聽不到引擎聲，靠的是地板下存的電。掀開車殼，最大的一塊就是電池，橘色光點代表電正從這裡出發。",
+    "en": "Some cars pull away with hardly any engine sound, running on electricity stored under the floor. Lift the shell and the biggest item is the battery. Orange dots show power setting off."
+   }
+  },
+  {
+   "part": "inverter",
+   "text": {
+    "zh": "電池送出的電方向固定，馬達卻要方向來回變換的電。馬達上方這個盒子負責轉換，變換得快，馬達就轉得快。",
+    "en": "Battery current flows one way, but the motor needs current that keeps reversing. The box above the motor makes the change; the faster it alternates, the faster the motor turns."
+   }
+  },
+  {
+   "part": "stator",
+   "text": {
+    "zh": "電流進到這一圈銅線，在中間造出會繞圈的磁場。線圈自己不動，像一位一直在前面跑、讓人追的領跑者。",
+    "en": "Current in this ring of copper creates a magnetic field that circles inside it. The coils stay put, like a pacer that keeps running just ahead."
+   }
+  },
+  {
+   "part": "rotor",
+   "text": {
+    "zh": "中間這根軸被磁場帶著轉，電在這裡變成轉動。真車上它每分鐘能轉上萬圈，畫面放慢了讓你看清楚。",
+    "en": "The shaft in the middle is carried round by the field, and electricity becomes motion. In a real car it can exceed 10,000 turns a minute; here it is slowed down."
+   }
+  },
+  {
+   "part": "reduction-gear",
+   "text": {
+    "zh": "這麼快的轉動不能直接給車輪。經過兩組大小齒輪，馬達大約轉九圈，車輪才轉一圈，換來更大的推車力氣。",
+    "en": "That speed is too much for the wheels. Two pairs of small and large gears let the motor turn about nine times per wheel turn, gaining pushing force."
+   }
+  },
+  {
+   "part": "differential",
+   "text": {
+    "zh": "力氣在這裡分給左右後輪，轉彎時兩邊可以一快一慢。放開油門時方向反過來：車輪帶馬達發電，綠色光點流回電池。",
+    "en": "Here the force splits between the rear wheels, which can differ in turns. Lift off the pedal and it reverses: the wheels drive the motor to make power, and green dots flow back."
+   }
+  },
+  {
+   "part": "pack-assembly",
+   "text": {
+    "zh": "走到工廠。剛才的大電池在這裡一層層裝起來：小電池先組成一組組，再放進托盤、接線、封蓋，最後檢查會不會漏。",
+    "en": "Now to the factory. The big battery is built up here: small cells form groups, the groups go into a tray, get wired and closed, then are checked for leaks."
+   }
+  },
+  {
+   "part": "marriage-line",
+   "text": {
+    "zh": "一邊是焊好、塗好的車身，一邊是裝著電池和馬達的底盤。兩邊在這一站對準、鎖在一起，看起來才像一輛車。",
+    "en": "On one side is the welded, painted body; on the other, the chassis with battery and motor. Here they are lined up and bolted, and it starts to look like a car."
+   }
+  },
+  {
+   "part": "end-of-line",
+   "text": {
+    "zh": "最後像做健康檢查：量輪子角度、調頭燈、校正看路的鏡頭和雷達，再上滾筒踩煞車，通過了才交出去。",
+    "en": "Last comes a checkup: wheel angles, headlights, the cameras and radar that watch the road, and braking on rollers. Only cars that pass leave the plant."
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "zh": "電動車的電池和馬達之間，為什麼需要逆變器？",
+    "en": "Why does an electric car need an inverter between battery and motor?"
+   },
+   "options": [
+    {
+     "zh": "電池的直流電要變成交流電",
+     "en": "Battery DC must become AC"
+    },
+    {
+     "zh": "電池電壓要先降到十二伏特",
+     "en": "Voltage must drop to 12 volts"
+    },
+    {
+     "zh": "電池電量要先量準才能放電",
+     "en": "Charge must be measured first"
+    },
+    {
+     "zh": "電池的熱要先帶走才能使用",
+     "en": "Battery heat must be removed"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "電池給直流電，馬達要靠三相交流電產生旋轉磁場。降到十二伏特是直流轉換器的工作，供車燈、螢幕使用，和推動馬達無關。",
+    "en": "The battery gives DC, while the motor needs three-phase AC to make a rotating field. Dropping to 12 volts is the DC/DC converter's job for lights and screens, not for driving."
+   }
+  },
+  {
+   "q": {
+    "zh": "馬達和車輪之間，為什麼要放大小不同的齒輪？",
+    "en": "Why put gears of different sizes between motor and wheels?"
+   },
+   "options": [
+    {
+     "zh": "讓車輪轉得比馬達快很多",
+     "en": "To spin wheels faster than the motor"
+    },
+    {
+     "zh": "把高轉速換成較大的扭力",
+     "en": "To trade speed for more torque"
+    },
+    {
+     "zh": "把齒輪的熱傳給電池保溫",
+     "en": "To warm the battery with gear heat"
+    },
+    {
+     "zh": "讓左右兩輪轉得快慢不同",
+     "en": "To let left and right wheels differ"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "小齒輪帶大齒輪，轉速降低、扭力變大。讓左右輪快慢不同是差速器的工作，它不負責主要的減速。",
+    "en": "A small gear driving a large one lowers speed and raises torque. Letting the two wheels differ is the differential's job, not the main reduction."
+   }
+  },
+  {
+   "q": {
+    "zh": "車子向左轉彎時，兩個後輪的情況是哪一種？",
+    "en": "When the car turns left, what happens to the two rear wheels?"
+   },
+   "options": [
+    {
+     "zh": "兩輪同速，靠輪胎滑一下",
+     "en": "Same speed, tires just slide"
+    },
+    {
+     "zh": "左輪較快，幫車頭轉過去",
+     "en": "Left is faster to steer the car"
+    },
+    {
+     "zh": "右輪較快，因為走的路長",
+     "en": "Right is faster; its path is longer"
+    },
+    {
+     "zh": "左輪停住，只靠右輪推車",
+     "en": "Left stops and right pushes alone"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "左轉時右輪在外側，走的弧線較長，差速器讓它轉得快些。若以為兩輪同速，輪胎就得在地上拖磨，這正是差速器要避免的。",
+    "en": "In a left turn the right wheel is outside and travels a longer arc, so the differential lets it spin faster. Equal speeds would force the tires to scrub."
+   }
+  },
+  {
+   "q": {
+    "zh": "電動車已經能回收煞車能量，為什麼還裝碟煞？",
+    "en": "With regenerative braking, why does an electric car still have disc brakes?"
+   },
+   "options": [
+    {
+     "zh": "回收煞車只在倒車時有作用",
+     "en": "Regeneration works only in reverse"
+    },
+    {
+     "zh": "碟煞能把更多電存回電池裡",
+     "en": "Discs send more power to the battery"
+    },
+    {
+     "zh": "回收煞車只能拿來穩住車速",
+     "en": "Regeneration can only hold a speed"
+    },
+    {
+     "zh": "急煞或電池收不下時要靠它",
+     "en": "For hard stops or a full battery"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "急煞要在很短時間消掉大量能量，電池收不下時也一樣要靠碟煞。碟煞把動能變成熱，不會存回電池，以為它能多存電剛好相反。",
+    "en": "A hard stop removes lots of energy very quickly, and discs also cover times when the battery cannot take more. Discs turn motion into heat and store nothing."
+   }
+  },
+  {
+   "q": {
+    "zh": "定子改用截面長方形的扁銅線，主要好處是什麼？",
+    "en": "What is the main benefit of flat rectangular wire in the stator?"
+   },
+   "options": [
+    {
+     "zh": "銅線不必再做任何絕緣處理",
+     "en": "The copper needs no insulation"
+    },
+    {
+     "zh": "線槽裡能放進比例更高的銅",
+     "en": "More of each slot can be copper"
+    },
+    {
+     "zh": "定子可以跟著轉子一起旋轉",
+     "en": "The stator can spin with the rotor"
+    },
+    {
+     "zh": "馬達從此不需要永久磁鐵了",
+     "en": "The motor no longer needs magnets"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "扁線排得緊、空隙少，同樣大小的槽能放更多銅。扁線仍要絕緣層，否則相鄰導線和鐵心之間會短路。",
+    "en": "Flat wires stack with few gaps, so the same slot holds more copper. They still need insulation, or they would short to each other and to the core."
+   }
+  },
+  {
+   "q": {
+    "zh": "控制器為什麼要隨時知道轉子轉到哪個角度？",
+    "en": "Why must the controller know the rotor's angle at all times?"
+   },
+   "options": [
+    {
+     "zh": "好算出電池裡還剩下多少電",
+     "en": "To work out how much charge is left"
+    },
+    {
+     "zh": "好決定散熱風扇要轉多快",
+     "en": "To set the speed of the cooling fan"
+    },
+    {
+     "zh": "好讓左右兩個車輪保持同速",
+     "en": "To keep the two wheels equal"
+    },
+    {
+     "zh": "好在對的時刻把電送進線圈",
+     "en": "To feed the coils at the right time"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "定子的磁場要配合磁鐵所在位置，推力才順。電池剩多少電由電池管理系統估算，和轉子角度沒有直接關係。",
+    "en": "The stator field must match where the magnets are for smooth force. Remaining charge is estimated by the battery management system, not from rotor angle."
+   }
+  },
+  {
+   "q": {
+    "zh": "電池管理系統一直量電壓和溫度，主要為了什麼？",
+    "en": "Why does the battery management system keep measuring voltage and temperature?"
+   },
+   "options": [
+    {
+     "zh": "避免部分電芯充過頭或過熱",
+     "en": "To stop cells overcharging or overheating"
+    },
+    {
+     "zh": "讓電芯裡的能量越用越多",
+     "en": "To make cells gain energy with use"
+    },
+    {
+     "zh": "把直流電改成馬達用的交流電",
+     "en": "To turn DC into AC for the motor"
+    },
+    {
+     "zh": "讓車子在急煞時不容易打滑",
+     "en": "To stop skids in hard braking"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "電池包裡電芯很多，各自狀態略有差異，要盯著才能限制危險的充放電。把直流改成交流是逆變器的工作。",
+    "en": "A pack has many cells that differ slightly, so they must be watched to limit unsafe charging and discharging. Making AC is the inverter's job."
+   }
+  },
+  {
+   "q": {
+    "zh": "天冷開暖氣時，電動車續航明顯變短，主要原因是什麼？",
+    "en": "In cold weather with the heat on, why does electric range drop noticeably?"
+   },
+   "options": [
+    {
+     "zh": "馬達遇到低溫就無法回收能量",
+     "en": "Cold motors cannot regenerate at all"
+    },
+    {
+     "zh": "冷天時減速齒輪要多換幾次檔",
+     "en": "The gears must shift more often"
+    },
+    {
+     "zh": "暖氣的熱要用電池的電來產生",
+     "en": "Cabin heat comes from battery power"
+    },
+    {
+     "zh": "充電口結冰讓電力持續漏掉",
+     "en": "A frozen port keeps leaking power"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "電動車沒有引擎廢熱，暖氣得另外用電，低溫也讓電池可用能量變少。低溫主要影響的是電池，馬達本身仍能運作並回收能量。",
+    "en": "With no engine waste heat, heating draws battery power, and cold also reduces usable battery energy. Cold mainly affects the battery; the motor still works and can regenerate."
+   }
+  },
+  {
+   "q": {
+    "zh": "懸吊系統的連桿、彈簧和減震筒，主要在做什麼？",
+    "en": "What do the suspension's links, springs and dampers mainly do?"
+   },
+   "options": [
+    {
+     "zh": "讓整台車的重量變得比較輕",
+     "en": "Make the whole car weigh less"
+    },
+    {
+     "zh": "把路面震動轉成驅動用的電",
+     "en": "Turn road bumps into drive power"
+    },
+    {
+     "zh": "讓兩邊的車輪一直保持同速",
+     "en": "Keep both wheels at equal speed"
+    },
+    {
+     "zh": "讓輪胎貼地並隔開路面震動",
+     "en": "Hold tires down and filter bumps"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "車輪能上下活動，遇到坑洞仍貼著路面，車身晃得少。這套機構不是拿震動發電的裝置，震動能量多半在減震筒變成熱。",
+    "en": "Wheels can move up and down, staying on the road over bumps while the body shakes less. It does not generate drive power; dampers mostly turn the motion into heat."
+   }
+  },
+  {
+   "q": {
+    "zh": "用交流充電樁慢充時，車載充電器做的是哪件事？",
+    "en": "During AC charging, what does the onboard charger do?"
+   },
+   "options": [
+    {
+     "zh": "把直流電轉成交流電存起來",
+     "en": "Turns DC into AC for storage"
+    },
+    {
+     "zh": "把電池的熱轉回電力充進去",
+     "en": "Turns battery heat back into power"
+    },
+    {
+     "zh": "把送來的交流電轉成直流電",
+     "en": "Turns incoming AC into DC"
+    },
+    {
+     "zh": "把低壓電瓶的電灌進大電池",
+     "en": "Moves 12-volt battery power across"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "電池存直流電，交流樁送來的是交流電，要先轉換。直流快充在樁裡就轉好了，所以不經過車載充電器；反過來存交流電是辦不到的。",
+    "en": "Batteries store DC, so incoming AC must be converted first. DC fast chargers convert inside the station and bypass this unit; a battery cannot store AC."
+   }
+  }
+ ],
+ "glossary": [
+  {
+   "term": {
+    "zh": "電芯",
+    "en": "Cell"
+   },
+   "def": {
+    "zh": "電池最小的充放電單位，許多電芯串聯或並聯成模組。",
+    "en": "The smallest unit that charges and discharges. Many cells are wired into modules."
+   },
+   "alias": [
+    "cell",
+    "cells"
+   ]
+  },
+  {
+   "term": {
+    "zh": "電池模組",
+    "en": "Battery module"
+   },
+   "def": {
+    "zh": "把一批電芯固定並接好線的單元，幾個模組組成電池包。",
+    "en": "A group of cells held and wired together. Several modules make a pack."
+   },
+   "alias": [
+    "module",
+    "modules"
+   ]
+  },
+  {
+   "term": {
+    "zh": "電池包",
+    "en": "Battery pack"
+   },
+   "def": {
+    "zh": "裝在車上的整組電池，含模組、冷卻、高壓接線與管理電路。",
+    "en": "The complete battery in the car, with modules, cooling, high-voltage wiring and control circuits."
+   },
+   "alias": [
+    "battery pack",
+    "動力電池"
+   ]
+  },
+  {
+   "term": {
+    "zh": "電池管理系統",
+    "en": "BMS (battery management system)"
+   },
+   "def": {
+    "zh": "量測電芯電壓與溫度、估算剩餘電量並保護電池的電路與軟體。",
+    "en": "Circuits and software that measure cell voltage and temperature, estimate charge and protect the battery."
+   },
+   "alias": [
+    "BMS",
+    "電池管理",
+    "battery management"
+   ]
+  },
+  {
+   "term": {
+    "zh": "直流電",
+    "en": "DC (direct current)"
+   },
+   "def": {
+    "zh": "方向固定的電流，電池充放電用的就是它。",
+    "en": "Current that flows in one direction. Batteries charge and discharge with it."
+   },
+   "alias": [
+    "直流",
+    "direct current",
+    "DC"
+   ]
+  },
+  {
+   "term": {
+    "zh": "交流電",
+    "en": "AC (alternating current)"
+   },
+   "def": {
+    "zh": "方向週期性來回改變的電流，家用插座和多數馬達使用。",
+    "en": "Current that reverses direction regularly, used by household outlets and most motors."
+   },
+   "alias": [
+    "交流",
+    "三相交流電",
+    "alternating current",
+    "AC"
+   ]
+  },
+  {
+   "term": {
+    "zh": "逆變器",
+    "en": "Inverter"
+   },
+   "def": {
+    "zh": "把直流電轉成交流電的電力電子裝置，也控制馬達的轉速與扭力。",
+    "en": "A power electronics unit that turns DC into AC and controls motor speed and torque."
+   },
+   "alias": [
+    "inverter",
+    "牽引逆變器"
+   ]
+  },
+  {
+   "term": {
+    "zh": "碳化矽",
+    "en": "SiC (silicon carbide)"
+   },
+   "def": {
+    "zh": "一種功率半導體材料，適合高電壓、快速開關的電力電路。",
+    "en": "A power semiconductor material suited to high voltage and fast switching."
+   },
+   "alias": [
+    "SiC",
+    "silicon carbide"
+   ]
+  },
+  {
+   "term": {
+    "zh": "定子",
+    "en": "Stator"
+   },
+   "def": {
+    "zh": "馬達裡固定不動的部分，線圈通電後產生磁場。",
+    "en": "The part of a motor that stays still. Its coils make a magnetic field when powered."
+   },
+   "alias": [
+    "stator"
+   ]
+  },
+  {
+   "term": {
+    "zh": "轉子",
+    "en": "Rotor"
+   },
+   "def": {
+    "zh": "馬達裡會旋轉的部分，把磁力變成軸的轉動。",
+    "en": "The part of a motor that spins, turning magnetic force into shaft rotation."
+   },
+   "alias": [
+    "rotor"
+   ]
+  },
+  {
+   "term": {
+    "zh": "扁線繞組",
+    "en": "Hairpin winding"
+   },
+   "def": {
+    "zh": "用截面長方形、彎成髮夾狀的銅線做成的定子線圈。",
+    "en": "A stator winding made of flat copper bars bent like hairpins."
+   },
+   "alias": [
+    "扁線",
+    "hairpin"
+   ]
+  },
+  {
+   "term": {
+    "zh": "旋變器",
+    "en": "Resolver"
+   },
+   "def": {
+    "zh": "裝在馬達軸上量角度的感測器，輸出正弦與餘弦訊號。",
+    "en": "An angle sensor on the motor shaft that outputs sine and cosine signals."
+   },
+   "alias": [
+    "resolver",
+    "角度感測器"
+   ]
+  },
+  {
+   "term": {
+    "zh": "扭力",
+    "en": "Torque"
+   },
+   "def": {
+    "zh": "讓東西轉動的力的大小，像用扳手轉螺絲時出的勁。",
+    "en": "The turning force, like the effort you put into a wrench."
+   },
+   "alias": [
+    "torque",
+    "扭矩"
+   ]
+  },
+  {
+   "term": {
+    "zh": "減速比",
+    "en": "Gear ratio"
+   },
+   "def": {
+    "zh": "輸入軸轉速除以輸出軸轉速；10 比 1 表示馬達轉 10 圈、車輪轉 1 圈。",
+    "en": "Input speed divided by output speed. At 10 to 1, the motor turns 10 times per wheel turn."
+   },
+   "alias": [
+    "gear ratio",
+    "reduction ratio"
+   ]
+  },
+  {
+   "term": {
+    "zh": "差速器",
+    "en": "Differential"
+   },
+   "def": {
+    "zh": "讓左右車輪可以用不同轉速、同時接受驅動力的齒輪組。",
+    "en": "A gear set that drives both wheels while letting them turn at different speeds."
+   },
+   "alias": [
+    "differential"
+   ]
+  },
+  {
+   "term": {
+    "zh": "能量回收",
+    "en": "Regenerative braking"
+   },
+   "def": {
+    "zh": "減速時讓車輪帶馬達發電，把一部分動能存回電池。",
+    "en": "While slowing, the wheels drive the motor to make electricity and store some energy back."
+   },
+   "alias": [
+    "回收煞車",
+    "再生煞車",
+    "動能回收",
+    "regeneration"
+   ]
+  },
+  {
+   "term": {
+    "zh": "車載充電器",
+    "en": "OBC (onboard charger)"
+   },
+   "def": {
+    "zh": "裝在車上，把充電口送進來的交流電轉成直流電的裝置。",
+    "en": "A unit in the car that turns AC from the charge port into DC."
+   },
+   "alias": [
+    "OBC",
+    "onboard charger"
+   ]
+  },
+  {
+   "term": {
+    "zh": "直流轉換器",
+    "en": "DC/DC converter"
+   },
+   "def": {
+    "zh": "把一種直流電壓換成另一種，例如從高壓電池取出 12 伏特。",
+    "en": "Changes one DC voltage to another, such as 12 volts from the high-voltage battery."
+   },
+   "alias": [
+    "DC/DC",
+    "DC/DC converter"
+   ]
+  },
+  {
+   "term": {
+    "zh": "熱泵",
+    "en": "Heat pump"
+   },
+   "def": {
+    "zh": "用壓縮機和冷媒把熱從一處搬到另一處的裝置，原理和冷氣相通。",
+    "en": "A device that uses a compressor and refrigerant to move heat, related to how air conditioners work."
+   },
+   "alias": [
+    "heat pump"
+   ]
+  },
+  {
+   "term": {
+    "zh": "滾動阻力",
+    "en": "Rolling resistance"
+   },
+   "def": {
+    "zh": "輪胎滾動時因反覆變形而產生的阻力，大致隨車重增加。",
+    "en": "Resistance from tires flexing as they roll. It grows roughly with vehicle weight."
+   },
+   "alias": [
+    "滾阻",
+    "rolling resistance"
+   ]
+  },
+  {
+   "term": {
+    "zh": "風阻係數",
+    "en": "Cd (drag coefficient)"
+   },
+   "def": {
+    "zh": "表示車身外形切過空氣順不順的數字，越小阻力越小。",
+    "en": "A number for how smoothly a shape moves through air. Lower means less drag."
+   },
+   "alias": [
+    "Cd",
+    "drag coefficient"
+   ]
+  },
+  {
+   "term": {
+    "zh": "千瓦小時",
+    "en": "kWh (kilowatt-hour)"
+   },
+   "def": {
+    "zh": "能量單位，俗稱一度電：1 千瓦的電器開 1 小時的用電量。",
+    "en": "A unit of energy: what a 1 kW device uses in one hour."
+   },
+   "alias": [
+    "kWh",
+    "度電",
+    "kilowatt-hour"
+   ]
+  },
+  {
+   "term": {
+    "zh": "續航里程",
+    "en": "Driving range"
+   },
+   "def": {
+    "zh": "充滿電後能行駛的距離，隨車速、氣溫、載重等改變。",
+    "en": "How far a full charge takes you. It changes with speed, temperature and load."
+   },
+   "alias": [
+    "續航",
+    "driving range"
+   ]
+  },
+  {
+   "term": {
+    "zh": "副車架",
+    "en": "Subframe"
+   },
+   "def": {
+    "zh": "先裝好懸吊或電驅，再整組鎖到車身上的金屬架。",
+    "en": "A metal frame that carries suspension or drive parts and bolts to the body as one unit."
+   },
+   "alias": [
+    "subframe"
+   ]
+  },
+  {
+   "term": {
+    "zh": "合車",
+    "en": "Marriage"
+   },
+   "def": {
+    "zh": "工廠裡把車身和底盤動力組件對位鎖合的工序。",
+    "en": "The factory step that joins the body to the chassis and drive parts."
+   },
+   "alias": [
+    "底盤合車",
+    "marriage line"
+   ]
+  }
+ ],
+ "sources": {
+  "b1": {
+   "title": "Alternative Fuels Data Center: How Do All-Electric Cars Work?",
+   "publisher": "U.S. Department of Energy AFDC",
+   "url": "https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work",
+   "checked": "2026-12-27"
+  },
+  "b2": {
+   "title": "Alternative Fuels Data Center: Maintenance and Safety of Electric Vehicles",
+   "publisher": "U.S. Department of Energy AFDC",
+   "url": "https://afdc.energy.gov/vehicles/electric-maintenance",
+   "checked": "2026-12-27"
+  },
+  "b3": {
+   "title": "Montageprozess eines Batteriemoduls und -packs",
+   "publisher": "PEM RWTH Aachen & VDMA",
+   "url": "https://www.vdma.org/documents/34570/0/Brosch%C3%BCre%202-%20Montageprozess%20eines%20Batteriemoduls-%20und%20-Packs.pdf/ebb37d0e-9910-0c53-ef47-23ce48337ab1",
+   "checked": "2026-12-27"
+  },
+  "b4": {
+   "title": "Wissen Kompakt: Produktion elektrischer Traktionsmotoren",
+   "publisher": "wbk Institute of Production Science, KIT",
+   "url": "https://www.wbk.kit.edu/downloads/Wissen_kompakt_Elektromotoren_Produktion.pdf",
+   "checked": "2026-12-27"
+  },
+  "b5": {
+   "title": "TI Resolver Interface Offers Integration Benefits in Industrial Drives and HEV/EV",
+   "publisher": "Texas Instruments",
+   "url": "https://www.ti.com/lit/pdf/sszta98",
+   "checked": "2026-12-27"
+  },
+  "b6": {
+   "title": "Development of Meiden's e-Axle (Meiden Review No.182)",
+   "publisher": "Meidensha",
+   "url": "https://www.meidensha.co.jp/rd/rd_02/rd_02_02/rd_02_02_10/rd_02_02_05_01/pdf/Review_182_06_web_210607_1.pdf",
+   "checked": "2026-12-27"
+  },
+  "b7": {
+   "title": "Differential (MIT 2.972 How Things Work)",
+   "publisher": "Massachusetts Institute of Technology",
+   "url": "https://web.mit.edu/2.972/OldFiles/www/reports/differential/differential.html",
+   "checked": "2026-12-27"
+  },
+  "b8": {
+   "title": "Traction inverter",
+   "publisher": "Infineon",
+   "url": "https://www.infineon.com/applications/automotive/electric-drivetrain/traction-inverter",
+   "checked": "2026-12-27"
+  },
+  "b9": {
+   "title": "Automotive Traction Inverter Utilizing SiC Technology",
+   "publisher": "ROHM (Bodo's Power Systems)",
+   "url": "https://www.rohm.com/documents/11303/7742701/Bodos_Power_0718_020718_Aly_Mashaly_Masaharu_Nakanishi.pdf",
+   "checked": "2026-12-27"
+  },
+  "b10": {
+   "title": "EV Power Electronics",
+   "publisher": "Delta Electronics",
+   "url": "https://www.deltaww.com/en-GB/products/ev-power-electronics",
+   "checked": "2026-12-27"
+  },
+  "b11": {
+   "title": "Program Record: Impact of Cold Ambient Temperature and Extreme Conditions on Electric Vehicles",
+   "publisher": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/sites/default/files/2024-10/Impact_of_Cold_Ambient_Temperature_on_BEV_Performance_v15_TechEditFinal_12Sep2024__0.pdf",
+   "checked": "2026-12-27"
+  },
+  "b12": {
+   "title": "Multi-link suspension systems",
+   "publisher": "ZF Aftermarket",
+   "url": "https://aftermarket.zf.com/en/aftermarket-portal/knowledge-hub/multi-link-suspension-systems/",
+   "checked": "2026-12-27"
+  },
+  "b13": {
+   "title": "Effect of Regenerative Braking on Foundation Brake Performance",
+   "publisher": "SAE International",
+   "url": "https://saemobilus.sae.org/articles/effect-regenerative-braking-foundation-brake-performance-2010-01-1681",
+   "checked": "2026-12-27"
+  },
+  "b14": {
+   "title": "Regulation (EU) 2020/740 on the labelling of tyres",
+   "publisher": "European Union",
+   "url": "https://eur-lex.europa.eu/eli/reg/2020/740/oj",
+   "checked": "2026-12-27"
+  },
+  "b15": {
+   "title": "1.2.2 Lecture Notes: Sizing of the EV power train",
+   "publisher": "TU Delft OpenCourseWare",
+   "url": "https://ocw.tudelft.nl/course-readings/1-2-2-lecture-notes-sizing-of-the-ev-power-train/",
+   "checked": "2026-12-27"
+  },
+  "b16": {
+   "title": "Air Properties Definitions",
+   "publisher": "NASA Glenn Research Center",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/airprop.html",
+   "checked": "2026-12-27"
+  },
+  "b17": {
+   "title": "Where the Energy Goes: Electric Cars",
+   "publisher": "U.S. Department of Energy & EPA, fueleconomy.gov",
+   "url": "https://www.fueleconomy.gov/feg/atv-ev.shtml",
+   "checked": "2026-12-27"
+  },
+  "b18": {
+   "title": "Mechanical press lines: technology",
+   "publisher": "Schuler",
+   "url": "https://www.schulergroup.com/major/us/technologien/produkte/pressenlinien_mechanisch/Technik/index.html",
+   "checked": "2026-12-27"
+  },
+  "b19": {
+   "title": "Welding Automobile Body Without Expulsion (2011-01-0776)",
+   "publisher": "SAE International",
+   "url": "https://saemobilus.sae.org/content/2011-01-0776",
+   "checked": "2026-12-27"
+  },
+  "b20": {
+   "title": "Energy Trends in Selected Manufacturing Sectors: Motor Vehicle Manufacturing",
+   "publisher": "U.S. Environmental Protection Agency",
+   "url": "https://archive.epa.gov/sectors/web/pdf/ch3-9.pdf",
+   "checked": "2026-12-27"
+  },
+  "b21": {
+   "title": "Coatings and Process Development for Reduced Energy Automotive OEM Manufacturing",
+   "publisher": "U.S. Department of Energy (PPG)",
+   "url": "https://www.energy.gov/sites/prod/files/2015/06/f22/R3-DE-EE0005777%20PPG%20AMO-PR-2015.pdf",
+   "checked": "2026-12-27"
+  },
+  "b22": {
+   "title": "Unit assembly (marriage)",
+   "publisher": "Dürr",
+   "url": "https://www.durr.com/en/products/assembly-technology/chassis-integration/unit-assembly-marriage",
+   "checked": "2026-12-27"
+  },
+  "b23": {
+   "title": "InLine testing",
+   "publisher": "Dürr",
+   "url": "https://www.durr.com/en/products/final-assembly/inline-testing",
+   "checked": "2026-12-27"
+  },
+  "b24": {
+   "title": "Alternative Fuels Data Center: Electric Vehicle Charging Stations",
+   "publisher": "U.S. Department of Energy AFDC",
+   "url": "https://afdc.energy.gov/fuels/electricity-stations",
+   "checked": "2026-12-27"
+  },
+  "b25": {
+   "title": "試車場",
+   "publisher": "車輛研究測試中心 ARTC",
+   "url": "https://www.artc.org.tw/tw/technology/proving-ground",
+   "checked": "2026-12-27"
+  },
+  "b26": {
+   "title": "Interim Guidance for Electric and Hybrid-Electric Vehicles Equipped With High-Voltage Batteries (Vehicle Owner/General Public)",
+   "publisher": "U.S. NHTSA",
+   "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/811577-interimguidehev-hv-batt_owner-v2.pdf",
+   "checked": "2026-12-27"
+  },
+  "b27": {
+   "title": "Risks to Emergency Responders from High-Voltage, Lithium-Ion Battery Fires Addressed in Safety Report",
+   "publisher": "U.S. NTSB",
+   "url": "https://www.ntsb.gov/news/press-releases/pages/nr20210113.aspx",
+   "checked": "2026-12-27"
+  }
+ },
+ "lab": {
+  "crr": "b15",
+  "cd": "b15",
+  "rho": "b16",
+  "eta": "b17"
+ }
+}
